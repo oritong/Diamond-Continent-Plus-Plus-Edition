@@ -83,5 +83,11 @@
       "mekanism:flowing_sulfur_trioxide"
     ],
     "resultFluid": "gtceu:sulfur_trioxide"
+  },
+  {
+    "matchFluid": [
+      "gtceu:dawnstone"
+    ],
+    "resultFluid": "embers:molten_dawnstone"
   }
 ]

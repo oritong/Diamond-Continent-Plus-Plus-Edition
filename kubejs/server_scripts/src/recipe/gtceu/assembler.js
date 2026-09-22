@@ -6,7 +6,8 @@ ServerEvents.recipes(e => {
         ['mv', '2', 'gtceu:rose_gold_plate', 'gtceu:aluminium_plate', 'gtceu:copper_single_cable', 'gtceu:polyethylene'],
         ['hv', '2', 'gtceu:sterling_silver_plate', 'gtceu:stainless_steel_plate', 'gtceu:gold_single_cable', 'gtceu:polyethylene'],
         ['ev', '3', 'gtceu:niobium_nitride_plate', 'gtceu:titanium_plate', 'gtceu:aluminium_single_cable', 'gtceu:polytetrafluoroethylene'],
-        ['iv', '4', 'gtceu:palladium_plate', 'gtceu:tungsten_steel_plate', 'gtceu:platinum_single_cable', 'gtceu:polytetrafluoroethylene']
+        ['iv', '4', 'gtceu:palladium_plate', 'gtceu:tungsten_steel_plate', 'gtceu:platinum_single_cable', 'gtceu:polytetrafluoroethylene'],
+        ['luv', '5', 'gtceu:naquadah_plate', 'gtceu:rhodium_plated_palladium_plate', 'gtceu:niobium_titanium_single_cable', 'gtceu:polybenzimidazole']
     ]
     machine_hull.forEach(([a, b, c, d, f, g], i) => {
         e.recipes.gtceu.assembler().itemInputs(`kubejs:machine_core_${b}`, `4x ${d}`, `2x ${c}`, `2x ${f}`).itemOutputs(`gtceu:${a}_machine_hull`).EUt(4 ** (i + 1)).duration(20 * 4).inputFluids(Fluid.of(g, 288))
@@ -96,10 +97,13 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.assembler().EUt(475).duration(2 * 20).itemInputs('6x mekanism:ingot_steel', '2x gtceu:infused_alloy_octal_wire').itemOutputs('16x pipez:energy_pipe').inputFluids(Fluid.of('gtceu:epoxy', 400))
     e.recipes.gtceu.assembler().EUt(1070).duration(1 * 20).itemInputs('6x mekanism:ingot_steel', '2x gtceu:infused_alloy_octal_wire').itemOutputs('16x pipez:energy_pipe').inputFluids(Fluid.of('gtceu:polybenzimidazole', 200))
     e.recipes.gtceu.assembler().itemInputs('mekanism:sawdust').circuit(1).inputFluids(Fluid.of('oritong:latex', 100)).itemOutputs('gtceu:phenolic_circuit_board').EUt(30).duration(20 * 10)
+
     e.recipes.gtceu.assembler().itemInputs('4x gtceu:caminite_brick_plate', '2x gtceu:diamond_plate', 'gtceu:lead_plate').inputFluids(Fluid.of('oritong:latex', 125)).duration(6 * 20).EUt(8).circuit(13).itemOutputs('kubejs:machine_core_1')
     e.recipes.gtceu.assembler().itemInputs('4x gtceu:aluminium_plate', '2x gtceu:invar_plate', 'gtceu:caminite_brick_plate').circuit(13).inputFluids(Fluid.of('gtceu:polyethylene', 144)).itemOutputs('kubejs:machine_core_2').EUt(32).duration(20 * 6)
     e.recipes.gtceu.assembler().itemInputs('4x gtceu:beryllium_copper_plate', '2x gtceu:molybdenum_disilicide_plate', 'gtceu:aluminium_plate').circuit(13).inputFluids(Fluid.of('gtceu:polytetrafluoroethylene', 144)).itemOutputs('kubejs:machine_core_3').EUt(GTValues.VA[GTValues.HV]).duration(20 * 6)
     e.recipes.gtceu.assembler().itemInputs('4x gtceu:osmiridium_plate', '2x gtceu:indium_gallium_phosphide_plate', 'gtceu:beryllium_copper_plate').circuit(13).inputFluids(Fluid.of('gtceu:reinforced_epoxy_resin', 144)).itemOutputs('kubejs:machine_core_4').EUt(GTValues.VA[GTValues.EV]).duration(20 * 6)
+    e.recipes.gtceu.assembler().itemInputs('4x gtceu:lanthanum_plate', '2x gtceu:zirconium_plate', 'gtceu:osmiridium_plate').circuit(13).inputFluids(Fluid.of('gtceu:polybenzimidazole', 144)).itemOutputs('kubejs:machine_core_5').EUt(GTValues.VA[GTValues.IV]).duration(20 * 6)
+
     e.recipes.gtceu.assembler().itemInputs('rainrot:data_pearl', '3x #gtceu:circuits/ulv', 'createaddition:diamond_grit_sandpaper').inputFluids(Fluid.of('oritong:glimmer', 1250)).itemOutputs('replication:matter_blueprint').EUt(24).duration(20 * 60)
     e.recipes.gtceu.assembler().itemInputs('3x gtceu:steel_turbine_blade', '4x gtceu:lv_electric_motor', '5x mekanism:ingot_steel', '3x gtceu:manasteel_rod', '16x gtceu:tin_single_cable', '4x #gtceu:circuits/lv', '3x botania:rune_air', '12x gtceu:annealed_copper_foil').itemOutputs('mekanismgenerators:wind_generator').EUt(32).duration(45 * 20).inputFluids(Fluid.of('gtceu:red_alloy', 576))
     e.recipes.gtceu.assembler().itemInputs('8x gtceu:fine_red_alloy_wire', '4x gtceu:fine_copper_wire', 'gtceu:lv_electric_motor', 'create:shaft', '4x gtceu:tin_single_cable', '2x #gtceu:circuits/lv', '12x gtceu:steel_plate').itemOutputs('createaddition:alternator').EUt(16).duration(20 * 20)
@@ -164,4 +168,5 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.assembler().itemInputs('4x kubejs:machine_core_4', '2x kubejs:blaze_casing', '2x gtceu:tungsten_steel_frame', '4x gtceu:electric_blast_furnace', '8x gtceu:molybdenum_disilicide_spring', '12x #gtceu:circuits/luv', '8x gtceu:iv_field_generator', '8x gtceu:iv_electric_pump', '4x gtceu:iv_electric_piston').inputFluids(Fluid.of('gtceu:sodium_potassium', 2000)).itemOutputs('gtceu:blaze_blast_furnace').duration(45 * 20).EUt(GTValues.VA[GTValues.IV])
     e.recipes.gtceu.assembler().itemInputs('gtceu:ev_input_bus', 'ae2:drive', '4x #gtceu:circuits/iv', '4x ae2:cell_component_16k', '8x gtceu:hafnium_plate', '4x gtceu:zirconium_gear', '16x gtceu:vanadium_gallium_spring').inputFluids(Fluid.of('gtceu:ethyl_cyanoacrylate', 1000)).itemOutputs('gtceu:data_access_hatch').duration(45 * 20).EUt(GTValues.VA[GTValues.IV] * 0.43).cleanroom(CleanroomType.CLEANROOM)
     e.recipes.gtceu.assembler().itemInputs('gtceu:wood_drum', '5x gtceu:wrought_iron_plate').itemOutputs('flopper:flopper').EUt(2).duration(40 * 20)
+    e.recipes.gtceu.assembler().itemInputs('minecraft:cauldron', '2x gtceu:mv_electric_pump', '#gtceu:circuits/mv').inputFluids(Fluid.of('water', 2000)).itemOutputs('gtceu:infinite_water_cover').duration(8 * 20).EUt(GTValues.VA[GTValues.MV])
 })

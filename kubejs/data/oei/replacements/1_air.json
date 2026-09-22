@@ -132,7 +132,6 @@
             "mekanism:network_reader",
             "mekanism:network_reader",
             "mekanism:dosimeter",
-            "mekanism:geiger_counter",
             "mekanism:dictionary",
             "mekanism:configuration_card",
             "mekanism:gauge_dropper",
@@ -150,10 +149,6 @@
             "mekanism:jetpack",
             "mekanism:jetpack_armored",
             "mekanism:jetpack_armored",
-            "mekanism:hazmat_mask",
-            "mekanism:hazmat_gown",
-            "mekanism:hazmat_pants",
-            "mekanism:hazmat_boots",
             "mekanism:basic_tier_installer",
             "mekanism:crystal_iron",
             "mekanism:crystal_gold",
@@ -382,11 +377,8 @@
             "mekanismgenerators:turbine_casing",
             "mekanismgenerators:turbine_vent",
             "mekanismgenerators:saturating_condenser",
-            "mekanismgenerators:fission_reactor_casing",
             "mekanismgenerators:fission_reactor_port",
             "mekanismgenerators:fission_reactor_logic_adapter",
-            "mekanismgenerators:fission_fuel_assembly",
-            "mekanismgenerators:control_rod_assembly",
             "mekanismgenerators:fusion_reactor_controller",
             "mekanismgenerators:fusion_reactor_frame",
             "mekanismgenerators:fusion_reactor_port",
@@ -770,7 +762,8 @@
             "functionalstorage:netherite_upgrade",
             "industrialforegoing:ore_laser_base",
             "ironfurnaces:augment_generator",
-            "ironfurnaces:augment_smoking"
+            "ironfurnaces:augment_smoking",
+            "gtceu:dawnstone_bucket"
         ],
         "resultItems": "kubejs:lost_item"
     }

@@ -108,9 +108,9 @@ ServerEvents.recipes(e => {
         'CDC',
         'ACA'
     ], {
-        A: '#gtceu:circuits/hv',
+        A: '#gtceu:circuits/ev',
         B: 'gtceu:tungsten_steel_frame',
-        C: 'gtceu:hv_robot_arm',
+        C: 'gtceu:ev_robot_arm',
         D: 'ae2:molecular_assembler'
     })
     e.recipes.gtceu.mixer().itemInputs('4x minecraft:redstone', '6x gtceu:aluminium_dust', '8x ae2:certus_quartz_dust').itemOutputs('16x ae2:fluix_dust').EUt(60).duration(6 * 20).circuit(2)

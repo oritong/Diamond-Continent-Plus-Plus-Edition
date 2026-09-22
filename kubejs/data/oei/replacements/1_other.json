@@ -88,5 +88,47 @@
       "mekanism:dust_lithium"
     ],
     "resultItems": "gtceu:lithium_dust"
+  },
+  {
+    "matchItems": [
+      "gtceu:vivid_stasis_ingot"
+    ],
+    "resultItems": "kubejs:vivid_stasis_ingot"
+  },
+  {
+    "matchItems": [
+      "gtceu:periodicium_ingot"
+    ],
+    "resultItems": "kubejs:periodicium_ingot"
+  },
+  {
+    "matchItems": [
+      "gtceu:abyssal_alloy_ingot"
+    ],
+    "resultItems": "kubejs:abyssal_alloy_ingot"
+  },
+  {
+    "matchItems": [
+      "gtceu:dawnstone_ingot"
+    ],
+    "resultItems": "embers:dawnstone_ingot"
+  },
+  {
+    "matchItems": [
+      "gtceu:dawnstone_block"
+    ],
+    "resultItems": "embers:dawnstone_block"
+  },
+  {
+    "matchItems": [
+      "embers:dawnstone_nugget"
+    ],
+    "resultItems": "gtceu:dawnstone_nugget"
+  },
+  {
+    "matchItems": [
+      "embers:dawnstone_plate"
+    ],
+    "resultItems": "gtceu:dawnstone_plate"
   }
 ]

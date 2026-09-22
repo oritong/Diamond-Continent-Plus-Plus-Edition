@@ -15,7 +15,7 @@ ServerEvents.recipes(e => {
     //四硼化钨陶瓷
     e.recipes.gtceu.mixer().itemInputs('gtceu:tungsten_dust', '4x gtceu:boron_dust').itemOutputs('gtceu:tungsten_tetraboride_mixture_dust').EUt(480).duration(5 * 20).circuit(2)
     e.recipes.gtceu.electric_blast_furnace().itemInputs('gtceu:tungsten_tetraboride_mixture_dust').itemOutputs('gtceu:tungsten_tetraboride_ceramic_dust').EUt(480).duration(5 * 20).blastFurnaceTemp(3475)
-    e.recipes.gtceu.chemical_bath().itemInputs('9x gtceu:alumina_ceramic_dust').inputFluids(Fluid.of('gtceu:nickel', 1000)).itemOutputs('gtceu:raw_tungsten_tetraboride_ceramic_block').EUt(500).duration(200)
+    e.recipes.gtceu.chemical_bath().itemInputs('9x gtceu:tungsten_tetraboride_ceramic_dust').inputFluids(Fluid.of('gtceu:nickel', 1000)).itemOutputs('gtceu:raw_tungsten_tetraboride_ceramic_block').EUt(500).duration(200)
     e.recipes.gtceu.electric_blast_furnace().itemInputs('gtceu:raw_tungsten_tetraboride_ceramic_block').inputFluids(Fluid.of('gtceu:helium', 500)).itemOutputs('gtceu:tungsten_tetraboride_ceramic_block').EUt(120).duration(600).blastFurnaceTemp(2700)
 })
 //氮化铝陶瓷
@@ -39,6 +39,15 @@ ServerEvents.recipes(e => {
 /*
 钨粉+4硼粉=四硼化钨混合物粉 搅拌2 5*20t 480eu
 四硼化钨混合物=四硼化钨陶瓷粉 电高 5*20t 480eu 3475k
-9氧化铝陶瓷粉+1B液态镍=四硼化钨陶瓷粗坯 200t 500eu 化浸
+9四硼化钨陶瓷粉+1B液态镍=四硼化钨陶瓷粗坯 200t 500eu 化浸
 四硼化钨陶瓷粗坯+500气态氦=四硼化钨陶瓷块 600t 2700k 120eu 电高
 */
+//氧化锆陶瓷
+/*
+
+*/
+//氧化硅岩
+/*
+
+*/
+//

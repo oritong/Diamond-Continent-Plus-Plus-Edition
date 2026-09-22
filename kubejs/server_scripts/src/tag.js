@@ -4,6 +4,21 @@ ServerEvents.tags('fluid', e => {
     e.remove('minecraft:water', 'createaddition:bioethanol')
     e.remove('minecraft:water', 'createaddition:flowing_bioethanol')
     e.add('oritong:glimmer', 'oritong:glimmer')
+    e.add('forge:dawnstone', 'embers:molten_dawnstone')
+    e.add('oritong:radioactive_fluids', 'gtceu:nuclaer_waste')
+    e.add('oritong:radioactive_fluids', 'gtceu:hot_reactor_naquadah')
+    e.add('oritong:radioactive_fluids', 'gtceu:repleted_reactor_thorium')
+    e.add('oritong:radioactive_fluids', 'gtceu:reactor_uranium')
+    e.add('oritong:radioactive_fluids', 'gtceu:reactor_mox')
+    e.add('oritong:radioactive_fluids', 'gtceu:hot_reactor_mox')
+    e.add('oritong:radioactive_fluids', 'gtceu:reactor_thorium')
+    e.add('oritong:radioactive_fluids', 'gtceu:repleted_reactor_naquadah')
+    e.add('oritong:radioactive_fluids', 'gtceu:hot_reactor_thorium')
+    e.add('oritong:radioactive_fluids', 'gtceu:repleted_reactor_uranium')
+    e.add('oritong:radioactive_fluids', 'gtceu:reactor_naquadah')
+    e.add('oritong:radioactive_fluids', 'gtceu:repleted_reactor_mox')
+    e.add('oritong:radioactive_fluids', 'gtceu:hot_reactor_uranium')
+    e.add('oritong:radioactive_fluids', 'gtceu:polonium')
 })
 ServerEvents.tags('item', e => {
     no_fire_burn.forEach(a => {
@@ -22,6 +37,10 @@ ServerEvents.tags('item', e => {
 ServerEvents.tags('block', e => {
     wrench_pickup.forEach(a => {
         e.add('create:wrench_pickup', a)
+        e.add('forge:mineable/wrench', a)
+    })
+    wrench_pickup.forEach(a => {
+        e.add('minecraft:mineable/pickaxe', a)
         e.add('forge:mineable/wrench', a)
     })
     e.add('oritong:grizzly_chute', 'kubejs:grizzly_chute')
@@ -65,4 +84,7 @@ let wrench_pickup = [
     "ironfurnaces:iron_furnace",
     "minecraft:furnace",
     'minecraft:crafting_table'
+]
+let mine_pickaxe_wrench = [
+    'superflatcore:radioactive_fluid_tank'
 ]

@@ -55,6 +55,24 @@
 			x: -12.0d
 			y: 0.5d
 		}
+		{
+			height: 8.0d
+			hover: ["画师：伊伊子哦"]
+			image: "kubejs:textures/ftbq/chocofox.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -18.0d
+			y: 1.5d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:default这是作者↓记得拷打他"
+			height: 3.0d
+			image: ""
+			rotation: 0.0d
+			width: 7.5d
+			x: -18.0d
+			y: -2.0d
+		}
 	]
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
@@ -81,7 +99,7 @@
 				"打钱加快开发进度"
 				"右边收款码"
 				""
-				"另外，欢迎来支持我们工作室的非商业音游Blophy"
+				"另外，欢迎来支持我们社团的非商业音游Blophy"
 				"(Android)TapTap链接: https://www.taptap.cn/app/716901"
 				"(iOS)TestFlight链接: https://testflight.apple.com/join/vVuz5Y6u"
 			]
@@ -105,6 +123,7 @@
 		}
 		{
 			description: [
+				"自亦飞瑶：测试整合包流程"
 				"GTNH\\GTL\\GTO：提供部分设计灵感"
 				"無藏：帮助设计了流程中部分环节"
 				"AxeroHua：帮助设计了流程中部分环节"
@@ -127,8 +146,8 @@
 		{
 			description: [
 				"&c注意：本包含有硅头科技，请不要放心游玩&r"
-				"&d目前整合包战绩：吓退人数&r&32&r"
-				"[DC++]钻石大陆加豪版（Dianmod Contant —— Plus and Plus）是一个中等难度的半专家科技包"
+				"&d目前整合包战绩：吓退人数&r&33&r"
+				"[DC++]钻石大陆加豪版（Dianmod Contant —— Plus and Plus）是一个高难度的半专家科技包"
 				"但同时也少量掺有别的模组的&b一部分&r流程"
 				"本整合包&a支持&r用红扳手，&c不鼓励&r死磕一个目标，玩游戏心情最&e重要&r"
 				"在整合包中，你&c需要&r充分发挥你的&6主观能动性&r，找到&d各种&r方法加快你的速度，例如在第一章的&o石头&r你可以挖一个坑&b摔死&r蠹虫"
@@ -137,8 +156,8 @@
 				"&8LV&r：原始石化"
 				"&bMV&r：钻石矿浸出、超净间，胶水线，陶瓷线，陨石处理"
 				"&6HV&r：粉红粘液线、α-氰基丙烯酸乙酯线、金红石处理、石油化工"
-				"&dEV&r：铀处理、钨处理、铝土处理、土法制铟、铂处理"
-				"&9IV&r：镧系处理"
+				"&dEV&r：铀处理、钨处理、铝土处理、土法制铟、铂处理、I级净化水"
+				"&9IV&r：盐水提碘、镧系处理、II级净化水"
 			]
 			icon: {
 				Count: 1

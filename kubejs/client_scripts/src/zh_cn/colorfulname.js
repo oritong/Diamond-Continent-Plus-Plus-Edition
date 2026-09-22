@@ -56,7 +56,14 @@ ItemEvents.tooltip(event => {
 		nodes:[[255,255,0],[0,255,255],[255,0,255]],
 		length:4,
 		time:2
-	}	
+	},
+	{
+		id:"kubejs:infinity_coil_block",
+		name:"无尽线圈方块",
+		nodes:[[255,255,0],[0,255,255],[255,0,255]],
+		length:4,
+		time:2
+	}
 	]
 	for(let i=0;i<colorfulnames_static.length;i++){
 		let cname=colorfulnames_static[i];

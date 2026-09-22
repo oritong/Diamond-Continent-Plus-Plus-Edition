@@ -6,7 +6,7 @@
 	icon: "oritong:diamond_upgrade_smithing_template"
 	id: "148D027119BA7339"
 	images: [{
-		click: "quest_enhance:text_v3:1.0:17:minecraft:default这里应该有一个AI生成的玛门图片这样你才能知道我是福瑞控"
+		click: "quest_enhance:text_v3:1.0:17:minecraft:default这里应该有一个AI生成的玛门图片"
 		height: 0.8d
 		image: ""
 		rotation: 0.0d
@@ -17,11 +17,6 @@
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [
-		{
-			dependency: "q:2d5cd5eea9a5f7d2"
-			reveal_on_hover: 0b
-			source: "q:39b53eadf1fefe4"
-		}
 		{
 			dependency: "q:6e83458c3c6baffa"
 			reveal_on_hover: 0b
@@ -54,6 +49,9 @@
 				"前期在没出镐子之前很多方块都能直接用扳手扳掉，所以请试试，有些右键打开GUI的方块，你则应该尝试用扳手左键直接破坏"
 				""
 				"暂时还没禁用/fly指令，如果你想飞就输入一个，HV末可以做无消耗的天使指环"
+				""
+				"我的EMI为什么按R/U不生效/在按键绑定改完键位无效？"
+				"你可以在背包左下角的EMI按钮更改按键绑定！"
 			]
 			id: "2D5CD5EEA9A5F7D2"
 			rewards: [
@@ -133,6 +131,7 @@
 			dependencies: ["2D5CD5EEA9A5F7D2"]
 			description: [
 				"将微光收集器放置在地底，然后挖开上方的方块，并且放一个太阳能板在顶端，可以缓慢的收集“微光”"
+				"请注意，它至少要在Y＜-12的地底才可以工作"
 				""
 				"{image:quest_enhance:textures/ftb/clipboard_1787068883938.png width:199 height:136 align:center fit:true}"
 				""
@@ -167,6 +166,7 @@
 			description: [
 				"用扳手潜行左键钻石矿，钻石矿会被破坏，原地留下小堆钻石粉"
 				"钻石是耐烧王，包括钻石粉（这描述让你感到熟悉，怎么辉石呢）"
+				"人话：钻石粉和钻石可以在熔炉中当作燃料使用"
 			]
 			id: "5ED754B9534DF786"
 			rewards: [
@@ -545,7 +545,7 @@
 		}
 		{
 			dependencies: ["0D0627D6A552E6CA"]
-			description: ["你可以把被诅咒的石头丢进水里直接得到圆石了，还会从被水淹死的蠹虫身上获取骨粉和灵魂石"]
+			description: ["你可以把微光转化出来的石头丢进水里直接得到圆石了"]
 			id: "7ECD6FA66CD6DC49"
 			rewards: [
 				{
@@ -599,7 +599,10 @@
 		}
 		{
 			dependencies: ["7ECD6FA66CD6DC49"]
-			description: ["此操作会消耗水"]
+			description: [
+				"此操作会消耗水"
+				"注意本包的无限水被ban了"
+			]
 			id: "0B5C35D8A2C98997"
 			rewards: [
 				{
@@ -702,8 +705,7 @@
 			description: [
 				"白色染料来源骨粉"
 				"下级灵魂粉来源是烧两次灵魂石"
-				""
-				"请注意魔源石用的石头是用圆石烧成的石头，不是被诅咒的石头"
+				"这些东西都要靠把微光转化出来的石头扔进水中获得"
 			]
 			id: "131B7946472C9B2D"
 			rewards: [
@@ -735,8 +737,10 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["131B7946472C9B2D"]
+			dependencies: ["1E626387A015A944"]
 			description: [
+				"请注意魔源石用的石头是用圆石烧成的石头，不是从微光转化出来的石头"
+				""
 				"你可以制作奥数基座来进行一个简单的小自动化"
 				"最好可以多做一些魔源罐来储存魔力，魔力永远不嫌多"
 				"当然如果你真的不缺魔力，你还可以做魔力发射器全部排进魔力销毁器就是了"
@@ -772,7 +776,7 @@
 				type: "item"
 			}]
 			x: 3.5d
-			y: 2.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -782,8 +786,6 @@
 			description: [
 				"制作一个砧板，然后左手拿着紫水晶块，右手拿着镐，按两次右键就能直接把紫水晶块敲成紫水晶碎片"
 				"转换方式和胶乳相同"
-				""
-				"{image:quest_enhance:textures/ftb/clipboard_1787927242950.png width:199 height:150 align:center fit:true}"
 			]
 			id: "6B2A65C9134A5496"
 			rewards: [
@@ -806,8 +808,8 @@
 				item: "minecraft:amethyst_shard"
 				type: "item"
 			}]
-			x: 8.0d
-			y: 2.0d
+			x: 2.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["6B2A65C9134A5496"]
@@ -832,7 +834,7 @@
 				item: "ars_nouveau:arcane_pedestal"
 				type: "item"
 			}]
-			x: 9.5d
+			x: 2.0d
 			y: 2.0d
 		}
 		{
@@ -962,7 +964,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 2.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["654865D093F1DA51"]
@@ -986,8 +988,8 @@
 				item: "gtceu:caminite_brick_plate"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 3.5d
+			x: 0.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["5AA848F6A060E5B5"]
@@ -1145,7 +1147,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1CFE8FD7D2DBCEC8"]
@@ -1170,7 +1172,7 @@
 				type: "item"
 			}]
 			x: 3.5d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: [
@@ -1778,7 +1780,7 @@
 		{
 			dependencies: [
 				"5251907332B31BA3"
-				"58B9C653543260AF"
+				"27133F2D50837FED"
 			]
 			description: ["它可以运行ULV电压的研磨机配方"]
 			id: "374F25AD8A9902B8"
@@ -1858,13 +1860,10 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 6.5d
+			y: 8.0d
 		}
 		{
-			dependencies: [
-				"131B7946472C9B2D"
-				"1E626387A015A944"
-			]
+			dependencies: ["1E626387A015A944"]
 			description: ["在这个整合包里，&d支配之杖&r拥有&a森林法杖&r的所有功能，但请注意，现在切换模式只对着空气生效"]
 			id: "266B7EEAF680F8F6"
 			tasks: [{
@@ -1877,8 +1876,8 @@
 				type: "item"
 			}]
 			title: "关于支配之杖"
-			x: 6.5d
-			y: 3.5d
+			x: 3.5d
+			y: 2.0d
 		}
 		{
 			can_repeat: true
@@ -2111,10 +2110,7 @@
 			y: 15.5d
 		}
 		{
-			dependencies: [
-				"4C1ABDA76D9BB434"
-				"039B53EADF1FEFE4"
-			]
+			dependencies: ["4C1ABDA76D9BB434"]
 			id: "2165593F0142B150"
 			tasks: [{
 				id: "3C69E1B821ADCC44"
@@ -2362,17 +2358,6 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["2D5CD5EEA9A5F7D2"]
-			id: "039B53EADF1FEFE4"
-			tasks: [{
-				id: "3E26D936DE6FB538"
-				item: "minecraft:diamond"
-				type: "item"
-			}]
-			x: -4.0d
-			y: -4.0d
-		}
-		{
 			dependencies: ["17A077B2FB083A02"]
 			id: "45FE9E31F64400EC"
 			tasks: [{
@@ -2449,19 +2434,20 @@
 				item: "farmersdelight:cutting_board"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 0.5d
 			y: 3.5d
 		}
 		{
 			dependencies: ["131B7946472C9B2D"]
+			description: ["{image:quest_enhance:textures/ftb/clipboard_1787927242950.png width:199 height:150 align:center fit:true}"]
 			id: "1E626387A015A944"
 			tasks: [{
 				id: "1453C01731521782"
 				item: "minecraft:amethyst_block"
 				type: "item"
 			}]
-			x: 6.5d
-			y: 2.0d
+			x: 3.5d
+			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -2474,7 +2460,7 @@
 				item: "gtceu:stone_plate"
 				type: "item"
 			}]
-			x: 6.5d
+			x: 8.0d
 			y: 8.0d
 		}
 		{
@@ -2535,7 +2521,7 @@
 				type: "item"
 			}]
 			x: 8.0d
-			y: 8.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["7321740B2099A890"]
@@ -2547,7 +2533,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 8.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["5AA848F6A060E5B5"]
@@ -2558,6 +2544,17 @@
 				type: "item"
 			}]
 			x: 0.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["58B9C653543260AF"]
+			id: "27133F2D50837FED"
+			tasks: [{
+				id: "3902884718B6E20D"
+				item: "gtceu:stone_gear"
+				type: "item"
+			}]
+			x: 6.5d
 			y: 8.0d
 		}
 	]

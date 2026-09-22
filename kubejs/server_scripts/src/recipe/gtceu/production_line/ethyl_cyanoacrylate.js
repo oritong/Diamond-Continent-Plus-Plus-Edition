@@ -1,5 +1,15 @@
-const RecipeCondition = Java.loadClass('com.gregtechceu.gtceu.api.recipe.RecipeCondition')
-const gtnnCondition = json => RecipeCondition.deserialize(JsonIO.toJson(json))
+const JsonParser = Java.loadClass('com.google.gson.JsonParser')
+const RecipeCondition = Java.loadClass(
+    'com.gregtechceu.gtceu.api.recipe.RecipeCondition'
+)
+
+function gtnnCondition(data) {
+    const json = JsonParser
+        .parseString(JSON.stringify(data))
+        .getAsJsonObject()
+
+    return RecipeCondition.deserialize(json)
+}
 
 ServerEvents.recipes(e => {
     e.recipes.gtceu.mixer().itemInputs('gtceu:sieved_zeolite_powder_dust').inputFluids(Fluid.of('gtceu:ethanol', 1000)).itemOutputs('gtceu:wet_sieved_zeolite_powder_dust').outputFluids(Fluid.of('gtceu:absolute_ethanol', 1000)).EUt(120).duration(5 * 20).cleanroom(CleanroomType.CLEANROOM)
@@ -28,7 +38,7 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.mixer().inputFluids(Fluid.of('gtceu:ammonia', 1000), Fluid.of('minecraft:water', 1000)).outputFluids(Fluid.of('gtceu:ammonia_solution', 1000)).EUt(160).duration(4 * 20)
     e.recipes.gtceu.chemical_reactor().inputFluids(Fluid.of('minecraft:water', 1000), Fluid.of('gtceu:sulfuric_acid', 1000)).outputFluids(Fluid.of('gtceu:diluted_sulfuric_acid', 1000)).EUt(144).duration(4 * 20).circuit(5)
     e.recipes.gtceu.chemical_plant().inputFluids(Fluid.of('gtceu:light_oil_fraction', 1000), Fluid.of('gtceu:diluted_sulfuric_acid', 2000), Fluid.of('gtceu:ammonia_solution', 2000)).outputFluids(Fluid.of('gtceu:crude_light_pyridine', 2000)).EUt(288).duration(5.5 * 20).circuit(5)
-    e.recipes.gtceu.chemical_reactor().inputFluids(Fluid.of('gtceu:chlorine', 1000)).itemInputs('gtceu:cobalt_dust').itemOutputs('gtceu:cobalt_chloride_dust').EUt(60).duration(4*20)
+    e.recipes.gtceu.chemical_reactor().inputFluids(Fluid.of('gtceu:chlorine', 1000)).itemInputs('gtceu:cobalt_dust').itemOutputs('gtceu:cobalt_chloride_dust').EUt(60).duration(4 * 20)
 })
 /*
 过筛沸石颗粒粉+1000乙醇=湿过筛沸石颗粒粉+1000绝对乙醇 5*20t 120eu 搅拌 超净

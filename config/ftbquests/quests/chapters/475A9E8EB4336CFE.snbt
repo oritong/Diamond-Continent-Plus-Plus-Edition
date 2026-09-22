@@ -5,10 +5,10 @@
 	group: "10942F8D5FAA0C0E"
 	icon: "botania:life_essence"
 	id: "475A9E8EB4336CFE"
-	order_index: 3
+	order_index: 4
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [ ]
-	title: "人人都喜欢的魔法线——下"
+	title: "人人都喜欢的魔法线——下（未完成）"
 }

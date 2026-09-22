@@ -30,26 +30,35 @@ let tooltip_zh_cn = [
     ['gtceu:digester', '使用白铜后的每个线圈等级可以减少10%能源消耗。\n通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：煮解池'],
     ['gtceu:directional_void_miner', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：定向虚空矿机'],
     ['gtceu:large_metallurgic_infuser', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：冶金富集器，富集提取器，富集灌注器'],
+    ['gtceu:large_rock_breaker', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：碎岩机'],
     ['gtceu:dissolving_tank', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：溶解罐\n当输入和配方不成比例时，该机器将吞入所有输入并在运行完成后不输出任何产出。'],
     ['dont_touch_me:dont_touch_me', '别碰我。'],
     ['kubejs:nether_data', '闪存夹余烬面粉塔可'],
     ['kubejs:end_data', '闪存夹粉碎末地石塔可'],
     ['bettergtae:large_molecular_assembler', '最大并行数：2147483647\n可通过合成样板仓放入合成样板、锻造样板、切石样板。'],
     ['gtceu:large_chemical_plant', '耗时倍数：1.5\n按照线圈温度并行，每提高900K并行x2\n无损超频\n使用白铜后的每个线圈等级可以减少10%能源消耗。\n白铜线圈会使效率降低25%，坎塔尔合金后的每个线圈都会增加50%的速度。\n可用配方类型：大型化学反应釜'],
-    ['gtceu:blaze_blast_furnace', '耗时倍数x0.7\n耗能倍数x0.85\n运行时需每秒提供18x(功率/120)^0.5mB的液态烈焰\n最大并行数固定为256\n无损超频\n超过MV之后的每一级电压，都会将温度提高100K\n可用配方类型：电力高炉'],
-    ['gtceu:blaze_blast_smelter', '耗时倍数x0.7\n耗能倍数x0.85\n运行时需每秒提供36x(功率/120)^0.5mB的液态烈焰\n最大并行数固定为256\n无损超频\n超过MV之后的每一级电压，都会将温度提高100K\n可用配方类型：合金冶炼炉'],
+    ['gtceu:blaze_blast_furnace', '耗时倍数x0.7\n耗能倍数x0.85\n运行时需每秒提供18x(功率/120)^0.5mB的液态烈焰\n最大并行数固定为256\n无损超频\n超过MV之后的每一级电压，都会将温度提高100K\n可用配方类型：电力高炉\n机器贴图来源：GTOCore'],
+    ['gtceu:blaze_blast_smelter', '耗时倍数x0.7\n耗能倍数x0.85\n运行时需每秒提供36x(功率/120)^0.5mB的液态烈焰\n最大并行数固定为256\n无损超频\n超过MV之后的每一级电压，都会将温度提高100K\n可用配方类型：合金冶炼炉\n机器贴图来源：GTOCore'],
     ['gtceu:platdur_s_gate', '通过并行控制仓让机器同时处理多个相同配方。\n仅支持激光仓\n白铜线圈会使效率降低25%，坎塔尔合金后的每个线圈都会增加50%的速度。\n可用配方类型：铂得之门'],
-    ['gtceu:cold_ice_freezer', '耗时倍数x0.7\n耗能倍数x0.85\n运行时需每秒提供72x(功率/120)^0.5mB的液态冰\n最大并行数固定为256\n无损超频\n可用配方类型：真空冷冻机'],
+    ['gtceu:cold_ice_freezer', '耗时倍数x0.7\n耗能倍数x0.85\n运行时需每秒提供72x(功率/120)^0.5mB的液态冰\n最大并行数固定为256\n无损超频\n可用配方类型：真空冷冻机\n机器贴图来源：GTOCore'],
     ['gtceu:clarifier_purification_unit', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：澄清净化单元'],
     ['gtceu:flocculation_purification_unit', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：絮凝净化单元'],
-    ['gtceu:petrochemical_factory', '通过并行控制仓让机器同时处理多个相同配方。\n白铜线圈会使效率降低25%，坎塔尔合金后的每个线圈都会增加50%的速度。\n可用配方类型：石化工厂']
+    ['gtceu:petrochemical_factory', '通过并行控制仓让机器同时处理多个相同配方。\n白铜线圈会使效率降低25%，坎塔尔合金后的每个线圈都会增加50%的速度。\n可用配方类型：石化工厂'],
+    ['superflatcore:radioactive_fluid_tank', '只能存储核废料等部分放射性流体'],
+    ['superflatcore:supercritical_steam_turbine', '机器贴图来源：GTOCore'],
+    ['gtceu:isa_mill', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：湿法碾磨\n机器贴图来源：GTOCore'],
+    ['gtceu:flotation_cell_regulator', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：浮选选矿\n机器贴图来源：GTOCore']
 ]
 let color_tooltip_zh_cn = [
     ['avaritia:infinity_elytra', '"圣城！请带着无翼的我们乘风而起吧！"'],
     ['kubejs:lost_item', '"遗失于时间夹缝的禁忌残响——无相，无名，无记录。任何探知皆为僭越，任何观测皆为诅咒；其内里是连神明都拒写注脚的深渊，唯有无知，方为庇护。"'],
-    ['angelring:angel_ring', '以凡铁与欲望铸成的人造伪翼。飞行并非恩赐，而是对重力的叛逃；每升一尺，便向虚空抵押一分灵魂。你以为是征服，实则天空早已为每个僭越者预留了坠落的坐标。']
+    ['angelring:angel_ring', '以凡铁与欲望铸成的人造伪翼。飞行并非恩赐，而是对重力的叛逃；每升一尺，便向虚空抵押一分灵魂。你以为是征服，实则天空早已为每个僭越者预留了坠落的坐标。'],
+    ['kubejs:vivid_stasis_ingot', '你拿着它。那感觉就像——你经历了数不清的循环。'],
+    ['kubejs:periodicium_ingot', '一即为全，全即为一。'],
+    ['kubejs:abyssal_alloy_ingot', '从那片猩红的世界归来！']
 ]
 let color_tooltip_added = [
+    'gtceu:large_rock_breaker',
     'gtceu:flocculation_purification_unit',
     'gtceu:clarifier_purification_unit',
     'gtceu:cold_ice_freezer',

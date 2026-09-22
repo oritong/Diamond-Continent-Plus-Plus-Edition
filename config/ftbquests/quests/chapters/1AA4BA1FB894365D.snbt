@@ -1626,15 +1626,14 @@
 		}
 		{
 			dependencies: ["3DBDFDF6FA0F3754"]
-			hide_dependency_lines: true
 			id: "1DD02FAA0FE60E2E"
 			tasks: [{
 				id: "57B638EA5656A72C"
 				item: "gtceu:mv_centrifuge"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 3.0d
+			x: 2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["31C6A78070C42C1F"]
@@ -2159,6 +2158,7 @@
 		}
 		{
 			dependencies: ["1A244E61C382C390"]
+			description: ["恭喜你，员工，你即将达到EV，接下来的任务将会变得比较简略，只介绍流程中比较有用的东西"]
 			id: "063FD60FD3B0E34D"
 			tasks: [{
 				id: "7415226AF78C34DF"
@@ -2643,7 +2643,7 @@
 		}
 		{
 			dependencies: ["0173FC868285B307"]
-			description: ["注：药水过滤卡目前尚未设计完成，敬请期待，目前基本可以确定为扫描仪"]
+			description: ["将拥有药水效果的药水过滤卡插入到灌注塔中并启用，你就能一直持续得到相应的BUFF……"]
 			id: "0865F53DE2DEEC4F"
 			tasks: [{
 				id: "654D9B475F399124"
@@ -2727,6 +2727,29 @@
 			}]
 			x: -10.0d
 			y: 1.5d
+		}
+		{
+			dependencies: ["58A983D3D58A5A9F"]
+			id: "0A0CF57A06573878"
+			tasks: [{
+				id: "68B4477389A4906F"
+				item: {
+					Count: 1
+					id: "superflatcore:structure_detect"
+					tag: {
+						error_pos: {
+							pos: [{
+								x: 27
+								y: 13
+								z: -32
+							}]
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
 		}
 	]
 	title: "第二章 第零次工业革命"

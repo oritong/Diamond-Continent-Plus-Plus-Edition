@@ -13,7 +13,7 @@
 			rotation: 0.0d
 			width: 0.4d
 			x: -19.5d
-			y: -6.0d
+			y: -10.5d
 		}
 		{
 			click: "quest_enhance:decorative_anchor:cd64271f-e64d-4388-a91a-7bcf5a14440f"
@@ -40,7 +40,7 @@
 			rotation: 0.0d
 			width: 0.4d
 			x: -11.5d
-			y: -6.0d
+			y: -10.5d
 		}
 		{
 			click: "quest_enhance:decorative_anchor:fd0d65dc-17fd-4fac-9844-c81c8154f192"
@@ -157,6 +157,26 @@
 			reveal_on_hover: 0b
 			source: "q:58ed0aec383ccb5b"
 		}
+		{
+			dependency: "q:734341e526c29224"
+			reveal_on_hover: 0b
+			source: "q:656da9fd638c4257"
+		}
+		{
+			dependency: "q:7e57daf214588503"
+			reveal_on_hover: 0b
+			source: "q:39aeb3be82d80b40"
+		}
+		{
+			dependency: "q:7e57daf214588503"
+			reveal_on_hover: 0b
+			source: "q:33594ea47bac7f95"
+		}
+		{
+			dependency: "q:d0ae5395e4c7556"
+			reveal_on_hover: 0b
+			source: "q:33594ea47bac7f95"
+		}
 	]
 	quest_links: [ ]
 	quests: [
@@ -219,6 +239,7 @@
 			dependencies: ["53238F786AD99BC7"]
 			description: ["速度很快的大冰箱，建议做一台"]
 			id: "4018123B21F150F4"
+			subtitle: "凛冬之舞"
 			tasks: [{
 				id: "7FE921685507C1AF"
 				item: "gtceu:cold_ice_freezer"
@@ -258,8 +279,6 @@
 			description: [
 				"真的非常非常非常非常贵"
 				"这简直就是一个电路板方块！"
-				""
-				"在此版本中，装配线后的流程尚未制作完毕"
 			]
 			id: "0BBBED9DD5C8E974"
 			subtitle: "贵重物品"
@@ -285,13 +304,13 @@
 		}
 		{
 			dependencies: ["434BC97D94CA0EE5"]
-			icon: "gtceu:grade_1_purified_water_bucket"
+			icon: "gtceu:grade_2_purified_water_bucket"
 			id: "24BFE438EDB32EDB"
 			tasks: [{
 				id: "1A935D34E0BC582C"
 				type: "checkmark"
 			}]
-			title: "I·源初涌动之息(1级净化水)"
+			title: "II·微光涤尘之澈(2级净化水)"
 			x: -7.0d
 			y: 1.0d
 		}
@@ -312,8 +331,8 @@
 		}
 		{
 			dependencies: [
-				"0BBBED9DD5C8E974"
 				"58ED0AEC383CCB5B"
+				"5D499B67FE07477A"
 			]
 			id: "4EA9BFFEB616B74D"
 			tasks: [{
@@ -323,7 +342,7 @@
 			}]
 			title: "石化工厂"
 			x: -4.0d
-			y: -2.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["7035DF7FC06FD874"]
@@ -338,7 +357,11 @@
 		}
 		{
 			dependencies: ["0BBBED9DD5C8E974"]
-			description: ["到底是谁导致的往维护仓里塞药片"]
+			description: [
+				"到底是谁导致的往维护仓里塞药片"
+				""
+				"它可以无条件将你的多方块机器速度x2"
+			]
 			id: "66972495194E3FAB"
 			subtitle: "嗑药变强"
 			tasks: [{
@@ -361,7 +384,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: -3.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["47557042D9E07961"]
@@ -402,7 +425,7 @@
 			]
 			title: "铂处理"
 			x: -17.0d
-			y: -5.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["063FD60FD3B0E34D"]
@@ -469,8 +492,8 @@
 				item: "gtmthings:me_export_buffer"
 				type: "item"
 			}]
-			x: -17.0d
-			y: -3.5d
+			x: -18.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["31E976095175561A"]
@@ -540,7 +563,7 @@
 				item: "minecraft:nether_star"
 				type: "item"
 			}]
-			x: -15.5d
+			x: -17.0d
 			y: -5.0d
 		}
 		{
@@ -579,16 +602,15 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["7E57DAF214588503"]
-			hide_dependency_lines: true
+			dependencies: ["5F13831086381854"]
 			id: "47E346F4C3BCA8FE"
 			tasks: [{
 				id: "4FF9422459A8DD39"
 				item: "gtceu:nano_processor_mainframe"
 				type: "item"
 			}]
-			x: -12.5d
-			y: -5.0d
+			x: -15.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["7E57DAF214588503"]
@@ -620,9 +642,9 @@
 		}
 		{
 			dependencies: [
-				"69EEF52C14BAE135"
 				"47E346F4C3BCA8FE"
-				"58CD42021DE4D026"
+				"44039B10587BE157"
+				"69EEF52C14BAE135"
 			]
 			description: [""]
 			id: "25A00F4365FBB2AF"
@@ -631,7 +653,7 @@
 				item: "gtceu:large_gas_collector"
 				type: "item"
 			}]
-			x: -14.0d
+			x: -15.5d
 			y: -5.0d
 		}
 		{
@@ -716,7 +738,10 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["1321C9D60B84316E"]
+			dependencies: [
+				"47E346F4C3BCA8FE"
+				"52EA85B171C9F6E2"
+			]
 			description: ["将并行仓放入大型多方块机器，你就可以让大型多方块机器以并行模式运行配方了"]
 			id: "28D7F4DA1C3BCFD4"
 			tasks: [{
@@ -724,8 +749,8 @@
 				item: "gtceu:iv_parallel_hatch"
 				type: "item"
 			}]
-			x: -18.5d
-			y: -5.0d
+			x: -17.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["7035DF7FC06FD874"]
@@ -874,6 +899,224 @@
 			title: "LuV内容"
 			x: 0.5d
 			y: -0.5d
+		}
+		{
+			dependencies: ["58CD42021DE4D026"]
+			id: "44039B10587BE157"
+			tasks: [{
+				id: "6462F9D1B015B0AA"
+				item: "gtceu:uranium_triplatinum_ingot"
+				type: "item"
+			}]
+			x: -14.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["69EEF52C14BAE135"]
+			id: "52EA85B171C9F6E2"
+			tasks: [{
+				id: "68873E1B88BFAA66"
+				item: "gtceu:quantum_star"
+				type: "item"
+			}]
+			x: -18.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["656DA9FD638C4257"]
+			icon: "gtceu:grade_1_purified_water_bucket"
+			id: "535C4C8765DCC355"
+			tasks: [{
+				id: "0E2EC07795F484BC"
+				type: "checkmark"
+			}]
+			title: "I·源初涌动之息(1级净化水)"
+			x: -12.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["734341E526C29224"]
+			id: "656DA9FD638C4257"
+			tasks: [{
+				id: "794B867EBF864116"
+				item: "gtceu:flocculation_purification_unit"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["535C4C8765DCC355"]
+			id: "5F13831086381854"
+			tasks: [{
+				id: "5D477E6BBC3FA687"
+				item: "gtceu:nano_cpu_chip"
+				type: "item"
+			}]
+			x: -14.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7E57DAF214588503"]
+			id: "39AEB3BE82D80B40"
+			tasks: [{
+				id: "64ED69F3C17313DC"
+				item: "superflatcore:heat_exchanger"
+				type: "item"
+			}]
+			x: -15.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["33594EA47BAC7F95"]
+			icon: "gtceu:reactor_mox_bucket"
+			id: "15B2F4329AE747FC"
+			tasks: [{
+				id: "2B4AD163461A3C9A"
+				type: "checkmark"
+			}]
+			title: "核反应堆燃料"
+			x: -14.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["702D1B4D1A2743BB"]
+			icon: "gtceu:nuclaer_waste_bucket"
+			id: "4900F99EEB81071C"
+			tasks: [{
+				id: "0E973FDCD073F953"
+				type: "checkmark"
+			}]
+			title: "核废料"
+			x: -12.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0D0AE5395E4C7556"]
+			id: "0E9E878894E63387"
+			tasks: [
+				{
+					id: "6F01368BE1914B21"
+					item: "atomicembers:reactor_input"
+					type: "item"
+				}
+				{
+					id: "18EEABB2CE19DB97"
+					item: "atomicembers:reactor_output"
+					type: "item"
+				}
+				{
+					id: "580FD887FF2DEDCB"
+					item: "atomicembers:reactor_pump"
+					type: "item"
+				}
+			]
+			x: -17.0d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"0E9E878894E63387"
+				"15B2F4329AE747FC"
+			]
+			icon: "gtceu:hot_reactor_mox_bucket"
+			id: "4D7C4156C6BA2D0D"
+			tasks: [{
+				id: "55826C7691F7BC54"
+				type: "checkmark"
+			}]
+			title: "热核反应堆燃料"
+			x: -15.5d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"4D7C4156C6BA2D0D"
+				"535C4C8765DCC355"
+				"39AEB3BE82D80B40"
+			]
+			icon: "gtceu:repleted_reactor_mox_bucket"
+			id: "702D1B4D1A2743BB"
+			tasks: [{
+				id: "2CC81BAE78EC5568"
+				type: "checkmark"
+			}]
+			title: "枯竭反应堆燃料"
+			x: -14.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0B61D43354E92CC7"]
+			id: "0D0AE5395E4C7556"
+			tasks: [{
+				id: "5F7BAAEDA025FFD0"
+				item: "superflatcore:radioactive_fluid_tank"
+				type: "item"
+			}]
+			x: -18.5d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"7E57DAF214588503"
+				"0D0AE5395E4C7556"
+			]
+			id: "33594EA47BAC7F95"
+			tasks: [
+				{
+					id: "6D0D7FAD84E8B4B3"
+					item: "superflatcore:radioactive_fluid_input_hatch"
+					type: "item"
+				}
+				{
+					id: "0C5164B81FD3B292"
+					item: "superflatcore:radioactive_fluid_output_hatch"
+					type: "item"
+				}
+			]
+			title: "放射性物质仓"
+			x: -12.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["19DB31004C991895"]
+			id: "0B61D43354E92CC7"
+			tasks: [{
+				id: "355C330FC6DB1A7C"
+				item: "mekanism_extras:enriched_lead"
+				type: "item"
+			}]
+			x: -18.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0B61D43354E92CC7"]
+			id: "1A0D0B13466C94AB"
+			tasks: [
+				{
+					id: "7F0898DF3EA281ED"
+					item: "mekanism:hazmat_mask"
+					type: "item"
+				}
+				{
+					id: "4B5A019B7C5500ED"
+					item: "mekanism:hazmat_gown"
+					type: "item"
+				}
+				{
+					id: "0E3DAC421B2B40C2"
+					item: "mekanism:hazmat_pants"
+					type: "item"
+				}
+				{
+					id: "275906E081EBF6D9"
+					item: "mekanism:hazmat_boots"
+					type: "item"
+				}
+			]
+			title: "防辐射套装"
+			x: -17.0d
+			y: -8.0d
 		}
 	]
 	title: "第三章 量子神秘仪式（未完成）"

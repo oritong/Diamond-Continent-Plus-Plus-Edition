@@ -1727,7 +1727,7 @@ ServerEvents.recipes(e => {
         E: '#gtceu:circuits/hv',
         F: 'gtceu:mv_field_generator'
     })
-    e.shaped('gtceu:mv_glimmer_collector', [
+    e.shaped('gtceu:hv_glimmer_collector', [
         'ABA',
         'CDC',
         'EFE'
@@ -1738,6 +1738,18 @@ ServerEvents.recipes(e => {
         D: 'gtceu:hv_machine_hull',
         E: '#gtceu:circuits/ev',
         F: 'gtceu:hv_field_generator'
+    })
+    e.shaped('gtceu:ev_glimmer_collector', [
+        'ABA',
+        'CDC',
+        'EFE'
+    ], {
+        A: 'gtceu:ev_electric_pump',
+        B: 'gtceu:magnetic_steel_plate',
+        C: 'gtceu:ev_electric_motor',
+        D: 'gtceu:ev_machine_hull',
+        E: '#gtceu:circuits/ev',
+        F: 'gtceu:ev_field_generator'
     })
     e.shaped('gtceu:assembly_line', [
         'ABA',
@@ -1949,5 +1961,37 @@ ServerEvents.recipes(e => {
         E: 'gtceu:large_autoclave',
         F: 'gtceu:quantum_eye',
         G: 'gtceu:large_solidifier'
+    })
+    e.shaped('tgears:propeller_cast', [
+        '  A',
+        ' B ',
+        'C  '
+    ], {
+        A: '#gtceu:tools/crafting_hammers',
+        B: 'gtceu:gold_plate',
+        C: '#gtceu:tools/crafting_wire_cutters'
+    })
+    e.shaped('pylons:potion_filter', [
+        'ABA',
+        'CDC',
+        'EFE'
+    ], {
+        A: 'gtceu:titanium_bolt',
+        B: 'gtceu:dense_obsidian_plate',
+        C: 'gtceu:double_titanium_nitride_ceramic_plate',
+        D: 'ae2:advanced_card',
+        E: 'gtceu:black_bronze_screw',
+        F: 'minecraft:ender_eye'
+    })
+    e.shaped('superflatcore:structure_detect', [
+        ' A ',
+        'BCD',
+        ' E '
+    ], {
+        A: '#gtceu:circuits/ulv',
+        B: 'minecraft:blue_dye',
+        C: 'gtmthings:advanced_terminal',
+        D: 'minecraft:red_dye',
+        E: 'minecraft:lever'
     })
 })

@@ -740,6 +740,7 @@
 	quests: [
 		{
 			id: "283050519B375121"
+			secret: true
 			tasks: [{
 				id: "050C79891B5A1725"
 				type: "checkmark"

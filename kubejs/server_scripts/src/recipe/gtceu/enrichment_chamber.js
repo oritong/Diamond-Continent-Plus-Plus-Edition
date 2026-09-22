@@ -1,7 +1,8 @@
 let recipe_enrichment_chamber = [
     ['mekanism:enriched_redstone', 'minecraft:redstone'],
     ['mekanism:enriched_diamond', 'mekanism:dust_diamond'],
-    ['mekanism:enriched_refined_obsidian', 'mekanism:dust_refined_obsidian']
+    ['mekanism:enriched_refined_obsidian', 'mekanism:dust_refined_obsidian'],
+    ['mekanism_extras:enriched_lead', 'gtceu:lead_dust']
 ]
 
 ServerEvents.recipes(e => {

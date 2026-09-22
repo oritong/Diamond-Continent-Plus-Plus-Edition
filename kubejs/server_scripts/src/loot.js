@@ -1,5 +1,6 @@
 LootJS.modifiers(e => {
     e.addBlockLootModifier('minecraft:infested_stone').addSequenceLoot(LootEntry.of('minecraft:cobblestone').when((c) => c.randomChance(0.5)))
+    e.addEntityLootModifier('minecraft:silverfish').addLoot(LootEntry.of('kubejs:stone_essence').when((c) => c.randomChance(0.4)))
     //e.addBlockLootModifier('minecraft:deepslate_diamond_ore').matchMainHand('#forge:tools/wrench').addSequenceLoot(LootEntry.of('gtceu:small_diamond_dust').when((c) => c.randomChance(0.8)),LootEntry.of('gtceu:small_diamond_dust').when((c) => c.randomChance(0.6)),LootEntry.of('gtceu:small_diamond_dust').when((c) => c.randomChance(0.4)),LootEntry.of('gtceu:small_diamond_dust').when((c) => c.randomChance(0.2)))
     //e.addBlockLootModifier('minecraft:diamond_ore').addSequenceLoot(LootEntry.of('gtceu:small_diamond_dust').when((c) => c.randomChance(0.8)),LootEntry.of('gtceu:small_diamond_dust').when((c) => c.randomChance(0.6)),LootEntry.of('gtceu:small_diamond_dust').when((c) => c.randomChance(0.4)),LootEntry.of('gtceu:small_diamond_dust').when((c) => c.randomChance(0.2)))
 })

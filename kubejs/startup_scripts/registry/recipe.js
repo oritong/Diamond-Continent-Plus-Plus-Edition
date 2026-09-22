@@ -14,4 +14,6 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', e=>{
     e.create('clarifier_purification_unit').setEUIO('in').setMaxIOSize(2, 3, 2, 6).setSlotOverlay(false, false, GuiTextures.SOLIDIFIER_OVERLAY).setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT).setSound(GTSoundEntries.BOILER)
     e.create('flocculation_purification_unit').setEUIO('in').setMaxIOSize(1, 3, 1, 1).setSlotOverlay(false, false, GuiTextures.SOLIDIFIER_OVERLAY).setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT).setSound(GTSoundEntries.BOILER)
     e.create('petrochemical_factory').setEUIO('in').setMaxIOSize(0, 0, 2, 12).setSlotOverlay(false, false, GuiTextures.SOLIDIFIER_OVERLAY).setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT).setSound(GTSoundEntries.BOILER)
+    e.create('isa_mill').setEUIO('in').setMaxIOSize(2, 1, 1, 0).setSlotOverlay(false, false, GuiTextures.SOLIDIFIER_OVERLAY).setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT).setSound(GTSoundEntries.BOILER)
+    e.create('flotation_cell_regulator').setEUIO('in').setMaxIOSize(2, 0, 1, 1).setSlotOverlay(false, false, GuiTextures.SOLIDIFIER_OVERLAY).setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT).setSound(GTSoundEntries.BOILER)
 })

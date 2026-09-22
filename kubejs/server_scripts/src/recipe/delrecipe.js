@@ -370,7 +370,9 @@ let banthings = [
     "ironfurnaces:augment_speed",
     "ironfurnaces:augment_fuel",
     'botania:travel_belt',
-    'sophisticatedbackpacks:battery_upgrade'
+    'sophisticatedbackpacks:battery_upgrade',
+    'gtceu:nano_cpu_chip',
+    'gtceu:infinite_water_cover'
 ]
 let banlists = [
     'minecraft:crafting_table',
@@ -613,7 +615,10 @@ let banlists = [
     'gtceu:extractor/extract_andesite_alloy_dust',
     'tconstruct:smeltery/alloys/molten_netherite',
     'tconstruct:smeltery/alloys/molten_nicrosil',
-    'create:crafting/kinetics/propeller'
+    'create:crafting/kinetics/propeller',
+    'tgears:filling/propeller/iron',
+    'tgears:casting/propeller/iron',
+    'tgears:mixing/slime/sky'
 ]
 let ban_gt_tools = [
     'pickaxe',

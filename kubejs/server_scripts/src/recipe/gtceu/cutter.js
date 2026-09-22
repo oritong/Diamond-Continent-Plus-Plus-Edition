@@ -1,6 +1,7 @@
 //切割机
 let purifiedWaterCutting = [
-    ['gtceu:qbit_cpu_wafer', '4x gtceu:qbit_cpu_chip', 1920, 45, 1]
+    ['gtceu:nano_cpu_wafer', '8x gtceu:nano_cpu_chip', 480, 45, 1],
+    ['gtceu:qbit_cpu_wafer', '4x gtceu:qbit_cpu_chip', 1920, 45, 2]
 ]
 // [物品输入, 物品输出, EU/t, 基础时间(秒), 净化水起始等级]
 ServerEvents.recipes(e => {

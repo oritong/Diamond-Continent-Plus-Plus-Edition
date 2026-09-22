@@ -1,4 +1,26 @@
+const coils = [
+    ["abyssal_alloy", "32500", "16", "8"],
+    ["periodicium", "114514", "64", "9"],
+    ["infinity", "1919810", "128", "10"]
+]
+
 StartupEvents.registry('block', e => {
+    coils.forEach((coil) => {
+        e.create(coil[0] + "_coil_block", "gtceu:coil")
+            .texture("kubejs:block/" + coil[0] + "_coil_block")
+            .temperature(coil[1])
+            .energyDiscount(8)
+            .level(coil[2])
+            .tier(coil[3])
+            .coilMaterial(() => GTMaterials.get(coil[0]))
+            .tagBlock("mineable/pickaxe")
+            .tagBlock("forge:mineable/wrench")
+            .hardness(5)
+            .requiresTool(true)
+            .soundType("metal")
+            .mapColor("metal")
+            .noValidSpawns(true)
+    })
     e.create('minecart:stone').textureAll('minecraft:block/stone')
     e.create('machine_core_1').hardness(2).tagBlock('minecraft:mineable/pickaxe')
     e.create('machine_core_2').hardness(3).tagBlock('minecraft:mineable/pickaxe')
@@ -18,5 +40,12 @@ StartupEvents.registry('block', e => {
     e.create('dimension_connection_casing').soundType("stone").mapColor("metal").tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").requiresTool(true)
     e.create('blaze_casing').soundType("stone").mapColor("metal").tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").requiresTool(true)
     e.create('cold_ice_casing').soundType("stone").mapColor("metal").tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").requiresTool(true)
-    e.create('minecart:diamond_ore')
+    e.create('minecart:diamond_ore').textureAll('minecraft:block/diamond_ore')
+    e.create('inconel_625_gearbox').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
+    e.create('inconel_625_pipe').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
+    e.create('inconel_625_casing').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
+    e.create('hastelloy_n_75_gearbox').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
+    e.create('hastelloy_n_75_pipe').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
+    e.create('hastelloy_n_75_casing').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
+    e.create('flotation_cell').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
 })

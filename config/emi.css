@@ -327,12 +327,14 @@
 	 */
 	view-recipes: "key.mouse.4";
 	view-recipes: "key.mouse.left";
+	view-recipes: "key.keyboard.r";
 
 	/**
 	 * Display the recipes that can be created using a stack.
 	 */
 	view-uses: "key.mouse.5";
 	view-uses: "key.mouse.right";
+	view-uses: "key.keyboard.u";
 
 	/**
 	 * Favorite the item to display on the side of the screen opposite of recipies for

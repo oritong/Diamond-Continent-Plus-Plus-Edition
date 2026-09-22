@@ -1,5 +1,9 @@
 let key_zh_cn = [
     ['block.minecart.stone', '§o石头'],
+    ['block.minecart.diamond_ore', '§o钻石矿石'],
+    ['block.kubejs.abyssal_alloy_coil_block', '渊狱合金线圈方块'],
+    ['block.kubejs.periodicium_coil_block', '§9錭錤錶线圈方块'],
+    ['block.kubejs.infinity_coil_block', '§c无尽线圈方块'],
     ["kubejs.multiblock.dtpf.coil_parallel", "同时处理至多%s个配方"],
     ['oritong.menu.back', '再见，只为再见'],
     ['oritong.menu.single', '孤寂旅途'],
@@ -79,7 +83,12 @@ let item_js_key_zh_cn = [
     ['stainless_upgrade', '不锈钢升级'],
     ['titanium_upgrade', '钛升级'],
     ['tungsten_steel_upgrade', '钨钢升级'],
-    ['incomplete_dense_steel_plate', '致密钢板（半成品）']
+    ['incomplete_dense_steel_plate', '致密钢板（半成品）'],
+    ['vivid_stasis_ingot', '生动/停滞锭'],
+    ['periodicium_ingot', '§9錭錤錶锭§r'],
+    ['stone_essence', '石头精华'],
+    ['abyssal_alloy_ingot', '渊狱合金锭'],
+    ['empty_pellet', '空靶丸容器']
 ]
 let item_ori_key_zh_cn = [
     ['steel_upgrade_smithing_template', '钢升级锻造模板'],
@@ -104,7 +113,14 @@ let block_js_key_zh_cn = [
     ['dimensional_bridge_casing', '维度桥接方块'],
     ['containment_field_generator', '遏制场发生器'],
     ['blaze_casing', '炽炎机械方块'],
-    ['cold_ice_casing', '凛冰机械方块']
+    ['cold_ice_casing', '凛冰机械方块'],
+    ['inconel_625_gearbox', '镍铬基合金-625机械齿轮箱方块'],
+    ['inconel_625_pipe', '镍铬基合金-625分散管道方块'],
+    ['inconel_625_casing', '镍铬基合金-625机器外壳'],
+    ['flotation_cell', '浮选矿池单元'],
+    ['hastelloy_n_75_casing', '哈斯特洛伊合金-N75防水机器外壳'],
+    ['hastelloy_n_75_pipe', '哈斯特洛伊合金-N75管道方块'],
+    ['hastelloy_n_75_gearbox', '哈斯特洛伊合金-N75齿轮箱方块']
 ]
 let material_gt_key_zh_cn = [
     ['caminite_brick', '方镁矾'],
@@ -123,6 +139,9 @@ let material_gt_key_zh_cn = [
     ['titanium_nitride_ceramic', '氮化钛陶瓷'],
     ['tungsten_tetraboride_ceramic', '四硼化钨陶瓷'],
     ['tungsten_tetraboride_mixture', '四硼化钨混合物'],
+    ['hastelloy_n_75', '哈斯特洛伊合金-N75'],
+    ['inconel_792', '镍铬基合金-792'],
+    ['inconel_625', '镍铬基合金-625'],
     ['sodium_hydroxide_solution', '氢氧化钠溶液'],
     ['absolute_ethanol', '绝对乙醇'],
     ['wet_sieved_zeolite_powder', '湿过筛沸石颗粒'],
@@ -274,7 +293,28 @@ let material_gt_key_zh_cn = [
     ['grade_5_purified_water', 'V·深寒凝萃之华(5级净化水)'],
     ['grade_6_purified_water', 'VI·超维滤净之析(6级净化水)'],
     ['grade_7_purified_water', 'VII·星辉盈渊之沁(7级净化水)'],
-    ['grade_8_purified_water', 'VIII·太虚归真之寂(8级净化水)']
+    ['grade_8_purified_water', 'VIII·太虚归真之寂(8级净化水)'],
+    ['supercritical_steam', '超临界蒸汽'],
+    ['vivid_stasis', '生动/停滞'],
+    ['double_m_alloy', '𨩇铜合金'],
+    ['double_w_alloy', '钕铜合金'],
+    ['periodicium', '§9錭錤錶§r'],
+    ['abyssal_alloy', '渊狱合金'],
+    ['dawnstone', '黎明石'],
+    ['nuclaer_waste', '核废料'],
+    ['reactor_mox', 'MOX核反应堆燃料'],
+    ['hot_reactor_mox', '热MOX核反应堆燃料'],
+    ['repleted_reactor_mox', '枯竭MOX核反应堆燃料'],
+    ['reactor_uranium', '铀基核反应堆燃料'],
+    ['hot_reactor_uranium', '热铀基核反应堆燃料'],
+    ['repleted_reactor_uranium', '枯竭铀基核反应堆燃料'],
+    ['reactor_thorium', '钍基核反应堆燃料'],
+    ['hot_reactor_thorium', '热钍基核反应堆燃料'],
+    ['repleted_reactor_thorium', '枯竭钍基核反应堆燃料'],
+    ['reactor_naquadah', '硅岩核反应堆燃料'],
+    ['hot_reactor_naquadah', '热硅岩核反应堆燃料'],
+    ['repleted_reactor_naquadah', '枯竭硅岩核反应堆燃料'],
+    ['enriched_lead', '富集铅']
 ]
 let fluid_js_zh_cn = [
     ['glimmer', '"微光"']
@@ -301,7 +341,9 @@ let gt_machine_zh_cn = [
     ['cold_ice_freezer', '凛冰冷冻机'],
     ['clarifier_purification_unit', '澄清净化单元'],
     ['flocculation_purification_unit', '絮凝净化单元'],
-    ['petrochemical_factory', '石化工厂']
+    ['petrochemical_factory', '石化工厂'],
+    ['isa_mill', '艾萨研磨机'],
+    ['flotation_cell_regulator', '工业浮选机']
 ]
 let gt_recipe_type_zh_cn = [
     ['pcb_factory', 'PCB工厂'],
@@ -318,7 +360,9 @@ let gt_recipe_type_zh_cn = [
     ['platdur_s_gate', '铂得之门'],
     ['clarifier_purification_unit', '澄清净化单元'],
     ['flocculation_purification_unit', '絮凝净化单元'],
-    ['petrochemical_factory', '石化工厂']
+    ['petrochemical_factory', '石化工厂'],
+    ['isa_mill', '湿法碾磨'],
+    ['flotation_cell_regulator', '浮游选矿']
 ]
 let machine_single_zh_cn = [
     ['enrichment_infuser', '富集灌注器'],

@@ -7,4 +7,6 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.centrifuge().itemInputs('4x gtceu:quartzite_dust').itemOutputs('2x mekanism:dust_quartz', 'gtceu:mica_dust', 'gtceu:biotite_dust').duration(3*20).EUt(48)
     e.recipes.gtceu.centrifuge('gtceu:decomposition_centrifuging__realgar').itemInputs('2x gtceu:realgar_dust').itemOutputs("gtceu:arsenic_dust", "gtceu:sulfur_dust", "gtceu:small_antimony_dust").duration(7.95*20).EUt(30)
     e.recipes.gtceu.centrifuge().itemInputs('8x mekanism:dust_diamond').itemOutputs('3x gtceu:graphite_dust').duration(38*20).EUt(15)
+
+    
 })

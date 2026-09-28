@@ -1,0 +1,10 @@
+#Base wind generator output in EU/t. Changes apply to newly placed generators.
+#Range: 1 ~ 32768
+windGeneratorBaseProduction = 64
+#Wind rotor durability lost per second while generating.
+#Range: 0 ~ 32768
+windGeneratorActiveRotorWear = 6
+#Wind rotor durability lost per second while the energy buffer is full.
+#Range: 0 ~ 32768
+windGeneratorFullRotorWear = 2
+

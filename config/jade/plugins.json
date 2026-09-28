@@ -126,9 +126,6 @@
     "energy": true,
     "tooltip_renderer": true
   },
-  "modern_overclock_for_gtm": {
-    "mi_overclock": true
-  },
   "pipez": {
     "pipe": true
   },
@@ -137,6 +134,12 @@
   },
   "replication": {
     "matter_tank": true
+  },
+  "conveyor_belt_plus": {
+    "chute_redstone": true,
+    "belt_contents": true,
+    "splitter_contents": true,
+    "chute_filters": true
   },
   "mekanismcardboardtooltip": {
     "cardboard_box": true
@@ -184,13 +187,5 @@
   },
   "jadeaddons": {
     "equipment_requirement": ""
-  },
-  "mysticalagradditions": {
-    "infused_farmland": true
-  },
-  "mysticalagriculture": {
-    "infused_farmland": true,
-    "crop": true,
-    "inferium_crop": true
   }
 }

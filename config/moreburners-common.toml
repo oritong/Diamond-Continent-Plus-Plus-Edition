@@ -43,7 +43,7 @@
 		#The amount of energy consumed per tick.
 		energy_cost = 80
 		#The value to multiply on the energy consumed per tick when heating.
-		energy_multiplier_1 = 1.5
+		energy_multiplier_1 = 1.0
 		#The value to multiply on the energy consumed per tick when super heating.
 		energy_multiplier_2 = 2.0
 		#The amount of heat gained per second when consuming energy.

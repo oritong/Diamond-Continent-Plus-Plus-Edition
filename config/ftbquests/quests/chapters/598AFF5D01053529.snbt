@@ -42,7 +42,7 @@
 	quests: [
 		{
 			description: [
-				"本包生物不自然生成 天气不改变 地图固定 时间固定 难度固定简单 开启作弊 死亡不掉落 终为白日"
+				"本包生物不自然生成 天气不改变 地图固定 时间固定 难度默认简单 开启作弊 死亡不掉落 终为白日"
 				""
 				"应急物品里每过一段时间可以领取几个土力架"
 				""
@@ -136,6 +136,9 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1787068883938.png width:199 height:136 align:center fit:true}"
 				""
 				"请注意将机器的编程电路改为1，否则机器不会运行！"
+				""
+				"GUI内拿着容器左键可以输入输出机器流体槽内的流体！"
+				"比如鼠标点击空桶，然后再点击多于1000mB微光的输出槽"
 			]
 			id: "4C1ABDA76D9BB434"
 			rewards: [
@@ -222,8 +225,8 @@
 		{
 			dependencies: ["40758DC488854E69"]
 			description: [
-				"我们可以注意到，石头里满是蠹虫，这是这个世界的诅咒导致的，但是你的扳手一拍也是一百伤害"
-				"有时，蠹虫会掉落一些下级精华，你可以通过它快速复制圆石"
+				"我们可以注意到，石头里满是蠹虫，这是这个世界的诅咒导致的"
+				"有时，蠹虫会掉落一些石头精华，你可以通过它快速复制圆石"
 			]
 			id: "01552BF7F242DB97"
 			rewards: [
@@ -400,7 +403,11 @@
 		}
 		{
 			dependencies: ["4453F5B69B50FD31"]
-			description: ["把液态铁浇在铁粒上，你就能获得锻铁锭了"]
+			description: [
+				"把液态铁浇在铁粒上，你就能获得锻铁锭了"
+				""
+				"{image:quest_enhance:textures/ftb/clipboard_1790442526744.png width:199 height:249 align:center fit:true}"
+			]
 			id: "3AECA1B1629F7C53"
 			rewards: [
 				{
@@ -506,7 +513,7 @@
 		{
 			dependencies: ["763B0D1E26284360"]
 			description: [
-				"工作台里手搓出玫瑰金"
+				"工作台里手搓出玫瑰金粉"
 				"然后将液态玫瑰金浇筑在钻石板上"
 				"就得到了黎明石"
 			]
@@ -1461,7 +1468,7 @@
 				"7D83EFAAC499A29E"
 			]
 			description: [
-				"缺陷发电机效率为20FE/t。大概不是很抗用"
+				"缺陷发电机效率为18FE/t。大概不是很抗用"
 				""
 				"{image:quest_enhance:textures/ftb/clipboard_1785749378177.png width:199 height:115 align:center fit:true}"
 				"{image:quest_enhance:textures/ftb/clipboard_1785749394696.png width:199 height:117 align:center fit:true}"
@@ -1957,7 +1964,13 @@
 				"4C1ABDA76D9BB434"
 				"5ED754B9534DF786"
 			]
-			description: ["蓝金石，旧时被看作是“苍穹之瞳”与灵界碑石，其棱角分明的晶粒常被祭司嵌于法器或视为星位指引之物。如今工业上常用来制取钠盐与铝盐，或作为特种玻璃与陶瓷坯体的助熔掺料。"]
+			description: [
+				"蓝金石，旧时被看作是“苍穹之瞳”与灵界碑石，其棱角分明的晶粒常被祭司嵌于法器或视为星位指引之物。如今工业上常用来制取钠盐与铝盐，或作为特种玻璃与陶瓷坯体的助熔掺料。"
+				""
+				"将钻石粉丢入到微光中等待一小段时间，就能转化到蓝金石了"
+				""
+				"{image:quest_enhance:textures/ftb/clipboard_1790437462048.png width:199 height:157 align:center fit:true}"
+			]
 			id: "28664F60762A4178"
 			tasks: [{
 				id: "4E57F37A879E6CFB"
@@ -2137,6 +2150,7 @@
 				"7CA46AA30826D8E2"
 			]
 			dependency_requirement: "one_completed"
+			description: ["是的，你可以用熔炉烧成金锭来进行这一条线路的转化"]
 			id: "41DB3559E16C803B"
 			tasks: [{
 				id: "01C171E76F608032"
@@ -2152,6 +2166,7 @@
 				"41DB3559E16C803B"
 			]
 			dependency_requirement: "one_completed"
+			description: ["是的，你可以用熔炉烧成银锭来进行这一条线路的转化"]
 			id: "7B974AF4BBD29C1A"
 			tasks: [{
 				id: "3BBCAF21BF5B0032"
@@ -2167,6 +2182,7 @@
 				"7B974AF4BBD29C1A"
 			]
 			dependency_requirement: "one_completed"
+			description: ["是的，你可以用熔炉烧成铁锭来进行这一条线路的转化"]
 			id: "044120EFE92736C4"
 			tasks: [{
 				id: "2999286123D10D54"
@@ -2182,6 +2198,7 @@
 				"044120EFE92736C4"
 			]
 			dependency_requirement: "one_completed"
+			description: ["是的，你可以用熔炉烧成铜锭来进行这一条线路的转化"]
 			id: "65A1D327C480C448"
 			tasks: [{
 				id: "20C20D7AA496C499"
@@ -2197,6 +2214,7 @@
 				"65A1D327C480C448"
 			]
 			dependency_requirement: "one_completed"
+			description: ["是的，你可以用熔炉烧成锡锭来进行这一条线路的转化"]
 			id: "462DB71BD135AEAE"
 			tasks: [{
 				id: "6803BB5D5E792CDE"
@@ -2212,6 +2230,7 @@
 				"462DB71BD135AEAE"
 			]
 			dependency_requirement: "one_completed"
+			description: ["是的，你可以用熔炉烧成铅锭来进行这一条线路的转化"]
 			id: "7ED39B32CFB9F219"
 			tasks: [{
 				id: "73BABF1C16A2CCCF"
@@ -2227,6 +2246,7 @@
 				"7ED39B32CFB9F219"
 			]
 			dependency_requirement: "one_completed"
+			description: ["是的，你可以用熔炉烧成锌锭来进行这一条线路的转化"]
 			id: "65EE00CC9FD7D7D9"
 			tasks: [{
 				id: "1B78E7ABF6AFAE90"
@@ -2242,6 +2262,7 @@
 				"65EE00CC9FD7D7D9"
 			]
 			dependency_requirement: "one_completed"
+			description: ["是的，你可以用熔炉烧成镍锭来进行这一条线路的转化"]
 			id: "7AD58A693BD554CA"
 			tasks: [{
 				id: "1AF16702877F83E4"
@@ -2278,6 +2299,8 @@
 			description: [
 				"你可以左键长按石头来直接破坏"
 				"就是里面有点惊喜"
+				""
+				"你的扳手在打伤害这一块还是很强的，为什么不试试呢？"
 			]
 			id: "40758DC488854E69"
 			tasks: [{
@@ -2439,7 +2462,10 @@
 		}
 		{
 			dependencies: ["131B7946472C9B2D"]
-			description: ["{image:quest_enhance:textures/ftb/clipboard_1787927242950.png width:199 height:150 align:center fit:true}"]
+			description: [
+				"{image:quest_enhance:textures/ftb/clipboard_1787927242950.png width:199 height:150 align:center fit:true}"
+				"使用白雏菊转化钻石块"
+			]
 			id: "1E626387A015A944"
 			tasks: [{
 				id: "1453C01731521782"

@@ -93,17 +93,6 @@
 			y: -4.0d
 		}
 		{
-			description: ["无消耗发电，1台3.3ALV，强完了，但是要通过魔法解锁"]
-			id: "2E446B1B107B55EB"
-			tasks: [{
-				id: "35544458EBB322E7"
-				item: "mekanismgenerators:wind_generator"
-				type: "item"
-			}]
-			x: -1.5d
-			y: -2.5d
-		}
-		{
 			description: ["但是我其实不推荐这个……"]
 			id: "17CAB09E72A51D66"
 			tasks: [{
@@ -285,6 +274,33 @@
 			}]
 			x: -7.5d
 			y: 6.5d
+		}
+		{
+			description: ["你需要制作风力转子并且放在机器GUI右下角的物品槽内才能发电"]
+			icon: "superflatcore:wind_generator"
+			id: "59E1BD1CDB23ACE0"
+			tasks: [
+				{
+					id: "52E4589F921F3277"
+					item: "superflatcore:wind_generator"
+					type: "item"
+				}
+				{
+					id: "50FE8D9783D962E9"
+					item: {
+						Count: 1
+						id: "ftbfiltersystem:smart_filter"
+						tag: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:wind_rotors)"
+						}
+					}
+					match_nbt: true
+					title: "Any #forge:wind_rotors"
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -2.5d
 		}
 	]
 	title: "发电"

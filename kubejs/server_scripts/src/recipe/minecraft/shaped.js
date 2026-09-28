@@ -1773,7 +1773,7 @@ ServerEvents.recipes(e => {
     e.shaped('kubejs:wood_upgrade', [
         'ABA',
         'ACA',
-        'ABA'
+        'AAA'
     ], {
         A: 'kubejs:wood_ingot',
         B: 'kubejs:wood_block',
@@ -1782,7 +1782,7 @@ ServerEvents.recipes(e => {
     e.shaped('kubejs:bronze_upgrade', [
         'ABA',
         'ACA',
-        'ABA'
+        'AAA'
     ], {
         A: 'gtceu:bronze_ingot',
         B: 'gtceu:bronze_block',
@@ -1791,7 +1791,7 @@ ServerEvents.recipes(e => {
     e.shaped('kubejs:steel_upgrade', [
         'ABA',
         'ACA',
-        'ABA'
+        'AAA'
     ], {
         A: 'mekanism:ingot_steel',
         B: 'gtceu:steel_block',
@@ -1800,7 +1800,7 @@ ServerEvents.recipes(e => {
     e.shaped('kubejs:aluminium_upgrade', [
         'ABA',
         'ACA',
-        'ABA'
+        'AAA'
     ], {
         A: 'gtceu:aluminium_ingot',
         B: 'gtceu:aluminium_block',
@@ -1809,7 +1809,7 @@ ServerEvents.recipes(e => {
     e.shaped('kubejs:stainless_upgrade', [
         'ABA',
         'ACA',
-        'ABA'
+        'AAA'
     ], {
         A: 'gtceu:stainless_steel_ingot',
         B: 'gtceu:stainless_steel_block',
@@ -1818,7 +1818,7 @@ ServerEvents.recipes(e => {
     e.shaped('kubejs:titanium_upgrade', [
         'ABA',
         'ACA',
-        'ABA'
+        'AAA'
     ], {
         A: 'gtceu:titanium_ingot',
         B: 'gtceu:titanium_block',
@@ -1827,7 +1827,7 @@ ServerEvents.recipes(e => {
     e.shaped('kubejs:tungsten_steel_upgrade', [
         'ABA',
         'ACA',
-        'ABA'
+        'AAA'
     ], {
         A: 'gtceu:tungsten_steel_ingot',
         B: 'gtceu:tungsten_steel_block',
@@ -1878,15 +1878,6 @@ ServerEvents.recipes(e => {
         A: 'minecraft:diamond',
         B: 'minecraft:cobblestone',
         C: 'minecraft:diamond_block'
-    })
-    e.shaped('botania:crafting_halo', [
-        'ABA',
-        'BCB',
-        'ABA'
-    ], {
-        A: 'botania:mana_powder',
-        B: 'botania:manasteel_ingot',
-        C: 'minecraft:crafting_table'
     })
     e.shaped('botania:apothecary_default', [
         'AAA',
@@ -1993,5 +1984,109 @@ ServerEvents.recipes(e => {
         C: 'gtmthings:advanced_terminal',
         D: 'minecraft:red_dye',
         E: 'minecraft:lever'
+    })
+    e.shaped('mekanism:hazmat_mask', [
+        'ABA',
+        'C C',
+        '   '
+    ], {
+        A: 'gtceu:double_lead_plate',
+        B: 'gtceu:polyethylene_block',
+        C: 'gtceu:double_stainless_steel_plate'
+    })
+    e.shaped('mekanism:hazmat_gown', [
+        'A A',
+        'ABA',
+        'CDC'
+    ], {
+        A: 'gtceu:double_stainless_steel_plate',
+        B: 'gtceu:polyethylene_block',
+        C: 'gtceu:double_lead_plate',
+        D: 'gtceu:double_titanium_nitride_ceramic_plate'
+    })
+    e.shaped('mekanism:hazmat_pants', [
+        'ABA',
+        'C C',
+        'D D'
+    ], {
+        A: 'gtceu:double_titanium_nitride_ceramic_plate',
+        B: 'gtceu:polyethylene_block',
+        C: 'gtceu:double_lead_plate',
+        D: 'gtceu:double_stainless_steel_plate'
+    })
+    e.shaped('mekanism:hazmat_boots', [
+        '   ',
+        'A A',
+        'B B'
+    ], {
+        A: 'gtceu:double_lead_plate',
+        B: 'gtceu:double_stainless_steel_plate'
+    })
+    e.shaped('mekanism:dynamic_valve', [
+        'A A',
+        ' B ',
+        'A A'
+    ], {
+        A: 'mekanism:dynamic_tank',
+        B: '#gtceu:circuits/ulv'
+    })
+    e.shaped('sophisticatedbackpacks:upgrade_base', [
+        'ABC',
+        'DED',
+        'CBA'
+    ], {
+        A: 'gtceu:bronze_plate',
+        B: 'gtceu:steel_rod',
+        C: 'minecraft:orange_dye',
+        D: 'gtceu:iron_rod',
+        E: 'minecraft:paper'
+    })
+    e.shaped('botania:crafting_halo', [
+        'ABC',
+        'DED',
+        'CBA'
+    ], {
+        A: 'botania:mana_powder',
+        B: 'tconstruct:pig_iron_ingot',
+        C: 'botania:mana_diamond',
+        D: 'gtceu:long_manasteel_rod',
+        E: 'minecraft:crafting_table'
+    })
+    e.shaped('botania:open_bucket', [
+        'A B',
+        'CDC',
+        ' C '
+    ], {
+        A: '#gtceu:tools/crafting_hammers',
+        B: '#gtceu:tools/crafting_wire_cutters',
+        C: 'tconstruct:pig_iron_ingot',
+        D: 'botania:mana_void'
+    })
+    e.shaped('ars_nouveau:enchanting_apparatus', [
+        'ABA',
+        'ACA',
+        'ABA'
+    ], {
+        A: 'gtceu:magical_gold_ingot',
+        B: 'ars_nouveau:sourcestone',
+        C: 'botania:mana_diamond_block'
+    })
+    e.shaped('botania:mana_ring', [
+        'ABC',
+        'BDB',
+        'CBE'
+    ], {
+        A: 'botania:mana_diamond',
+        B: 'tconstruct:pig_iron_nugget',
+        C: 'gtceu:manasteel_rod',
+        D: 'botania:mana_tablet',
+        E: 'gtceu:magical_gold_nugget'
+    })
+    e.shaped('botania:open_crate', [
+        'AAA',
+        'A A',
+        'A A'
+    ], {
+        A: 'gtceu:treated_wood_planks'
     })
 })

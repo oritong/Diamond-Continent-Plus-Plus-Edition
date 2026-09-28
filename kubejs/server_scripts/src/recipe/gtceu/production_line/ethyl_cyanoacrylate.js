@@ -37,7 +37,7 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.distillery().inputFluids(Fluid.of('gtceu:refined_crude_pyridine', 1500)).outputFluids(Fluid.of('gtceu:pyridine', 800)).EUt(256).duration(6.5 * 20)
     e.recipes.gtceu.mixer().inputFluids(Fluid.of('gtceu:ammonia', 1000), Fluid.of('minecraft:water', 1000)).outputFluids(Fluid.of('gtceu:ammonia_solution', 1000)).EUt(160).duration(4 * 20)
     e.recipes.gtceu.chemical_reactor().inputFluids(Fluid.of('minecraft:water', 1000), Fluid.of('gtceu:sulfuric_acid', 1000)).outputFluids(Fluid.of('gtceu:diluted_sulfuric_acid', 1000)).EUt(144).duration(4 * 20).circuit(5)
-    e.recipes.gtceu.chemical_plant().inputFluids(Fluid.of('gtceu:light_oil_fraction', 1000), Fluid.of('gtceu:diluted_sulfuric_acid', 2000), Fluid.of('gtceu:ammonia_solution', 2000)).outputFluids(Fluid.of('gtceu:crude_light_pyridine', 2000)).EUt(288).duration(5.5 * 20).circuit(5)
+    e.recipes.gtceu.chemical_plant().inputFluids(Fluid.of('gtceu:light_oil_fraction', 1000), Fluid.of('gtceu:diluted_sulfuric_acid', 2000), Fluid.of('gtceu:ammonia_solution', 2000)).outputFluids(Fluid.of('gtceu:crude_light_pyridine', 2000)).EUt(288).duration(5.5 * 20).circuit(5).addCondition(gtnnCondition({ type: 'plant_casing_condition', plantCasing: 3 }))
     e.recipes.gtceu.chemical_reactor().inputFluids(Fluid.of('gtceu:chlorine', 1000)).itemInputs('gtceu:cobalt_dust').itemOutputs('gtceu:cobalt_chloride_dust').EUt(60).duration(4 * 20)
 })
 /*

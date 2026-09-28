@@ -813,10 +813,7 @@
 		}
 		{
 			dependencies: ["3DBDFDF6FA0F3754"]
-			description: [
-				"为了得到背包升级，你需要线……"
-				"聚乙内酰胺条是什么意思？"
-			]
+			description: [""]
 			id: "79F9A232A112BC13"
 			tasks: [{
 				id: "75C3C28BB8A72401"
@@ -1112,6 +1109,20 @@
 				type: "item"
 			}]
 			x: -5.0d
+			y: -10.0d
+		}
+		{
+			description: [
+				"只能存储部分放射性流体"
+				"同时这些放射性流体只能在此处存储"
+			]
+			id: "14F0B44E7960FE32"
+			tasks: [{
+				id: "74181778CA749C97"
+				item: "superflatcore:radioactive_fluid_tank"
+				type: "item"
+			}]
+			x: -17.0d
 			y: -10.0d
 		}
 	]

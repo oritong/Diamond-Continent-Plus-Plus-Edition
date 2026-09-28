@@ -8,7 +8,7 @@
 	disable_gui: false
 	drop_book_on_death: false
 	drop_loot_crates: false
-	emergency_items: [{ Count: 1, id: "kubejs:sn1ckers" }]
+	emergency_items: [{ Count: 4, id: "kubejs:sn1ckers" }]
 	emergency_items_cooldown: 120
 	grid_scale: 0.5d
 	hide_excluded_quests: false

@@ -130,5 +130,29 @@
       "embers:dawnstone_plate"
     ],
     "resultItems": "gtceu:dawnstone_plate"
+  },
+  {
+    "matchItems": [
+      "gtceu:reinforced_alloy_ingot"
+    ],
+    "resultItems": "mekanism:alloy_reinforced"
+  },
+  {
+    "matchItems": [
+      "gtceu:pig_iron_ingot"
+    ],
+    "resultItems": "tconstruct:pig_iron_ingot"
+  },
+  {
+    "matchItems": [
+      "gtceu:pig_iron_nugget"
+    ],
+    "resultItems": "tconstruct:pig_iron_nugget"
+  },
+  {
+    "matchItems": [
+      "gtceu:pig_iron_block"
+    ],
+    "resultItems": "tconstruct:pig_iron_block"
   }
 ]

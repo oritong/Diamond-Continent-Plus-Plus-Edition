@@ -88,7 +88,8 @@ let item_js_key_zh_cn = [
     ['periodicium_ingot', '§9錭錤錶锭§r'],
     ['stone_essence', '石头精华'],
     ['abyssal_alloy_ingot', '渊狱合金锭'],
-    ['empty_pellet', '空靶丸容器']
+    ['empty_pellet', '空靶丸容器'],
+    ['soul_dust', '下级灵魂粉']
 ]
 let item_ori_key_zh_cn = [
     ['steel_upgrade_smithing_template', '钢升级锻造模板'],
@@ -120,7 +121,10 @@ let block_js_key_zh_cn = [
     ['flotation_cell', '浮选矿池单元'],
     ['hastelloy_n_75_casing', '哈斯特洛伊合金-N75防水机器外壳'],
     ['hastelloy_n_75_pipe', '哈斯特洛伊合金-N75管道方块'],
-    ['hastelloy_n_75_gearbox', '哈斯特洛伊合金-N75齿轮箱方块']
+    ['hastelloy_n_75_gearbox', '哈斯特洛伊合金-N75齿轮箱方块'],
+    ['soulstone_smooth', '光滑灵魂石'],
+    ['soulstone', '灵魂石'],
+    ['chaos_corundum_ore', '混沌刚玉矿石']
 ]
 let material_gt_key_zh_cn = [
     ['caminite_brick', '方镁矾'],
@@ -142,6 +146,7 @@ let material_gt_key_zh_cn = [
     ['hastelloy_n_75', '哈斯特洛伊合金-N75'],
     ['inconel_792', '镍铬基合金-792'],
     ['inconel_625', '镍铬基合金-625'],
+    ['fv_low_carbon_nuclear_grade_structural_alloy', 'FV低碳核级结构合金'],
     ['sodium_hydroxide_solution', '氢氧化钠溶液'],
     ['absolute_ethanol', '绝对乙醇'],
     ['wet_sieved_zeolite_powder', '湿过筛沸石颗粒'],
@@ -301,6 +306,14 @@ let material_gt_key_zh_cn = [
     ['periodicium', '§9錭錤錶§r'],
     ['abyssal_alloy', '渊狱合金'],
     ['dawnstone', '黎明石'],
+    ['livingrock', '活石'],
+    ['magical_gold', '注魔金'],
+    ['pig_iron', '生铁'],
+    ['metal_corundum', '金刚玉'],
+    ['wood_corundum', '木刚玉'],
+    ['water_corundum', '水刚玉'],
+    ['fire_corundum', '火刚玉'],
+    ['earth_corundum', '土刚玉'],
     ['nuclaer_waste', '核废料'],
     ['reactor_mox', 'MOX核反应堆燃料'],
     ['hot_reactor_mox', '热MOX核反应堆燃料'],
@@ -314,7 +327,11 @@ let material_gt_key_zh_cn = [
     ['reactor_naquadah', '硅岩核反应堆燃料'],
     ['hot_reactor_naquadah', '热硅岩核反应堆燃料'],
     ['repleted_reactor_naquadah', '枯竭硅岩核反应堆燃料'],
-    ['enriched_lead', '富集铅']
+    ['enriched_lead', '富集铅'],
+    ['reinforced_alloy', '强化合金'],
+    ['magic_reinforced_alloy', '强化合金（超性能）'],
+    ['magic_atomic_alloy', '原子合金（超性能）'],
+    ['magic_infused_alloy', '灌注合金（超性能）']
 ]
 let fluid_js_zh_cn = [
     ['glimmer', '"微光"']

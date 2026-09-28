@@ -48,4 +48,7 @@ StartupEvents.registry('block', e => {
     e.create('hastelloy_n_75_pipe').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
     e.create('hastelloy_n_75_casing').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
     e.create('flotation_cell').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
+    e.create('soulstone').tagBlock("mineable/pickaxe").requiresTool(true).hardness(3)
+    e.create('soulstone_smooth').tagBlock("mineable/pickaxe").requiresTool(true).hardness(3)
+    e.create('chaos_corundum_ore').soundType('stone').mapColor('stone').tagBlock('mineable/pickaxe').requiresTool(true).hardness(3)
 })

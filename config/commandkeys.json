@@ -44,13 +44,13 @@
           "showHudMessage": false,
           "resumeRepeating": false,
           "useRatelimit": true,
-          "conflictStrategy": "ASSERT",
+          "conflictStrategy": "SUBMIT",
           "sendMode": "SEND",
           "activationType": "HOLD",
           "spaceTicks": 0,
           "keybind": {
             "version": 0,
-            "keyName": "key.keyboard.keypad.8",
+            "keyName": "key.keyboard.comma",
             "limitKeyName": "key.keyboard.unknown"
           },
           "altKeybind": {
@@ -146,6 +146,62 @@
             {
               "version": 1,
               "string": "/kjs reload server_scripts",
+              "delayTicks": 0
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "addToHistory": false,
+          "showHudMessage": false,
+          "resumeRepeating": false,
+          "useRatelimit": true,
+          "conflictStrategy": "SUBMIT",
+          "sendMode": "SEND",
+          "activationType": "HOLD",
+          "spaceTicks": 0,
+          "keybind": {
+            "version": 0,
+            "keyName": "key.keyboard.keypad.2",
+            "limitKeyName": "key.keyboard.unknown"
+          },
+          "altKeybind": {
+            "version": 0,
+            "keyName": "key.keyboard.unknown",
+            "limitKeyName": "key.keyboard.unknown"
+          },
+          "messages": [
+            {
+              "version": 1,
+              "string": "/vme vndialog gui",
+              "delayTicks": 0
+            }
+          ]
+        },
+        {
+          "version": 6,
+          "addToHistory": false,
+          "showHudMessage": false,
+          "resumeRepeating": false,
+          "useRatelimit": true,
+          "conflictStrategy": "ASSERT",
+          "sendMode": "SEND",
+          "activationType": "HOLD",
+          "spaceTicks": 0,
+          "keybind": {
+            "version": 0,
+            "keyName": "key.keyboard.keypad.8",
+            "limitKeyName": "key.keyboard.unknown"
+          },
+          "altKeybind": {
+            "version": 0,
+            "keyName": "key.keyboard.unknown",
+            "limitKeyName": "key.keyboard.unknown"
+          },
+          "messages": [
+            {
+              "version": 1,
+              "string": "/reloadrecipes",
               "delayTicks": 0
             }
           ]

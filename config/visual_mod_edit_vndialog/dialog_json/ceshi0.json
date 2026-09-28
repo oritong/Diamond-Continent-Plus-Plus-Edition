@@ -1,0 +1,80 @@
+{
+  "id": "ceshi0",
+  "entries": [
+    {
+      "text": {
+        "translate": "ceshi0_0_0"
+      },
+      "speaker": "巧克力狐",
+      "portraits": [
+        {
+          "path": "chocofox_0.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "FADE_IN",
+          "size": 1.0
+        }
+      ],
+      "id": "0",
+      "next": "1",
+      "allowSkip": true,
+      "endDialog": false
+    },
+    {
+      "text": {
+        "translate": "ceshi0_0_1"
+      },
+      "speaker": "你",
+      "id": "1",
+      "next": "2",
+      "allowSkip": true,
+      "endDialog": false
+    },
+    {
+      "text": {
+        "translate": "chishi0_0_2"
+      },
+      "speaker": "你",
+      "id": "2",
+      "next": "3",
+      "allowSkip": true,
+      "endDialog": false
+    },
+    {
+      "text": {
+        "translate": "chishi0_0_3"
+      },
+      "speaker": "你",
+      "id": "3",
+      "options": [
+        {
+          "text": "还在",
+          "target": "4"
+        },
+        {
+          "text": "我好像有一点似了",
+          "target": "5"
+        }
+      ],
+      "allowSkip": true,
+      "endDialog": false
+    },
+    {
+      "text": {
+        "translate": "chishi_0_0_4"
+      },
+      "speaker": "测试",
+      "id": "4",
+      "allowSkip": true,
+      "endDialog": false
+    },
+    {
+      "text": {
+        "translate": "ceshi_0_0_5"
+      },
+      "speaker": "测试",
+      "id": "5"
+    }
+  ],
+  "allowClose": true
+}

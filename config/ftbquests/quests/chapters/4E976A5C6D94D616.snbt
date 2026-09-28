@@ -35,8 +35,8 @@
 				type: "checkmark"
 			}]
 			title: "关于EMI"
-			x: -0.5d
-			y: 0.0d
+			x: 1.5d
+			y: 2.0d
 		}
 		{
 			description: ["你可以直接用左键挖掘熔炉，同理，铁砧也可以这么样"]
@@ -126,8 +126,8 @@
 				type: "checkmark"
 			}]
 			title: "能源转换……"
-			x: 1.5d
-			y: 2.0d
+			x: -0.5d
+			y: 0.0d
 		}
 		{
 			can_repeat: true

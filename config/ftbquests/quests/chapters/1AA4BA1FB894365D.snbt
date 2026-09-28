@@ -584,7 +584,7 @@
 				item: "mekanism:advanced_control_circuit"
 				type: "item"
 			}]
-			x: -1.0d
+			x: -2.5d
 			y: -4.5d
 		}
 		{
@@ -619,7 +619,7 @@
 				item: "botania:livingrock"
 				type: "item"
 			}]
-			x: -5.5d
+			x: -7.0d
 			y: -4.5d
 		}
 		{
@@ -636,7 +636,7 @@
 				item: "botania:mana_pool"
 				type: "item"
 			}]
-			x: -4.0d
+			x: -5.5d
 			y: -4.5d
 		}
 		{
@@ -653,7 +653,7 @@
 				item: "botania:manasteel_ingot"
 				type: "item"
 			}]
-			x: -2.5d
+			x: -4.0d
 			y: -4.5d
 		}
 		{
@@ -720,6 +720,10 @@
 		}
 		{
 			dependencies: ["5F7F2159EB60A4BE"]
+			description: [
+				"在机器下方放置至少6个格筛溜槽并在-57层以下工作才能开采到油砂！"
+				"{image:quest_enhance:textures/ftb/clipboard_1790475444421.png width:199 height:174 align:center fit:true}"
+			]
 			id: "4B2A497349B37FF0"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -756,10 +760,13 @@
 			dependencies: ["267573CE52C3D840"]
 			description: [
 				""
-				"{image:quest_enhance:textures/ftb/clipboard_1788514939190.png width:199 height:119 align:center fit:true}"
+				""
+				""
+				"{image:quest_enhance:textures/ftb/clipboard_1790475123888.png width:445 height:153 align:center fit:true}"
 			]
 			hide_dependency_lines: true
 			id: "7C50239915877387"
+			min_width: 450
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "14C760BF5E3472C3"
@@ -816,9 +823,16 @@
 		}
 		{
 			dependencies: ["222DE3F2DA123486"]
-			description: ["注意到在这个路线，你可能需要蒸汽，如果你蒸汽不用来发电这里推荐直接制作高压太阳能蒸汽，够用了"]
+			description: [
+				"注意到在这个路线，你可能需要蒸汽，如果你蒸汽不用来发电这里推荐直接制作高压太阳能蒸汽，够用了"
+				"当然，用余烬的微型锅炉也是可以的"
+				"但是请注意输出口在上方"
+				""
+				"{image:quest_enhance:textures/ftb/clipboard_1790475342706.png width:199 height:69 align:center fit:true}"
+			]
 			icon: "gtceu:polyethylene_bucket"
 			id: "4CBC5A84BE4BC7BA"
+			min_width: 300
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "49977A14E47184DD"
@@ -1510,8 +1524,12 @@
 			dependencies: [
 				"5AACF159669755B3"
 				"03AC8E2375D7EBBC"
+				"3473E60E02BE60C8"
 			]
-			description: ["一直筛选你的石英粉就有概率获得赛特斯石英粉"]
+			description: [
+				"一直筛选你的石英粉就有概率获得赛特斯石英粉"
+				"哦对了，你最好从一开始就开始筛"
+			]
 			id: "3B6B305584EE346F"
 			tasks: [{
 				id: "70B7D7A4AB72B13F"
@@ -2670,6 +2688,7 @@
 			tasks: [{
 				id: "1C7C6B73C72AC4EE"
 				item: "gtmthings:advanced_terminal"
+				match_nbt: false
 				type: "item"
 			}]
 			x: 0.5d
@@ -2732,20 +2751,9 @@
 			dependencies: ["58A983D3D58A5A9F"]
 			id: "0A0CF57A06573878"
 			tasks: [{
-				id: "68B4477389A4906F"
-				item: {
-					Count: 1
-					id: "superflatcore:structure_detect"
-					tag: {
-						error_pos: {
-							pos: [{
-								x: 27
-								y: 13
-								z: -32
-							}]
-						}
-					}
-				}
+				id: "54078985CCB3D8EA"
+				item: "superflatcore:structure_detect"
+				match_nbt: false
 				type: "item"
 			}]
 			x: 2.0d

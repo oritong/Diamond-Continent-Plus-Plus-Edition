@@ -2,79 +2,116 @@
   "favorites": [
     {
       "stack": "item:atomicembers:reactor_input"
+    },
+    {
+      "stack": "item:kubejs:general_circuit_ulv"
+    },
+    {
+      "stack": "item:kubejs:general_circuit_lv"
+    },
+    {
+      "stack": "item:kubejs:general_circuit_mv"
+    },
+    {
+      "stack": "item:kubejs:general_circuit_hv"
+    },
+    {
+      "stack": "item:kubejs:general_circuit_ev"
+    },
+    {
+      "stack": "item:kubejs:general_circuit_iv"
+    },
+    {
+      "stack": "item:kubejs:general_circuit_luv"
+    },
+    {
+      "stack": "item:kubejs:general_circuit_zpm"
+    },
+    {
+      "stack": "item:botania:lexicon{\"botania:elven_unlock\":1b}"
+    },
+    {
+      "stack": "item:botania:rune_water"
+    },
+    {
+      "stack": "item:botania:rune_fire"
+    },
+    {
+      "stack": "item:botania:rune_earth"
+    },
+    {
+      "stack": "item:botania:rune_air"
+    },
+    {
+      "stack": "item:botania:rune_spring"
+    },
+    {
+      "stack": "item:botania:rune_summer"
+    },
+    {
+      "stack": "item:botania:rune_autumn"
+    },
+    {
+      "stack": "item:botania:rune_winter"
+    },
+    {
+      "stack": "item:botania:rune_mana"
+    },
+    {
+      "stack": "item:botania:rune_lust"
+    },
+    {
+      "stack": "item:botania:rune_gluttony"
+    },
+    {
+      "stack": "item:botania:rune_greed"
+    },
+    {
+      "stack": "item:botania:rune_sloth"
+    },
+    {
+      "stack": "item:botania:rune_wrath"
+    },
+    {
+      "stack": "item:botania:rune_envy"
+    },
+    {
+      "stack": "item:botania:rune_pride"
     }
   ],
   "lookup_history": [
-    "item:gtceu:luv_machine_hull",
-    "item:gtceu:zpm_machine_hull",
-    "item:gtceu:iv_machine_hull",
-    "item:gtceu:flocculation_purification_unit",
-    "item:gtceu:nano_cpu_chip",
-    {
-      "type": "item",
-      "id": "gtceu:nano_processor",
-      "amount": 2
-    },
-    {
-      "type": "item",
-      "id": "gtceu:nano_processor_assembly",
-      "amount": 2
-    },
-    {
-      "type": "item",
-      "id": "gtceu:nano_processor_computer",
-      "amount": 2
-    },
-    "item:gtceu:nano_processor_mainframe",
-    "item:gtceu:large_gas_collector",
-    {
-      "type": "item",
-      "id": "gtceu:ev_field_generator",
-      "amount": 4
-    },
-    "item:gtceu:quantum_star",
-    "item:gtceu:iv_emitter",
-    "item:gtceu:iv_parallel_hatch",
-    "item:kubejs:stone_essence",
-    "item:gtceu:thorium_232_dust",
-    {
-      "type": "item",
-      "id": "gtceu:uranium_carbide_thorium_mixture_dust",
-      "amount": 64
-    },
-    "item:gtnn:encapsulated_thorium",
-    {
-      "type": "item",
-      "id": "gtnn:enriched_thorium_nugget",
-      "amount": 9
-    },
-    "item:gtnn:enriched_thorium",
+    "item:botania:marimorphosis",
     {
       "type": "fluid",
-      "id": "gtceu:thorium_based_liquid_fuel",
+      "id": "minecraft:water",
       "amount": 1000
     },
+    "item:minecraft:water_bucket",
+    "item:botania:pure_daisy",
+    "item:superflatcore:mana_oppressor",
+    "item:gtceu:earth_corundum_dust",
+    "item:botania:rune_winter",
+    "item:minecraft:snow_block",
+    "item:botania:rune_air",
+    "item:botania:mana_powder",
     {
-      "type": "fluid",
-      "id": "gtceu:thorium_based_liquid_fuel_excited",
-      "amount": 200
+      "type": "item",
+      "id": "gtceu:pig_iron_dust",
+      "amount": 11
     },
-    {
-      "type": "fluid",
-      "id": "gtceu:thorium_based_liquid_fuel_depleted",
-      "amount": 500
-    },
-    "item:gtceu:praseodymium_dust",
-    "item:gtceu:luv_fusion_reactor",
-    "item:kubejs:vivid_stasis_ingot",
-    "item:gtceu:vivid_stasis_block",
-    {
-      "type": "fluid",
-      "id": "gtceu:vivid_stasis_plasma",
-      "amount": 0
-    },
-    "item:gtceu:tiny_vivid_stasis_dust",
-    "item:kubejs:lost_item"
+    "item:botania:alchemy_catalyst",
+    "item:gtceu:livingrock_dust",
+    "item:gtceu:small_livingrock_dust",
+    "item:gtceu:treated_wood_dust",
+    "item:gtceu:small_treated_wood_dust",
+    "item:gtceu:earth_corundum_gem",
+    "item:gtceu:manasteel_dust",
+    "item:gtceu:fire_corundum_gem",
+    "item:gtceu:wood_corundum_gem",
+    "item:botania:runic_altar",
+    "item:botania:rune_envy",
+    "item:botania:metamorphic_fungal_stone",
+    "item:industrial_platform:industrial_platform"
   ],
   "craft_history": [],
   "recipe_defaults": {
@@ -6697,6 +6734,42 @@
     "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"technicalflowers:mana\"}}]}}",
     "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:vivid_stasis\"}}]}}",
     "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:vivid_stasis_plasma\"}}]}}",
-    "item:kubejs:lost_item"
+    "item:kubejs:lost_item",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:abyssal_alloy\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:double_m_alloy\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:double_m_alloy_plasma\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:double_w_alloy\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:double_w_alloy_plasma\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:enriched_lead\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:fall_king\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:fv_low_carbon_nuclear_grade_structural_alloy\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:hastelloy_n_75\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:hot_reactor_mox\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:hot_reactor_naquadah\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:hot_reactor_thorium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:hot_reactor_uranium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:inconel_625\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:inconel_792\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:molten_abyssal_alloy\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:molten_fall_king\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:molten_fv_low_carbon_nuclear_grade_structural_alloy\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:molten_hastelloy_n_75\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:molten_inconel_625\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:molten_inconel_792\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:neptunium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:nuclaer_waste\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:periodicium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:periodicium_plasma\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:polonium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:protactinium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:reactor_mox\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:reactor_naquadah\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:reactor_thorium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:reactor_uranium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:repleted_reactor_mox\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:repleted_reactor_naquadah\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:repleted_reactor_thorium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:repleted_reactor_uranium\"}}]}}",
+    "item:kubejs:lost_item{mekData:{FluidTanks:[{Tank:0b,stored:{Amount:2147483647,FluidName:\"gtceu:supercritical_steam\"}}]}}"
   ]
 }

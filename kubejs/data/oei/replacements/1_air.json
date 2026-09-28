@@ -763,7 +763,26 @@
             "industrialforegoing:ore_laser_base",
             "ironfurnaces:augment_generator",
             "ironfurnaces:augment_smoking",
-            "gtceu:dawnstone_bucket"
+            "gtceu:dawnstone_bucket",
+            "gtceu:tiny_magic_reinforced_alloy_dust",
+            "gtceu:small_magic_infused_alloy_dust",
+            "gtceu:tiny_magic_atomic_alloy_dust",
+            "gtceu:tiny_magic_infused_alloy_dust",
+            "gtceu:small_magic_atomic_alloy_dust",
+            "gtceu:small_magic_reinforced_alloy_dust",
+            "gtceu:magic_atomic_alloy_dust",
+            "gtceu:magic_reinforced_alloy_dust",
+            "gtceu:magic_infused_alloy_dust",
+            "sophisticatedbackpacks:xp_pump_upgrade",
+            "sophisticatedbackpacks:advanced_alchemy_upgrade",
+            "sophisticatedbackpacks:alchemy_upgrade",
+            "botania:drum_canopy",
+            "botania:drum_wild",
+            "botania:horn_grass",
+            "botania:drum_gathering",
+            "botania:crafty_crate",
+            "botania:cocoon",
+            "botania:fel_pumpkin"
         ],
         "resultItems": "kubejs:lost_item"
     }

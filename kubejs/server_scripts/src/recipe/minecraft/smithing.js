@@ -46,6 +46,7 @@ ServerEvents.recipes(e => {
     e.recipes.minecraft.smithing_transform('create:deployer', 'gtceu:vacuum_tube', 'create:mechanical_piston', 'create:brass_hand')
     e.recipes.minecraft.smithing_transform('3x create:fluid_pipe', 'gtceu:copper_plate', 'gtceu:bronze_ingot', 'gtceu:copper_plate')
     e.recipes.minecraft.smithing_transform('3x create:chute', 'gtceu:iron_plate', 'gtceu:wrought_iron_ingot', 'gtceu:iron_plate')
+    e.recipes.minecraft.smithing_transform('tgears:tinker_spout', '#tconstruct:seared_tanks', 'tgears:cobalt_casing', 'tconstruct:seared_faucet')
 })
 
 ServerEvents.recipes(e => {

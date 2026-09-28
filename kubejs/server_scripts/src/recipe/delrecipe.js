@@ -31,6 +31,30 @@ ServerEvents.recipes(e => {
     e.remove({ type: 'minecraft:crafting_shaped', output: 'gtceu:ev_conveyor_module' })
     e.remove({ type: 'mekanism:metallurgic_infusing' })
     e.remove({ type: 'cmr:block_spouting' })
+    e.remove({ type: 'mekanism:nucleosynthesizing' })
+    e.remove({ type: 'ifeu:arcane_dragon_egg_forging' })
+    e.remove({ type: 'ifeu:precision_shaped' })
+    e.remove({ type: 'ifeu:precision_shapeless' })
+    e.remove({ type: 'ifeu:shaped' })
+    e.remove({ type: 'ifeu:shapeless' })
+    e.remove({ type: 'industrialforegoing:fluid_extractor' })
+    e.remove({ type: 'industrialforegoing:laser_drill_ore' })
+    e.remove({ type: 'industrialforegoing:stonework_generate' })
+    e.remove({ type: 'mekanism:crystallizing' })
+    e.remove({ type: 'mekmm:planting' })
+    e.remove({ type: 'mekmm:recycler' })
+    e.remove({ type: 'mekmm:stamper' })
+    e.remove({ type: 'mekanism:infusion_conversion' })
+    e.remove({ type: 'mekanism:energy_conversion' })
+    e.remove({ type: 'mekanism:gas_conversion' })
+    e.remove({ type: 'mekanism:enriching' })
+    e.remove({ type: 'mekanism:separating' })
+    e.remove({ type: 'mekanism:oxidizing' })
+    e.remove({ type: 'mekanism:painting' })
+    e.remove({ type: 'mekanism:pigment_mixing' })
+    e.remove({ type: 'mekanism:pigment_extracting' })
+    e.remove({ type: 'mekanism:sawing' })
+    e.remove({ type: 'mekanism:activating' })
 })
 let tconstruct_melting_whitelist = [
     "rose_gold"
@@ -372,7 +396,29 @@ let banthings = [
     'botania:travel_belt',
     'sophisticatedbackpacks:battery_upgrade',
     'gtceu:nano_cpu_chip',
-    'gtceu:infinite_water_cover'
+    'gtceu:infinite_water_cover',
+    "mekanismgenerators:fission_reactor_casing",
+    "atomicembers:reactor_output",
+    "mekanismgenerators:control_rod_assembly",
+    "mekanismgenerators:fission_fuel_assembly",
+    "mekanismgenerators:reactor_glass",
+    "atomicembers:reactor_input",
+    "mekanism:hazmat_pants",
+    "mekanism:hazmat_mask",
+    "mekanism:hazmat_gown",
+    "atomicembers:reactor_pump",
+    "mekanism:hazmat_boots",
+    "embers:lead_aspectus",
+    "embers:copper_aspectus",
+    "embers:iron_aspectus",
+    "embers:silver_aspectus",
+    "embers:dawnstone_aspectus",
+    'mekanism:dynamic_valve',
+    'tgears:tinker_spout',
+    'botania:open_bucket',
+    'ars_nouveau:enchanting_apparatus',
+    'botania:mana_ring',
+    'botania:open_crate'
 ]
 let banlists = [
     'minecraft:crafting_table',
@@ -618,7 +664,10 @@ let banlists = [
     'create:crafting/kinetics/propeller',
     'tgears:filling/propeller/iron',
     'tgears:casting/propeller/iron',
-    'tgears:mixing/slime/sky'
+    'tgears:mixing/slime/sky',
+    'ifeu:big_dissolution_chamber',
+    'tconstruct:compat/refined_glowstone_ingot',
+    'sophisticatedbackpacks:upgrade_base'
 ]
 let ban_gt_tools = [
     'pickaxe',

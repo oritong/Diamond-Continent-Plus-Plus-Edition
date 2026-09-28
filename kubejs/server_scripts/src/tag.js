@@ -19,6 +19,7 @@ ServerEvents.tags('fluid', e => {
     e.add('oritong:radioactive_fluids', 'gtceu:repleted_reactor_mox')
     e.add('oritong:radioactive_fluids', 'gtceu:hot_reactor_uranium')
     e.add('oritong:radioactive_fluids', 'gtceu:polonium')
+    e.add('oritong:mana', 'technicalflowers:mana')
 })
 ServerEvents.tags('item', e => {
     no_fire_burn.forEach(a => {
@@ -33,6 +34,7 @@ ServerEvents.tags('item', e => {
     e.add('oritong:planks/ass', 'gtceu:wood_plate')
     e.add('forge:ingots/infused_alloy', 'mekanism:alloy_infused')
     e.add('forge:ingots/atomic_alloy', 'mekanism:alloy_atomic')
+    e.add('forge:ingots/reinforced_alloy', 'mekanism:alloy_reinforced')
 })
 ServerEvents.tags('block', e => {
     wrench_pickup.forEach(a => {

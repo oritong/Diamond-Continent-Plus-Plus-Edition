@@ -48,10 +48,218 @@
 		{
 			id: "1076996A2F3798B2"
 			linked_quest: "1430D30721142483"
-			x: -0.5d
+			x: 1.0d
 			y: 0.5d
 		}
+		{
+			id: "3B7845DDD19ED673"
+			linked_quest: "0915454B214E367B"
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			id: "6750EE3A42F88377"
+			linked_quest: "5ED94F26402E7983"
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			id: "55B2957D6306D9A5"
+			linked_quest: "5A0D1CCAC594BCD9"
+			x: -2.0d
+			y: 3.5d
+		}
 	]
-	quests: [ ]
+	quests: [
+		{
+			dependencies: ["5ED94F26402E7983"]
+			id: "1E482FF49AE20CEF"
+			tasks: [{
+				id: "0F6CA6003627451F"
+				item: "botania:alchemy_catalyst"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1E482FF49AE20CEF"]
+			description: [
+				"用冶金灌注造出来的合金是超导粗坯，你需要将超导粗坯扔进下方为炼金催化器的魔力池才能制作真正的超导线缆"
+				"{image:quest_enhance:textures/ftb/clipboard_1790476367368.png width:199 height:219 align:center fit:true}"
+			]
+			id: "38CC541264238E60"
+			tasks: [{
+				id: "19D82476BB9131D9"
+				type: "checkmark"
+			}]
+			title: "超导线缆"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1430D30721142483"]
+			description: [
+				"用流体管道把储罐或者魔力池中的魔力提取出来！"
+				"存放到各种流体储罐中，就可以了"
+			]
+			id: "10E350B2B317C0D1"
+			tasks: [{
+				id: "43519C9CA49B32B9"
+				item: "technicalflowers:mana_bucket"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["10E350B2B317C0D1"]
+			id: "70F2A6DF165048B2"
+			tasks: [{
+				id: "23ADA5B187A0ECA7"
+				item: { Count: 11, id: "gtceu:pig_iron_dust" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["70F2A6DF165048B2"]
+			id: "33096E13C55CEB66"
+			tasks: [{
+				id: "1807D4C3AFB8039D"
+				item: "tconstruct:pig_iron_ingot"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["33096E13C55CEB66"]
+			id: "4B5270FA3B6156C1"
+			tasks: [{
+				id: "7C6C3B6891E898B2"
+				item: {
+					Count: 1
+					id: "botania:crafting_halo"
+					tag: {
+						rotationBase: 419.3994f
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["33096E13C55CEB66"]
+			description: ["本整合包中，你可以拿着它在GUI内当做流体垃圾桶使用！"]
+			id: "783506FB61C5935D"
+			tasks: [{
+				id: "1B793A70297EF4D2"
+				item: "botania:open_bucket"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B7EE052F528C38D"]
+			id: "68EC627C228DA84D"
+			tasks: [{
+				id: "0CAB28AEDEAA20FA"
+				item: "gtceu:magical_gold_ingot"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["33096E13C55CEB66"]
+			id: "7B7EE052F528C38D"
+			tasks: [{
+				id: "0EA9458C9E0C5746"
+				item: "gtceu:magical_gold_dust"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["68EC627C228DA84D"]
+			id: "593A7BEF65D0DE50"
+			tasks: [{
+				id: "717D58A595C802A2"
+				item: "ars_nouveau:enchanting_apparatus"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"4B5270FA3B6156C1"
+				"593A7BEF65D0DE50"
+			]
+			id: "471ECE81F2F7FC13"
+			tasks: [{
+				id: "51096C2540CD3316"
+				item: {
+					Count: 1
+					id: "botania:auto_crafting_halo"
+					tag: {
+						equipped: 0b
+						rotationBase: 588.105f
+					}
+				}
+				type: "item"
+			}]
+			x: 17.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3CDD1DE6CCF285C8"]
+			id: "583D5FCC60DCA357"
+			tasks: [{
+				id: "5EF4325467B9BCAE"
+				item: "botania:open_crate"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["68EC627C228DA84D"]
+			id: "39473947F19B6093"
+			tasks: [{
+				id: "01123B4E53D0EEFE"
+				item: "botania:mana_ring"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A0D1CCAC594BCD9"]
+			id: "555CBC67B73A371F"
+			tasks: [{
+				id: "2F7A9317DB0F1283"
+				item: "botania:runic_altar"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			id: "3B3D8B4B36A5E175"
+			tasks: [{
+				id: "3E1BEAE0111F15D3"
+				item: "botania:marimorphosis"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.0d
+		}
+	]
 	title: "人人都喜欢的魔法线——上（未完成）"
 }

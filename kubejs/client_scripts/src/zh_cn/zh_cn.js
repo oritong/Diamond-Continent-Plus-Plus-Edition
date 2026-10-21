@@ -89,7 +89,8 @@ let item_js_key_zh_cn = [
     ['stone_essence', '石头精华'],
     ['abyssal_alloy_ingot', '渊狱合金锭'],
     ['empty_pellet', '空靶丸容器'],
-    ['soul_dust', '下级灵魂粉']
+    ['soul_dust', '下级灵魂粉'],
+    ['magical_gold_ingot', '注魔金锭']
 ]
 let item_ori_key_zh_cn = [
     ['steel_upgrade_smithing_template', '钢升级锻造模板'],
@@ -308,12 +309,14 @@ let material_gt_key_zh_cn = [
     ['dawnstone', '黎明石'],
     ['livingrock', '活石'],
     ['magical_gold', '注魔金'],
+    ['sunshine_compound', '阳光化合物'],
+    ['infinite', '无限'],
     ['pig_iron', '生铁'],
-    ['metal_corundum', '金刚玉'],
-    ['wood_corundum', '木刚玉'],
-    ['water_corundum', '水刚玉'],
-    ['fire_corundum', '火刚玉'],
-    ['earth_corundum', '土刚玉'],
+    ['metal_corundum', '金元素刚玉'],
+    ['wood_corundum', '木元素刚玉'],
+    ['water_corundum', '水元素刚玉'],
+    ['fire_corundum', '火元素刚玉'],
+    ['earth_corundum', '土元素刚玉'],
     ['nuclaer_waste', '核废料'],
     ['reactor_mox', 'MOX核反应堆燃料'],
     ['hot_reactor_mox', '热MOX核反应堆燃料'],
@@ -331,7 +334,8 @@ let material_gt_key_zh_cn = [
     ['reinforced_alloy', '强化合金'],
     ['magic_reinforced_alloy', '强化合金（超性能）'],
     ['magic_atomic_alloy', '原子合金（超性能）'],
-    ['magic_infused_alloy', '灌注合金（超性能）']
+    ['magic_infused_alloy', '灌注合金（超性能）'],
+    ['terrasteel', '§e泰拉钢§r']
 ]
 let fluid_js_zh_cn = [
     ['glimmer', '"微光"']

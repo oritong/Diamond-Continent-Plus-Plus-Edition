@@ -43,7 +43,7 @@
 	#Range: 0.0 ~ 1.7976931348623157E308
 	reactorPowerPerEmber = 0.01
 	#Range: 0.0 ~ 1.7976931348623157E308
-	accidentRadiationSeconds = 1800.0
+	accidentRadiationSeconds = 0.0
 	#Range: 0.0 ~ 10000.0
 	overheatAlarmTemperature = 850.0
 	#Range: 1 ~ 3600

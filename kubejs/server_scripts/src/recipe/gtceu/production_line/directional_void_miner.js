@@ -221,7 +221,8 @@ ServerEvents.recipes(e => {
             "1x gtceu:raw_palladium"], "3"],
 
         [["9x gtceu:raw_naquadah",
-            "3x gtceu:raw_plutonium"], "4"]]
+            "3x gtceu:raw_plutonium",
+            'occultism:raw_iesnium'], "4"]]
 
     end_raw_ores.forEach((end_ore) => {
         let recipe = e.recipes.gtceu.directional_void_miner("end_void_ore_" + end_ore[1])

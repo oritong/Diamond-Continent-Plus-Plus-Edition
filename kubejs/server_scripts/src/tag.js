@@ -41,7 +41,7 @@ ServerEvents.tags('block', e => {
         e.add('create:wrench_pickup', a)
         e.add('forge:mineable/wrench', a)
     })
-    wrench_pickup.forEach(a => {
+    mine_pickaxe_wrench.forEach(a => {
         e.add('minecraft:mineable/pickaxe', a)
         e.add('forge:mineable/wrench', a)
     })
@@ -85,7 +85,8 @@ let wrench_pickup = [
     "ironfurnaces:diamond_furnace",
     "ironfurnaces:iron_furnace",
     "minecraft:furnace",
-    'minecraft:crafting_table'
+    'minecraft:crafting_table',
+    'minecart:diamond_ore'
 ]
 let mine_pickaxe_wrench = [
     'superflatcore:radioactive_fluid_tank'

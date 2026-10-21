@@ -1,4 +1,19 @@
 
+[perspective]
+	#The default perspective when you load the game.
+	#Allowed Values: FIRST_PERSON, THIRD_PERSON_BACK, THIRD_PERSON_FRONT, SHOULDER_SURFING
+	default_perspective = "FIRST_PERSON"
+	#Whether or not to remember the last perspective used.
+	remember_last_perspective = true
+	#Whether or not to replace the default third person perspective.
+	replace_default_perspective = false
+	#Whether or not the first person perspective is enabled.
+	first_person_enabled = true
+	#Whether or not the third person front perspective is enabled.
+	third_person_front_enabled = true
+	#Whether or not the third person back perspective is enabled.
+	third_person_back_enabled = true
+
 [camera]
 	#The distance multiplier on whether or not to hide the player model if the camera gets too close to it. Set to 0 to disable.
 	#Range: 0.0 ~ 1.7976931348623157E308
@@ -214,21 +229,6 @@
 		#The velocity of the player in blocks per second, where the maximum camera z-axis sway is applied.
 		#Range: 0.05 ~ 1000.0
 		max_velocity_axis_z = 5.0
-
-[perspective]
-	#The default perspective when you load the game.
-	#Allowed Values: FIRST_PERSON, THIRD_PERSON_BACK, THIRD_PERSON_FRONT, SHOULDER_SURFING
-	default_perspective = "FIRST_PERSON"
-	#Whether or not to remember the last perspective used.
-	remember_last_perspective = true
-	#Whether or not to replace the default third person perspective.
-	replace_default_perspective = false
-	#Whether or not the first person perspective is enabled.
-	first_person_enabled = true
-	#Whether or not the third person front perspective is enabled.
-	third_person_front_enabled = true
-	#Whether or not the third person back perspective is enabled.
-	third_person_back_enabled = true
 
 [player]
 	#Whether or not to adjust the player model transparency when view is obstructed. Changing this value may require a game restart to take full effect.

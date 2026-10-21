@@ -1,0 +1,6 @@
+ServerEvents.recipes(e => {
+    e.recipes.ars_nouveau.enchanting_apparatus(['botania:mana_powder', 'botania:rune_envy', 'botania:mana_powder', 'botania:rune_greed'], 'minecraft:polished_blackstone_slab', 'occultism:sacrificial_bowl')
+    e.recipes.ars_nouveau.enchanting_apparatus(['botania:rune_pride', 'botania:rune_envy', 'botania:rune_wrath', 'botania:rune_sloth', 'botania:rune_greed', 'botania:rune_gluttony', 'botania:rune_lust', 'botania:rune_mana'], 'minecraft:book', 'occultism:taboo_book', 3250)
+    e.recipes.ars_nouveau.enchanting_apparatus(['botania:ender_hand', 'occultism:stable_wormhole', 'gtceu:magical_gold_ingot', 'gtceu:magical_gold_ingot', , 'gtceu:magical_gold_ingot', 'botania:mana_pearl', 'occultism:stable_wormhole', 'botania:rune_pride', 'botania:rune_sloth'], 'occultism:otherstone_tablet', 'occultism:storage_remote', 6666)
+    e.recipes.ars_nouveau.enchanting_apparatus(['gtceu:dawnstone_plate', 'ars_nouveau:air_essence', 'ars_nouveau:air_essence'], 'minecraft:hopper', 'embers:item_vacuum')
+})

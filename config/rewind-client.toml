@@ -1,0 +1,42 @@
+
+#过渡参数（客户端）：存档 = 饱和度，读档 = 模糊。
+#Transition settings (client): save = saturation, restore = blur.
+[transition]
+	#淡入时长（秒），两种过渡共用。
+	#Fade-in duration in seconds, shared by both transitions.
+	#Range: 0.01 ~ 5.0
+	fadeInSeconds = 0.22
+	#存档过渡的淡出时长（秒）。
+	#Saturation fade-out duration in seconds.
+	#Range: 0.01 ~ 5.0
+	saturationFadeOutSeconds = 0.15
+	#存档过渡满强度时的饱和度倍数（1.5 = 2.5 倍）。
+	#Saturation multiplier at full strength (1.5 = 2.5x).
+	#Range: 0.0 ~ 8.0
+	saturationBoost = 1.5
+	#读档过渡的淡出时长（秒）。
+	#Blur fade-out duration in seconds.
+	#Range: 0.01 ~ 5.0
+	blurFadeOutSeconds = 0.05
+	#读档过渡满强度时的模糊半径（像素）。
+	#Blur radius at full strength, in pixels.
+	#Range: 0.0 ~ 64.0
+	blurRadius = 13.0
+	#读档后等待区块到位的上限（tick）。
+	#Cap in ticks to wait for chunks after a restore.
+	#Range: 0 ~ 200
+	restoreSettleTicks = 10
+
+#时间树界面的记忆。
+#Time-tree UI memory.
+[gui]
+	#上次用的布局：false = 档案布局，true = 节点树布局。
+	#Last used layout: false = slot cards, true = node tree.
+	treeLayout = true
+	#档案布局的排序方式：recent / oldest / name / playtime / index。
+	#Slot sort mode: recent / oldest / name / playtime / index.
+	sortMode = "index"
+	#时间轴方向：down / right / up / left。
+	#Timeline direction: down / right / up / left.
+	treeDirection = "down"
+

@@ -761,15 +761,6 @@ ServerEvents.recipes(e => {
         C: '#forge:glass_panes/colorless',
         D: 'embers:caminite_button'
     })
-    e.shaped('2x occultism:wormhole_frame', [
-        'ABA',
-        'BCB',
-        'ABA'
-    ], {
-        A: 'gtceu:electrum_ingot',
-        B: 'gtceu:damascus_steel_ingot',
-        C: 'minecraft:ender_eye'
-    })
     e.shaped('sfm:labelgun', [
         'AAB',
         'CDA',
@@ -1015,7 +1006,7 @@ ServerEvents.recipes(e => {
     ], {
         A: 'gtceu:beryllium_ingot',
         B: 'gtceu:damascus_steel_ingot',
-        C: 'occultism:wormhole_frame'
+        C: 'minecraft:ender_eye'
     })
     e.shaped('mekanism:teleporter', [
         'ABA',
@@ -1025,7 +1016,7 @@ ServerEvents.recipes(e => {
         A: 'gtceu:beryllium_ingot',
         B: 'mekanism:teleporter_frame',
         C: 'mekanism:teleportation_core',
-        D: 'occultism:wormhole_frame'
+        D: 'minecraft:ender_eye'
     })
     e.shaped('mekanism:teleportation_core', [
         'ABA',
@@ -2088,5 +2079,386 @@ ServerEvents.recipes(e => {
         'A A'
     ], {
         A: 'gtceu:treated_wood_planks'
+    })
+    e.shaped('ars_nouveau:arcane_core', [
+        'ABA',
+        'CDC',
+        'ABA'
+    ], {
+        A: 'gtceu:magical_gold_ingot',
+        B: 'ars_nouveau:source_gem_block',
+        C: 'gtceu:long_electrum_rod',
+        D: 'botania:mana_diamond_block'
+    })
+    e.shaped('occultism:candle_white', [
+        ' A ',
+        ' B ',
+        '   '
+    ], {
+        A: 'gtceu:treated_wood_rod',
+        B: 'occultism:tallow'
+    })
+    e.shaped('embers:alchemy_pedestal', [
+        'A A',
+        'BCB',
+        'DED'
+    ], {
+        A: 'gtceu:dawnstone_plate',
+        B: 'embers:dawnstone_ingot',
+        C: 'embers:ember_crystal',
+        D: 'embers:caminite_bricks',
+        E: 'botania:mana_diamond_block'
+    })
+    e.shaped('64x cable_facades:directional_facade', [
+        'A A',
+        ' B ',
+        'A A'
+    ], {
+        A: 'create:andesite_alloy',
+        B: 'create:andesite_alloy_block'
+    })
+    e.shaped('16x cable_facades:facade', [
+        'AAA',
+        'ABA',
+        'AAA'
+    ], {
+        A: 'create:andesite_alloy',
+        B: 'create:andesite_alloy_block'
+    })
+    e.shaped('botania:sextant', [
+        ' AB',
+        'CBA',
+        'CCB'
+    ], {
+        A: 'gtceu:manasteel_rod',
+        B: 'gtceu:treated_wood_rod',
+        C: 'gtceu:long_manasteel_rod'
+    })
+    e.shaped('botania:exchange_rod', [
+        ' AB',
+        ' CA',
+        'C  '
+    ], {
+        A: 'ars_nouveau:manipulation_essence',
+        B: 'botania:rune_sloth',
+        C: 'gtceu:treated_wood_rod'
+    })
+    e.shaped('2x botania:thorn_chakram', [
+        'ABC',
+        'BDB',
+        'CBE'
+    ], {
+        A: 'ars_nouveau:air_essence',
+        B: 'tconstruct:pig_iron_ingot',
+        C: 'gtceu:magical_gold_nugget',
+        D: 'gtceu:magical_gold_ingot',
+        E: 'ars_nouveau:manipulation_essence'
+    })
+    e.shaped('minecraft:cobweb', [
+        'AAA',
+        'ABA',
+        'AAA'
+    ], {
+        A: 'ars_nouveau:magebloom_fiber',
+        B: 'botania:mana_string'
+    })
+    e.shaped('botania:glass_pickaxe', [
+        'ABA',
+        'BCB',
+        'BDB'
+    ], {
+        A: 'botania:mana_glass',
+        B: 'tconstruct:silky_cloth',
+        C: 'gtceu:treated_wood_rod',
+        D: 'botania:mana_diamond'
+    })
+    e.shaped('4x botania:phantom_ink', [
+        'ABA',
+        'CDC',
+        'CEC'
+    ], {
+        A: 'minecraft:black_dye',
+        B: 'gtceu:magical_gold_ingot',
+        C: 'botania:vial',
+        D: 'technicalflowers:mana_bucket',
+        E: 'botania:mana_pearl'
+    })
+    e.shaped('ars_nouveau:blank_parchment', [
+        'ABC',
+        ' BD',
+        ' AE'
+    ], {
+        A: 'tconstruct:silky_cloth',
+        B: 'minecraft:paper',
+        C: 'occultism:awakened_feather',
+        D: 'occultism:purified_ink',
+        E: 'ars_nouveau:manipulation_essence'
+    }).keepIngredient({ item: 'occultism:awakened_feather' }).replaceIngredient({ item: 'occultism:purified_ink' }, 'minecraft:glass_bottle')
+    e.shaped('create:goggles', [
+        '   ',
+        'ABA',
+        'C C'
+    ], {
+        A: '#forge:glass_panes/colorless',
+        B: 'gtceu:electrum_plate',
+        C: 'gtceu:long_electrum_rod'
+    })
+    e.shaped('occultism:spirit_attuned_pickaxe_head', [
+        ' A ',
+        'ABA',
+        '   '
+    ], {
+        A: 'occultism:spirit_attuned_gem',
+        B: '#gtceu:tools/crafting_files'
+    })
+    e.shaped('botania:mana_pylon', [
+        'ABA',
+        'CDC',
+        'CBC'
+    ], {
+        A: 'botania:rune_mana',
+        B: 'ars_nouveau:source_gem_block',
+        C: 'kubejs:magical_gold_ingot',
+        D: 'occultism:spirit_attuned_gem'
+    })
+    e.shaped('embers:archaic_light', [
+        ' A ',
+        'BCB',
+        ' B '
+    ], {
+        A: 'occultism:otherstone_frame',
+        B: 'occultism:otherstone',
+        C: 'embers:ember_crystal_cluster'
+    })
+    e.shaped('botania:terra_plate', [
+        'AAA',
+        'BCD',
+        'EFG'
+    ], {
+        A: 'botania:mana_diamond_block',
+        B: 'ars_nouveau:manipulation_essence',
+        C: 'botania:mana_pearl',
+        D: 'ars_nouveau:water_essence',
+        E: 'ars_nouveau:fire_essence',
+        F: 'ars_nouveau:earth_essence',
+        G: 'ars_nouveau:air_essence'
+    })
+    e.shaped('ars_nouveau:ritual_wilden_summon', [
+        'ABA',
+        'CDE',
+        'AFA'
+    ], {
+        A: 'botania:terrasteel_nugget',
+        B: 'ars_nouveau:fire_essence',
+        C: 'ars_nouveau:water_essence',
+        D: 'ars_nouveau:blank_parchment',
+        E: 'ars_nouveau:air_essence',
+        F: 'ars_nouveau:earth_essence'
+    })
+    e.shaped('ars_nouveau:ritual_wilden_summon', [
+        'ABA',
+        'BCB',
+        'ABA'
+    ], {
+        A: 'botania:terrasteel_nugget',
+        B: 'ars_nouveau:conjuration_essence',
+        C: 'ars_nouveau:blank_parchment'
+    })
+    e.shaped('ars_nouveau:ritual_brazier', [
+        'ABC',
+        'DED',
+        'FDF'
+    ], {
+        A: 'botania:rune_wrath',
+        B: 'ars_nouveau:fire_essence',
+        C: 'botania:rune_pride',
+        D: 'kubejs:magical_gold_ingot',
+        E: 'ars_nouveau:source_gem_block',
+        F: 'minecraft:amethyst_shard'
+    })
+    e.shaped('8x conveyor_belt_plus:belt', [
+        '   ',
+        'ABA',
+        '   '
+    ], {
+        A: 'gtceu:bronze_ingot',
+        B: 'create:belt_connector'
+    })
+    e.shaped('8x conveyor_belt_plus:advanced_belt', [
+        'AAA',
+        'ABA',
+        'AAA'
+    ], {
+        A: 'conveyor_belt_plus:belt',
+        B: 'mekanism:alloy_reinforced'
+    })
+    e.shaped('8x conveyor_belt_plus:ultimate_belt', [
+        'AAA',
+        'ABA',
+        'AAA'
+    ], {
+        A: 'conveyor_belt_plus:advanced_belt',
+        B: 'mekanism:alloy_atomic'
+    })
+    e.shaped('4x conveyor_belt_plus:item_chute', [
+        'ABA',
+        'ACA',
+        ' D '
+    ], {
+        A: 'gtceu:steel_plate',
+        B: '#gtceu:tools/crafting_hammers',
+        C: 'mekanism:alloy_infused',
+        D: '#gtceu:tools/crafting_wrenches'
+    })
+    e.shaped('4x conveyor_belt_plus:advanced_item_chute', [
+        'ABA',
+        'ACA',
+        '   '
+    ], {
+        A: 'conveyor_belt_plus:item_chute',
+        B: 'ae2:basic_card',
+        C: 'mekanism:alloy_reinforced'
+    })
+    e.shaped('4x conveyor_belt_plus:ultimate_item_chute', [
+        'ABA',
+        'ACA',
+        '   '
+    ], {
+        A: 'conveyor_belt_plus:advanced_item_chute',
+        B: 'ae2:advanced_card',
+        C: 'mekanism:alloy_atomic'
+    })
+    e.shaped('conveyor_belt_plus:conveyor_support', [
+        'AAA',
+        ' A ',
+        'BBB'
+    ], {
+        A: 'mekanism:ingot_steel',
+        B: 'gtceu:steel_plate'
+    })
+    e.shaped('4x conveyor_belt_plus:fluid_chute', [
+        'ABA',
+        'ACA',
+        ' D '
+    ], {
+        A: 'minecraft:bucket',
+        B: '#gtceu:tools/crafting_hammers',
+        C: 'mekanism:alloy_infused',
+        D: '#gtceu:tools/crafting_wrenches'
+    })
+    e.shaped('4x conveyor_belt_plus:advanced_fluid_chute', [
+        'ABA',
+        'ACA',
+        '   '
+    ], {
+        A: 'conveyor_belt_plus:fluid_chute',
+        B: 'ae2:basic_card',
+        C: 'mekanism:alloy_reinforced'
+    })
+    e.shaped('4x conveyor_belt_plus:ultimate_fluid_chute', [
+        'ABA',
+        'ACA',
+        '   '
+    ], {
+        A: 'conveyor_belt_plus:advanced_fluid_chute',
+        B: 'ae2:advanced_card',
+        C: 'mekanism:alloy_atomic'
+    })
+    e.shaped('2x conveyor_belt_plus:advanced_universal_chute', [
+        ' A ',
+        'BCB',
+        '   '
+    ], {
+        A: 'ae2:basic_card',
+        B: 'conveyor_belt_plus:universal_chute',
+        C: 'mekanism:alloy_reinforced'
+    })
+    e.shaped('2x conveyor_belt_plus:ultimate_universal_chute', [
+        ' A ',
+        'BCB',
+        '   '
+    ], {
+        A: 'ae2:advanced_card',
+        B: 'conveyor_belt_plus:advanced_universal_chute',
+        C: 'mekanism:alloy_atomic'
+    })
+    e.shaped('conveyor_belt_plus:splitter', [
+        'ABA',
+        'CDC',
+        'ABA'
+    ], {
+        A: 'gtceu:steel_plate',
+        B: 'minecraft:hopper',
+        C: 'flopper:flopper',
+        D: 'gtceu:bronze_ingot'
+    })
+    e.shaped('occultism:magic_lamp_empty', [
+        'ABC',
+        'CDC',
+        'ECF'
+    ], {
+        A: 'botania:rune_greed',
+        B: 'occultism:iesnium_ingot',
+        C: 'gtceu:silver_ingot',
+        D: 'botania:terrasteel_ingot',
+        E: 'ars_nouveau:manipulation_essence',
+        F: 'ars_nouveau:earth_essence'
+    })
+    e.shaped('botania:spark', [
+        ' A ',
+        'BCB',
+        ' A '
+    ], {
+        A: 'gtceu:caminite_brick_dust',
+        B: 'botania:mana_powder',
+        C: 'botania:mana_pearl'
+    })
+    e.shaped('occultism:brush', [
+        'AAA',
+        'BCD',
+        '   '
+    ], {
+        A: 'gtceu:treated_wood_planks',
+        B: 'ars_nouveau:water_essence',
+        C: 'ars_nouveau:manipulation_essence',
+        D: 'gtceu:treated_wood_slab'
+    })
+    e.shaped('botania:tornado_rod', [
+        ' AB',
+        ' CA',
+        'D  '
+    ], {
+        A: 'gtceu:wood_corundum_gem',
+        B: 'botania:rune_air',
+        C: 'gtceu:treated_wood_rod',
+        D: 'ars_nouveau:manipulation_essence'
+    })
+    e.shaped('botania:hourglass', [
+        'ABA',
+        'CDC',
+        'ABA'
+    ], {
+        A: 'kubejs:magical_gold_ingot',
+        B: 'botania:mana_glass',
+        C: 'mekanism:enriched_redstone',
+        D: 'botania:manasteel_ingot'
+    })
+    e.shaped('botania:lens_normal', [
+        'ABA',
+        'BCB',
+        'ABA'
+    ], {
+        A: 'botania:mana_powder',
+        B: 'gtceu:manasteel_rod',
+        C: 'botania:mana_glass_pane'
+    })
+    e.shaped('minecraft:item_frame', [
+        'AAA',
+        'ABA',
+        'ACA'
+    ], {
+        A: 'gtceu:stone_rod',
+        B: 'minecraft:paper',
+        C: 'minecraft:slime_ball'
     })
 })

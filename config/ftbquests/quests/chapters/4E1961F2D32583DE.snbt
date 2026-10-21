@@ -21,6 +21,7 @@
 			dependencies: ["799880730EB84345"]
 			dependency_requirement: "one_completed"
 			id: "11260770ADD32CCE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "51057F4AC4261957"
 				item: "industrialforegoing:dissolution_chamber"
@@ -33,6 +34,7 @@
 			dependencies: ["799880730EB84345"]
 			dependency_requirement: "one_completed"
 			id: "04161C95A7850DEC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "57EF9B9BF4A53953"
 				item: "tconstruct:seared_melter"
@@ -45,6 +47,7 @@
 			dependencies: ["799880730EB84345"]
 			dependency_requirement: "one_completed"
 			id: "7844AE50B0ECE41B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0DF033576CFD699C"
 				item: "tconstruct:seared_table"
@@ -57,6 +60,7 @@
 			dependencies: ["799880730EB84345"]
 			dependency_requirement: "one_completed"
 			id: "3610D965E0678744"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "07D33D1CFF378F20"
 				item: "tconstruct:seared_basin"
@@ -72,6 +76,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "7EA24D85CD42C66A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "39FD6BB5D56F2F16"
 				item: "gtceu:lv_assembler"
@@ -84,6 +89,7 @@
 			hide_dependent_lines: true
 			icon: "kubejs:general_circuit_ulv"
 			id: "799880730EB84345"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "60C7910D74204B5A"
 				type: "checkmark"
@@ -96,6 +102,7 @@
 			hide_dependent_lines: true
 			icon: "kubejs:general_circuit_lv"
 			id: "0D0B7A3992B7F9B5"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7DDB19BA39CF1AA9"
 				type: "checkmark"
@@ -108,6 +115,7 @@
 			dependencies: ["799880730EB84345"]
 			dependency_requirement: "one_completed"
 			id: "263914F39D8B6F24"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5E947DCBE9FDD7DA"
 				item: "create:mechanical_press"
@@ -123,6 +131,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "085E367AA536B06B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3385C88809BC4CD5"
 				item: "gtceu:lv_bender"
@@ -135,6 +144,7 @@
 			dependencies: ["799880730EB84345"]
 			dependency_requirement: "one_completed"
 			id: "4AB57EA5A312668B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "00B21F1011E5724C"
 				item: "createaddition:rolling_mill"
@@ -150,6 +160,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "1D7D14CE99FA4A27"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3D4D02C0057E142B"
 				item: "gtceu:lv_wiremill"
@@ -162,6 +173,7 @@
 			dependencies: ["799880730EB84345"]
 			dependency_requirement: "one_completed"
 			id: "30C5480F9064F794"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "25F7078ABEC7FDE7"
 				item: "create:mechanical_saw"
@@ -174,6 +186,7 @@
 			dependencies: ["799880730EB84345"]
 			dependency_requirement: "one_completed"
 			id: "68B47B7F4333E3AE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2DD68FEDBABA8831"
 				item: "create:mechanical_mixer"
@@ -189,6 +202,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "308AECC2C5D0B20C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "341C214497AEA5B8"
 				item: "gtceu:lv_lathe"
@@ -204,6 +218,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "2660166311CBEBED"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0DBC2B76DB90CE64"
 				item: "gtceu:lv_mixer"
@@ -216,6 +231,7 @@
 			dependencies: ["799880730EB84345"]
 			dependency_requirement: "one_completed"
 			id: "09893CB3D14B13BF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3F1CAFF6DB292FB9"
 				item: "create:millstone"
@@ -231,6 +247,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "5F94BAB9C66AC1A8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2710D1FFBCC64CAA"
 				item: "gtceu:lv_macerator"
@@ -243,6 +260,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "62C94215D819CD22"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "69775132C6A07761"
 				item: "gtceu:lv_alloy_smelter"
@@ -259,6 +277,7 @@
 			dependency_requirement: "one_completed"
 			description: ["不如鼓风机的玩意，拉完了"]
 			id: "04A44F81011FA4B6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5BF123F0EF998D36"
 				item: "gtceu:lv_electric_furnace"
@@ -271,6 +290,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "3EDC8E7389D8D2B7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6DAF7EA3D8D021F0"
 				item: "gtceu:lv_arc_furnace"
@@ -283,6 +303,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "0DEF86803C1AAB17"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "75098C5AAB7A7701"
 				item: "gtceu:lv_centrifuge"
@@ -294,6 +315,7 @@
 		{
 			dependencies: ["799880730EB84345"]
 			id: "5B605F940F5F2A1E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "45DB0D92B4FAD68F"
 				item: "create:encased_fan"
@@ -306,6 +328,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "7975B1FF2D1CDC1D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4A87CA381CAC42EB"
 				item: "gtceu:lv_chemical_bath"
@@ -318,6 +341,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "071B46C08781452F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5E5DE59962AAB6B1"
 				item: "gtceu:lv_chemical_reactor"
@@ -330,6 +354,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "7816D560256D6CE4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2DF1A619B1E1D28E"
 				item: "gtceu:lv_compressor"
@@ -342,6 +367,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "58775E63D7B2BAE3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0A3A4E2876C5BEF3"
 				item: "gtceu:lv_cutter"
@@ -354,6 +380,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "21757F1C86E64935"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "44C99D52654C9D60"
 				item: "gtceu:lv_distillery"
@@ -366,6 +393,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "2DB49B5AC849DD8B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2CE1C0D8E7AD6915"
 				item: "gtceu:lv_electrolyzer"
@@ -378,6 +406,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "71366829AB361DFD"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2E7836D1C0EB8092"
 				item: "gtceu:lv_extractor"
@@ -390,6 +419,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "4DFB492AB3D4BDBA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "54317641CB54DF3A"
 				item: "gtceu:lv_fluid_solidifier"
@@ -402,6 +432,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "1EF5E8A15741B06E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "221E1C4B66522175"
 				item: "gtceu:lv_forge_hammer"
@@ -415,6 +446,7 @@
 			dependency_requirement: "one_completed"
 			description: ["打包你的电路板成通用电路板——这很有用！不要瞧不起它"]
 			id: "2B12C2886F03D0E0"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "134E0F68C0BF4CBE"
 				item: "gtceu:lv_packer"
@@ -427,6 +459,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "62B7A0BF62E3A7D0"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "385922D6931B599A"
 				item: "gtceu:lv_polarizer"
@@ -439,6 +472,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "41A24206831A4759"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "277D2B2CE6E4409A"
 				item: "gtceu:lv_circuit_assembler"
@@ -451,6 +485,7 @@
 			dependencies: ["0D0B7A3992B7F9B5"]
 			dependency_requirement: "one_completed"
 			id: "314DDCD3B45AEF49"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6708F66E310C7160"
 				item: "gtceu:lv_gas_collector"

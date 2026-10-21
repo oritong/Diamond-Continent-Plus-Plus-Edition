@@ -9,4 +9,5 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.enrichment_infuser().itemInputs('minecraft:andesite').itemOutputs('minecraft:end_stone').inputFluids(Fluid.of('gtceu:liquid_nether_air', 1000)).EUt(GTValues.VA[GTValues.IV] * 0.5).duration(20 * 40)
     e.recipes.gtceu.enrichment_infuser().itemInputs('minecraft:sand').itemOutputs('minecraft:clay').inputFluids(Fluid.of('water', 1000)).EUt(GTValues.VA[GTValues.LV] * 0.85).duration(20 * 12)
     e.recipes.gtceu.enrichment_infuser().itemInputs('gtceu:borosilicate_glass_block').itemOutputs('mekanismgenerators:reactor_glass').inputFluids(Fluid.of('gtceu:enriched_lead', 360)).EUt(GTValues.VA[GTValues.HV] * 0.85).duration(20 * 12)
+    e.recipes.gtceu.enrichment_infuser().itemInputs('kubejs:the_source_of_the_earth').itemOutputs('botania:redstone_root').inputFluids(Fluid.of('gtceu:enriched_redstone', 150)).EUt(GTValues.VA[GTValues.LV] * 0.85).duration(8 * 20)
 })

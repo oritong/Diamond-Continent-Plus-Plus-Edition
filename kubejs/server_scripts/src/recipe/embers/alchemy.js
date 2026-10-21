@@ -15,4 +15,8 @@ ServerEvents.recipes(e => {
         "type": "embers:alchemy", "aspects": [{ "tag": "embers:aspectus/dawnstone" }, { "tag": "embers:aspectus/silver" }], "inputs": [{ "item": 'ars_nouveau:water_essence' }, { "item": 'ars_nouveau:water_essence' }, { "item": 'ars_nouveau:water_essence' }, { "item": 'ars_nouveau:water_essence' }, { "item": 'mekanism:alloy_reinforced' }, { "item": 'mekanism:alloy_reinforced' }],
         "output": { "count": 1, "item": 'superflatcore:super_infinite_water_cover' }, "tablet": { "item": 'gtceu:infinite_water_cover' }
     })
+    e.custom({
+        "type": "embers:alchemy", "aspects": [{ "tag": "embers:aspectus/dawnstone" }, { "tag": "embers:aspectus/lead" }, { "tag": "embers:aspectus/copper" }], "inputs": [{ "item": 'occultism:book_of_binding_bound_djinni' }, { "item": 'occultism:spirit_attuned_crystal' }, { "item": 'occultism:spirit_attuned_crystal' }, { "item": 'botania:mana_glass' }, { "item": 'botania:mana_glass' }],
+        "output": { "count": 1, "item": 'occultism:storage_controller' }, "tablet": { "item": 'occultism:storage_controller_base' }
+    })
 })

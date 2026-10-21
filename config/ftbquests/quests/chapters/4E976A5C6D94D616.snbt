@@ -29,6 +29,7 @@
 			]
 			icon: "minecraft:enchanted_golden_apple"
 			id: "2ED8EB9932CC7295"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "Ember Mine Insane"
 			tasks: [{
 				id: "64C2C764A01B86C7"
@@ -63,6 +64,7 @@
 				}
 			}
 			id: "14277AC53255ED0F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "22CBEE8DB4DA977F"
 				type: "checkmark"
@@ -88,6 +90,7 @@
 				}
 			}
 			id: "39DE4DC115DE785A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "55AF649675B4D2EE"
 				type: "checkmark"
@@ -100,6 +103,7 @@
 			description: ["本整合包无限频道，尽情享用吧"]
 			icon: "ae2:me_p2p_tunnel"
 			id: "7A0F11B7EBD8D744"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "77D4222F5D4F884F"
 				type: "checkmark"
@@ -121,6 +125,7 @@
 				}
 			}
 			id: "5B1E1EC85462DA22"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2FDBBD0C277696F6"
 				type: "checkmark"
@@ -133,10 +138,11 @@
 			can_repeat: true
 			description: [
 				"阿卡什宝典-可以帮助你把书收纳到一本书中"
-				"阿卡什护目镜-可以帮助你把护目镜收纳到一个护目镜中"
+				"棱镜矩阵-可以帮助你把护目镜收纳到一个护目镜中"
 			]
-			icon: "akashic_goggles:goggles"
+			icon: "akashictome:tome"
 			id: "192D1374ABFFB570"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "47260CECBDA3E652"
@@ -144,8 +150,8 @@
 					type: "item"
 				}
 				{
-					id: "0147CC310F44BFF4"
-					item: "akashic_goggles:goggles"
+					id: "1377D7D010BF0794"
+					item: "lens_matrix:matrix"
 					type: "item"
 				}
 			]
@@ -153,7 +159,7 @@
 				id: "24848E9D9C5F09A1"
 				type: "checkmark"
 			}]
-			title: "阿卡什"
+			title: "阿卡什系列"
 			x: 2.5d
 			y: 1.0d
 		}
@@ -167,6 +173,7 @@
 				}
 			}
 			id: "124CAAF9E3362EDB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "67CA057FFAE1ADF3"
 				type: "checkmark"
@@ -178,6 +185,7 @@
 		{
 			description: ["在这个整合包中，软锤拥有余烬铁匠锤的所有功能"]
 			id: "321B3B7F8494D10E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "55F7FC7DE794AEBD"
 				item: {
@@ -207,6 +215,7 @@
 				}
 			}
 			id: "6149E26EB4D5ECFE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5CB4264D405A37C8"
 				type: "checkmark"
@@ -223,6 +232,7 @@
 			]
 			icon: "gtceu:industrial_tnt"
 			id: "71B71D6CDC3A60E3"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "坏了坏了"
 			tasks: [{
 				id: "613302A74E5166F8"
@@ -231,6 +241,19 @@
 			title: "核电，轻而易举啊！"
 			x: -0.5d
 			y: 4.0d
+		}
+		{
+			description: ["这是个假的钻石矿，用处就是防止你的强迫症出点问题"]
+			id: "153576E9DB9D8393"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "我是假的"
+			tasks: [{
+				id: "696E56A907314153"
+				item: "minecart:diamond_ore"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
 		}
 	]
 	title: "小贴士"

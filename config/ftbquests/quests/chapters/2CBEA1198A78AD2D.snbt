@@ -9,6 +9,7 @@
 			height: 1.0d
 			hover: ["8EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_ulv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -18,6 +19,7 @@
 			height: 1.0d
 			hover: ["32EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_lv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -27,6 +29,7 @@
 			height: 1.0d
 			hover: ["128EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_mv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -36,6 +39,7 @@
 			height: 1.0d
 			hover: ["512EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_hv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -45,6 +49,7 @@
 			height: 1.0d
 			hover: ["2048EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_ev"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -54,6 +59,7 @@
 			height: 1.0d
 			hover: ["8192EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_iv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -63,6 +69,7 @@
 			height: 1.0d
 			hover: ["32768EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_luv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -72,6 +79,7 @@
 			height: 1.0d
 			hover: ["8EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_zpm"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -81,6 +89,7 @@
 			height: 1.0d
 			hover: ["8EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_uv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -90,6 +99,7 @@
 			height: 1.0d
 			hover: ["8EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_uhv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d
@@ -99,6 +109,7 @@
 			height: 1.0d
 			hover: ["8EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_max"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
 			x: -4.0d

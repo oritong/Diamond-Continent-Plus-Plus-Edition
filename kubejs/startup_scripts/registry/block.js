@@ -40,7 +40,7 @@ StartupEvents.registry('block', e => {
     e.create('dimension_connection_casing').soundType("stone").mapColor("metal").tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").requiresTool(true)
     e.create('blaze_casing').soundType("stone").mapColor("metal").tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").requiresTool(true)
     e.create('cold_ice_casing').soundType("stone").mapColor("metal").tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").requiresTool(true)
-    e.create('minecart:diamond_ore').textureAll('minecraft:block/diamond_ore')
+    e.create('minecart:diamond_ore').textureAll('minecraft:block/diamond_ore').tagBlock("mineable/pickaxe")
     e.create('inconel_625_gearbox').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
     e.create('inconel_625_pipe').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)
     e.create('inconel_625_casing').tagBlock("mineable/pickaxe").tagBlock("forge:mineable/wrench").soundType("metal").mapColor("metal").hardness(3)

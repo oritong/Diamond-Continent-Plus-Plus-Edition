@@ -10,6 +10,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:defaultCurvy Pipes"
 			height: 0.9d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -7.0d
@@ -24,6 +25,7 @@
 				"左键取出"
 			]
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -14.0d
@@ -33,6 +35,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:defaultPipez"
 			height: 0.9d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -7.0d
@@ -43,6 +46,7 @@
 			height: 0.9d
 			hover: ["我的意思是，你是在什么情况下才会用到机械动力？"]
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -14.0d
@@ -53,6 +57,7 @@
 			height: 0.9d
 			hover: ["我的意思是，你是在什么情况下才会用到机械动力？"]
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -7.0d
@@ -62,6 +67,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default精妙背包"
 			height: 0.9d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -14.0d
@@ -71,6 +77,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default←存储"
 			height: 4.8d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 4.0d
 			x: -10.5d
@@ -80,6 +87,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default物流→"
 			height: 4.8d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 4.0d
 			x: -10.5d
@@ -89,6 +97,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default超级工厂管理器"
 			height: 0.9d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -7.0d
@@ -98,6 +107,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default超越维度"
 			height: 0.9d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -14.0d
@@ -107,6 +117,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default杂项：存储"
 			height: 0.9d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -14.0d
@@ -116,15 +127,37 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default杂项：物流"
 			height: 0.9d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.6d
 			x: -7.0d
 			y: -9.0d
 		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultConveyor Belt Plus"
+			height: 0.9d
+			image: ""
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.6d
+			x: -7.0d
+			y: 8.0d
+		}
 	]
 	order_index: 4
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:f6511ac80559868"
+			reveal_on_hover: 0b
+			source: "q:39b77ab7bd0162a9"
+		}
+		{
+			dependency: "q:4eb092183cca14c7"
+			reveal_on_hover: 0b
+			source: "q:39b77ab7bd0162a9"
+		}
+	]
 	quest_links: [
 		{
 			id: "7D8EB469A653EC72"
@@ -148,6 +181,7 @@
 	quests: [
 		{
 			id: "186B547984ABE85E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "06B35AAF19654E4D"
 				item: "functionalstorage:oak_1"
@@ -158,6 +192,7 @@
 		}
 		{
 			id: "04B444CB6104D0A5"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4D6E2554A28F749F"
 				item: "functionalstorage:oak_2"
@@ -168,6 +203,7 @@
 		}
 		{
 			id: "0136149C6080190C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6F96DDB8CD6E0FE7"
 				item: "functionalstorage:oak_4"
@@ -178,6 +214,7 @@
 		}
 		{
 			id: "396CB9F305D8100B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5A46559839371D5B"
 				item: "functionalstorage:fluid_1"
@@ -188,6 +225,7 @@
 		}
 		{
 			id: "6381E415230B7A1A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1A7D26E63656692E"
 				item: "functionalstorage:fluid_2"
@@ -198,6 +236,7 @@
 		}
 		{
 			id: "5E1B621AACC7BAFD"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0A10C5EA2D1C460E"
 				item: "functionalstorage:fluid_4"
@@ -208,6 +247,7 @@
 		}
 		{
 			id: "7964F50BA09D10EB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4820420022C6E543"
 				item: "functionalstorage:framed_1"
@@ -218,6 +258,7 @@
 		}
 		{
 			id: "2C634EB4E668328D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "22ABA72024A28659"
 				item: "functionalstorage:framed_2"
@@ -228,6 +269,7 @@
 		}
 		{
 			id: "22A53638DAB73509"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "169ACF6B51F4B544"
 				item: "functionalstorage:framed_4"
@@ -238,6 +280,7 @@
 		}
 		{
 			id: "33CEE968BC2CCCE9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4DDF127113F2825D"
 				item: "functionalstorage:compacting_drawer"
@@ -248,6 +291,7 @@
 		}
 		{
 			id: "2441FE8F6FD9FF15"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "525FC380CE1A418A"
 				item: "functionalstorage:compacting_framed_drawer"
@@ -258,6 +302,7 @@
 		}
 		{
 			id: "23B2E4F8EE42A569"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "29CF68D22B05B5F3"
 				item: "functionalstorage:armory_cabinet"
@@ -268,6 +313,7 @@
 		}
 		{
 			id: "1EE01CDD899BBC8E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0629F3667ECB7C45"
 				item: "functionalstorage:storage_controller"
@@ -278,6 +324,7 @@
 		}
 		{
 			id: "661373FEA25C6313"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "24BE300AFCD2A4C8"
 				item: "functionalstorage:controller_extension"
@@ -288,6 +335,7 @@
 		}
 		{
 			id: "532E2E2646E2DE93"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2534566441A52355"
 				item: "functionalstorage:framed_storage_controller"
@@ -298,6 +346,7 @@
 		}
 		{
 			id: "48718B142B3EF368"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "18D43506305C3F88"
 				item: "functionalstorage:framed_controller_extension"
@@ -308,6 +357,7 @@
 		}
 		{
 			id: "30CE2A403B4F98E9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "552A2C6B16AFBD97"
 				item: {
@@ -322,6 +372,7 @@
 		}
 		{
 			id: "29F2FF035B46F016"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "56329611FEC083B6"
 				item: "functionalstorage:configuration_tool"
@@ -332,6 +383,7 @@
 		}
 		{
 			id: "41E2B7B5F41A5F48"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4EB4A7AAC6A271A6"
 				item: "functionalstorage:iron_downgrade"
@@ -342,6 +394,7 @@
 		}
 		{
 			id: "4A19C4AF6FE7BA6F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "29526CB27A34D485"
 				item: "functionalstorage:collector_upgrade"
@@ -352,6 +405,7 @@
 		}
 		{
 			id: "1B0428910317F6E4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "40180D1AAF3ADFD4"
 				item: "functionalstorage:puller_upgrade"
@@ -362,6 +416,7 @@
 		}
 		{
 			id: "031A11F5E65329B7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "31EFB4246FC2C680"
 				item: "functionalstorage:pusher_upgrade"
@@ -372,6 +427,7 @@
 		}
 		{
 			id: "4A4899F9F713F8DA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "63F93AE2E4C614DD"
 				item: "functionalstorage:void_upgrade"
@@ -382,6 +438,7 @@
 		}
 		{
 			id: "25CFCE3088E936A0"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "63C358AF608F4BD0"
 				item: {
@@ -397,6 +454,7 @@
 		{
 			dependencies: ["11260770ADD32CCE"]
 			id: "402FDB2B5DE9527E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6AC9C791539D05AD"
 				item: "pipez:item_pipe"
@@ -408,6 +466,7 @@
 		{
 			dependencies: ["11260770ADD32CCE"]
 			id: "61EB257DBB9830BA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7721EA176DB15494"
 				item: "pipez:fluid_pipe"
@@ -423,6 +482,7 @@
 				"5C83119D6F756527"
 			]
 			id: "22975B715A5A36DA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3E2E6926CCD89987"
 				item: "pipez:universal_pipe"
@@ -434,6 +494,7 @@
 		{
 			dependencies: ["0A801BE87DDB3EF5"]
 			id: "2B5E39BF5EC11ADE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5B1F4C86F07490EA"
 				item: "curvy_pipes:tiny_item_pipe"
@@ -448,6 +509,7 @@
 				"2B5E39BF5EC11ADE"
 			]
 			id: "6341210EECCF79A8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6E1BF8F840449723"
 				item: "curvy_pipes:small_item_pipe"
@@ -462,6 +524,7 @@
 				"2B5E39BF5EC11ADE"
 			]
 			id: "3B6EE69E4009F537"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1CD14EDB75571904"
 				item: "curvy_pipes:medium_item_pipe"
@@ -476,6 +539,7 @@
 				"2B5E39BF5EC11ADE"
 			]
 			id: "215B61932231466D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "48769208446A8FE6"
 				item: "curvy_pipes:large_item_pipe"
@@ -490,6 +554,7 @@
 				"292D854C76652F4C"
 			]
 			id: "383DDDFB68A5737B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "69C69994A771CACC"
 				item: "curvy_pipes:large_fluid_pipe"
@@ -504,6 +569,7 @@
 				"292D854C76652F4C"
 			]
 			id: "724BAE77F0CF31F7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1173C9A1C8A4CD55"
 				item: "curvy_pipes:medium_fluid_pipe"
@@ -518,6 +584,7 @@
 				"292D854C76652F4C"
 			]
 			id: "00BFED97E1CC1905"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "251DFA1903CCC4D8"
 				item: "curvy_pipes:small_fluid_pipe"
@@ -529,6 +596,7 @@
 		{
 			dependencies: ["0A801BE87DDB3EF5"]
 			id: "292D854C76652F4C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "43FDAB7EB59EFA9F"
 				item: "curvy_pipes:tiny_fluid_pipe"
@@ -543,6 +611,7 @@
 				"2B5E39BF5EC11ADE"
 			]
 			id: "104AC1944566F63D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "39894F58BF77B556"
 				item: "curvy_pipes:huge_item_pipe"
@@ -557,6 +626,7 @@
 				"292D854C76652F4C"
 			]
 			id: "3C673789ACBA8898"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1C4036F5FC1D63CA"
 				item: "curvy_pipes:huge_fluid_pipe"
@@ -568,6 +638,7 @@
 		{
 			dependencies: ["0A801BE87DDB3EF5"]
 			id: "1395EDC196AF5A6A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "516B8D596B577F36"
 				item: "curvy_pipes:redstone_cable"
@@ -578,6 +649,7 @@
 		}
 		{
 			id: "6EAA8DA3EB22F0BC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1E5D3F27D73F01D9"
 				item: "pipez:basic_upgrade"
@@ -589,6 +661,7 @@
 		{
 			dependencies: ["0A801BE87DDB3EF5"]
 			id: "152278F79DEF8B0A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "71469CE94EC3048F"
 				item: "pipez:improved_upgrade"
@@ -600,6 +673,7 @@
 		{
 			dependencies: ["5F7F2159EB60A4BE"]
 			id: "0F7231B67298D623"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "08450F023B34808C"
 				item: "pipez:advanced_upgrade"
@@ -611,6 +685,7 @@
 		{
 			dependencies: ["0F7231B67298D623"]
 			id: "1939BC71F5306531"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2A3B0BDD6403B2C6"
 				item: "pipez:ultimate_upgrade"
@@ -622,6 +697,7 @@
 		{
 			dependencies: ["0A801BE87DDB3EF5"]
 			id: "5FCD568473AFF84E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "550A29142EF14195"
 				item: "pipez:filter_destination_tool"
@@ -632,6 +708,7 @@
 		}
 		{
 			id: "127FE4009EDBED17"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "00D8C603B26FCE4E"
 				item: "create:fluid_tank"
@@ -642,6 +719,7 @@
 		}
 		{
 			id: "1D885E3CC72B5A23"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "76D23FDD660AF916"
 				item: "create_connected:item_silo"
@@ -652,6 +730,7 @@
 		}
 		{
 			id: "164017EF7D3CFD03"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "336B455AA3C649F8"
 				item: "create:fluid_valve"
@@ -662,6 +741,7 @@
 		}
 		{
 			id: "3B05B6FF88546020"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "61047C3132B9E418"
 				item: "create_connected:fluid_vessel"
@@ -672,6 +752,7 @@
 		}
 		{
 			id: "647C56EED3E6A856"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "31E5904F194BAF09"
 				item: "create:item_vault"
@@ -682,6 +763,7 @@
 		}
 		{
 			id: "2238D42F7D0CE381"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "266481814D5B21E3"
 				item: "create:mechanical_pump"
@@ -692,6 +774,7 @@
 		}
 		{
 			id: "5954115CAED527DD"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0CBFC1A09D451570"
 				item: "create:fluid_pipe"
@@ -702,6 +785,7 @@
 		}
 		{
 			id: "23A1C331C0F645EE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6510E12F553AE4F5"
 				item: "create:smart_fluid_pipe"
@@ -712,6 +796,7 @@
 		}
 		{
 			id: "2D45503577CAB01D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "78B87D0F11EFD573"
 				item: "create:chute"
@@ -723,6 +808,7 @@
 		{
 			dependencies: ["2D45503577CAB01D"]
 			id: "15BD6CF4AB4645F6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "74B646515FBB7A15"
 				item: "create:smart_chute"
@@ -733,6 +819,7 @@
 		}
 		{
 			id: "136108031A856436"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "384E35CDCE269DF8"
 				item: "create:item_drain"
@@ -744,6 +831,7 @@
 		{
 			dependencies: ["4CBC5A84BE4BC7BA"]
 			id: "0805B4DDCEB4D3D2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "549E45B199421FDD"
 				item: "sophisticatedbackpacks:backpack"
@@ -755,6 +843,7 @@
 		{
 			dependencies: ["0805B4DDCEB4D3D2"]
 			id: "482FD136A3C3F0E1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "106C4868FDB1DBA5"
 				item: "sophisticatedbackpacks:copper_backpack"
@@ -770,6 +859,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "6ACC3C06CCCC0492"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "173F332C132F11D4"
 				item: "sophisticatedbackpacks:iron_backpack"
@@ -781,6 +871,7 @@
 		{
 			dependencies: ["6ACC3C06CCCC0492"]
 			id: "16ABFD50EA4AAAA3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "25C0718D26C09E5D"
 				item: "sophisticatedbackpacks:gold_backpack"
@@ -792,6 +883,7 @@
 		{
 			dependencies: ["16ABFD50EA4AAAA3"]
 			id: "20250984B0060248"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4217476A797F0BC0"
 				item: "sophisticatedbackpacks:diamond_backpack"
@@ -803,6 +895,7 @@
 		{
 			dependencies: ["20250984B0060248"]
 			id: "18FEDD51D2BFB835"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "76B2BCC917BEB811"
 				item: "sophisticatedbackpacks:netherite_backpack"
@@ -815,6 +908,7 @@
 			dependencies: ["3DBDFDF6FA0F3754"]
 			description: [""]
 			id: "79F9A232A112BC13"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "75C3C28BB8A72401"
 				item: "sophisticatedbackpacks:upgrade_base"
@@ -825,6 +919,7 @@
 		}
 		{
 			id: "5F248E096166A605"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4C0C3DAC1B90F9D2"
 				item: "create:belt_connector"
@@ -837,6 +932,7 @@
 			dependencies: ["67F7313F0F3B2383"]
 			hide_dependency_lines: true
 			id: "24E148E41B8A8918"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3F5AAF1F2164D950"
 				item: "sfm:tunnelled_cable"
@@ -849,6 +945,7 @@
 			dependencies: ["67F7313F0F3B2383"]
 			hide_dependency_lines: true
 			id: "16634BF353CC2D87"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "21D09CF4F197895B"
 				item: "sfm:tunnelled_manager"
@@ -861,6 +958,7 @@
 			dependencies: ["67F7313F0F3B2383"]
 			hide_dependency_lines: true
 			id: "60943E27E0CEAAA6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5466D56C1DB98582"
 				item: "sfm:fancy_cable"
@@ -873,6 +971,7 @@
 			dependencies: ["67F7313F0F3B2383"]
 			hide_dependency_lines: true
 			id: "3570A896D32D9F0C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1EF9314590323ABD"
 				item: "sfm:tough_cable"
@@ -885,6 +984,7 @@
 			dependencies: ["67F7313F0F3B2383"]
 			hide_dependency_lines: true
 			id: "44E355FCB88F1F5A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7691BBE9F5D3F8F0"
 				item: "sfm:tough_fancy_cable"
@@ -897,6 +997,7 @@
 			dependencies: ["67F7313F0F3B2383"]
 			hide_dependency_lines: true
 			id: "03FFE65D4E93DE52"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "40B034C6CC2E17BB"
 				item: "sfm:tunnelled_fancy_cable"
@@ -908,6 +1009,7 @@
 		{
 			dependencies: ["4EAC3EB0280AB24F"]
 			id: "5C39762AB5E73946"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5D752A2953D8EFF4"
 				item: {
@@ -923,6 +1025,7 @@
 		{
 			dependencies: ["4CBC5A84BE4BC7BA"]
 			id: "7CD407DACE1841F8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5CE680D9AFBCAFFC"
 				item: {
@@ -938,6 +1041,7 @@
 		{
 			dependencies: ["0AB658BB37CE8852"]
 			id: "62255E3AC245B8F4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "39818A9788EDA9DC"
 				item: "sfm:network_tool"
@@ -948,6 +1052,7 @@
 		}
 		{
 			id: "53D25D8CB8B87013"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "33711DB2A07804E2"
 				item: "beyonddimensions:net_creater"
@@ -959,6 +1064,7 @@
 		{
 			dependencies: ["53D25D8CB8B87013"]
 			id: "21711A0BEA30AF28"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0EA1EB7EC5A8D7D6"
 				item: "beyonddimensions:net_ae_storage_cell"
@@ -970,6 +1076,7 @@
 		{
 			dependencies: ["19DB31004C991895"]
 			id: "0B4059B93A9708A1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "4A0413AF1F406F57"
@@ -988,6 +1095,7 @@
 		{
 			icon: "tconstruct:seared_ingot_tank"
 			id: "6F22E8C5460E1A31"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "18E0569A86F892E6"
 				item: {
@@ -1006,6 +1114,7 @@
 		}
 		{
 			id: "134DC7878263011C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2C9325B32AFBF760"
 				item: "expatternprovider:ingredient_buffer"
@@ -1016,6 +1125,7 @@
 		}
 		{
 			id: "40F5F4D48DE7F2E2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7B4A8EBF717D5C0F"
 				item: "kubejs:wood_upgrade"
@@ -1027,6 +1137,7 @@
 		{
 			dependencies: ["00BFA72357B6352D"]
 			id: "619AC23BEAD3B036"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3629D2B609C6606A"
 				item: "kubejs:aluminium_upgrade"
@@ -1038,6 +1149,7 @@
 		{
 			dependencies: ["0EF7FC834FF35E35"]
 			id: "46051FC2462C88C1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "19266DA8F2E7BBCA"
 				item: "kubejs:titanium_upgrade"
@@ -1049,6 +1161,7 @@
 		{
 			dependencies: ["619AC23BEAD3B036"]
 			id: "0EF7FC834FF35E35"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7E50E3345EAFAC6B"
 				item: "kubejs:stainless_upgrade"
@@ -1060,6 +1173,7 @@
 		{
 			dependencies: ["46051FC2462C88C1"]
 			id: "3705BB39E4A2155F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "62AB39C30E1A36A8"
 				item: "kubejs:tungsten_steel_upgrade"
@@ -1071,6 +1185,7 @@
 		{
 			dependencies: ["3705BB39E4A2155F"]
 			id: "4FC491B363675251"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3AA391987950399B"
 				item: "functionalstorage:max_storage_upgrade"
@@ -1082,6 +1197,7 @@
 		{
 			dependencies: ["40F5F4D48DE7F2E2"]
 			id: "2AC18ECA7B419283"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "66A52921E6297FC1"
 				item: "kubejs:bronze_upgrade"
@@ -1093,6 +1209,7 @@
 		{
 			dependencies: ["2AC18ECA7B419283"]
 			id: "00BFA72357B6352D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6747C393F3DE58EF"
 				item: "kubejs:steel_upgrade"
@@ -1103,6 +1220,7 @@
 		}
 		{
 			id: "41E8FE1851468A24"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4B16BA979A1EED43"
 				item: "flopper:flopper"
@@ -1117,6 +1235,7 @@
 				"同时这些放射性流体只能在此处存储"
 			]
 			id: "14F0B44E7960FE32"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "74181778CA749C97"
 				item: "superflatcore:radioactive_fluid_tank"
@@ -1124,6 +1243,177 @@
 			}]
 			x: -17.0d
 			y: -10.0d
+		}
+		{
+			dependencies: ["01552BF7F242DB97"]
+			id: "75D621AB5D760DC1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "46407FBCABB26F3C"
+				item: "conveyor_belt_plus:belt"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["75D621AB5D760DC1"]
+			id: "3173F049A7FAA196"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0EE667614D37E776"
+				item: "conveyor_belt_plus:advanced_belt"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3173F049A7FAA196"]
+			id: "6076F50B1E84360A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0AD32C1019AB49D5"
+				item: "conveyor_belt_plus:ultimate_belt"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["01552BF7F242DB97"]
+			id: "4EB092183CCA14C7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "607C10E1DBD0F442"
+				item: "conveyor_belt_plus:item_chute"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4EB092183CCA14C7"]
+			id: "6D8242B98FD7CEA6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0CD58A3414496473"
+				item: "conveyor_belt_plus:advanced_item_chute"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6D8242B98FD7CEA6"]
+			id: "4877CC40805C03FF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "080E1794B9230706"
+				item: "conveyor_belt_plus:ultimate_item_chute"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["01552BF7F242DB97"]
+			id: "0F6511AC80559868"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "06A99727BFBF7F7A"
+				item: "conveyor_belt_plus:fluid_chute"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0F6511AC80559868"]
+			id: "4E92507F458C21A2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "70CF09E213D45189"
+				item: "conveyor_belt_plus:advanced_fluid_chute"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4E92507F458C21A2"]
+			id: "370318A354DC8328"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "47413B0EFF6E0DB7"
+				item: "conveyor_belt_plus:ultimate_fluid_chute"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"0F6511AC80559868"
+				"4EB092183CCA14C7"
+			]
+			id: "39B77AB7BD0162A9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "670686DF97B32DB6"
+				item: "conveyor_belt_plus:universal_chute"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["39B77AB7BD0162A9"]
+			id: "4019B1173FC4E0A6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "427CE92C2CFB426D"
+				item: "conveyor_belt_plus:advanced_universal_chute"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4019B1173FC4E0A6"]
+			id: "284287F1C838BCFB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "768944192B808935"
+				item: "conveyor_belt_plus:ultimate_universal_chute"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["01552BF7F242DB97"]
+			id: "612ADDA76E495EF5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5F2361625CACF34F"
+				item: "conveyor_belt_plus:conveyor_support"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["01552BF7F242DB97"]
+			id: "1774E2364B0C2716"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6BFED648499E6E52"
+				item: "conveyor_belt_plus:splitter"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.5d
 		}
 	]
 	title: "物流存储"

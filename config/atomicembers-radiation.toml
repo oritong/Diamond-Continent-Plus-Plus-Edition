@@ -1,6 +1,6 @@
 
 [radiation]
-	enabled = true
+	enabled = false
 	#Range: 0.0 ~ 1.7976931348623157E308
 	minimumBackgroundRadiation = 2.0E-6
 	#Range: 0.0 ~ 1.7976931348623157E308
@@ -17,7 +17,7 @@
 	chunkRiseRatePerSecond = 0.002
 	#Range: 0.0 ~ 1.7976931348623157E308
 	chunkDecayPerSecond = 0.002
-	chunkDiffusion = true
+	chunkDiffusion = false
 	#Range: 0.0 ~ 1.0
 	diffusionScanRatio = 0.04
 	#Range: 1 ~ 10000
@@ -26,14 +26,14 @@
 	diffusionSpeed = 0.5
 	#Range: 0.0 ~ 1.7976931348623157E308
 	minimumDiffusionDifference = 1.0E-6
-	itemRadiation = true
+	itemRadiation = false
 	#Range: 0.0 ~ 1.7976931348623157E308
 	itemRadiationMultiplier = 1.0
 	#Range: 0.0 ~ 1.7976931348623157E308
 	fluidContainerMultiplier = 10.0
 	#Range: 0.0 ~ 1.7976931348623157E308
 	itemWarningThreshold = 1.0
-	containerLeaks = true
+	containerLeaks = false
 	#Range: 0.0 ~ 1.7976931348623157E308
 	containerLeakSeconds = 1800.0
 	#Range: 1.0 ~ 1.7976931348623157E308
@@ -49,5 +49,5 @@
 	naturalSpawnBlockingRadiation = 1.0
 	#Range: 0.0 ~ 1.7976931348623157E308
 	creatureIgnitionRadiation = 80.0
-	fatalRadiation = true
+	fatalRadiation = false
 

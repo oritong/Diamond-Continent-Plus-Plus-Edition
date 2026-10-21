@@ -47,6 +47,12 @@ ServerEvents.recipes(e => {
     e.recipes.minecraft.smithing_transform('3x create:fluid_pipe', 'gtceu:copper_plate', 'gtceu:bronze_ingot', 'gtceu:copper_plate')
     e.recipes.minecraft.smithing_transform('3x create:chute', 'gtceu:iron_plate', 'gtceu:wrought_iron_ingot', 'gtceu:iron_plate')
     e.recipes.minecraft.smithing_transform('tgears:tinker_spout', '#tconstruct:seared_tanks', 'tgears:cobalt_casing', 'tconstruct:seared_faucet')
+    e.recipes.minecraft.smithing_transform('botania:obedience_stick', 'gtceu:wood_corundum_gem', 'gtceu:treated_wood_rod', 'botania:manasteel_ingot')
+    e.recipes.minecraft.smithing_transform('occultism:butcher_knife', Item.of('tconstruct:large_plate', '{Material:"tconstruct:pig_iron"}').strongNBT(), 'gtceu:stone_rod', 'gtceu:stone_rod')
+    e.recipes.minecraft.smithing_transform('minecraft:shears', Item.of('tconstruct:small_blade', '{Material:"tconstruct:pig_iron"}').strongNBT(), Item.of('tconstruct:tough_binding', '{Material:"tconstruct:treated_wood"}').strongNBT(), Item.of('tconstruct:small_blade', '{Material:"tconstruct:steel"}').strongNBT())
+    e.recipes.minecraft.smithing_transform('create:mechanical_harvester', 'gtceu:wrought_iron_buzz_saw_blade', 'create:andesite_casing', 'gtceu:wrought_iron_buzz_saw_blade')
+    e.recipes.minecraft.smithing_transform('angelring:angel_ring', 'tconstruct:silky_cloth', 'gtceu:electrum_ring', 'botania:tornado_rod')
+    e.recipes.minecraft.smithing_transform('occultism:divination_rod', 'occultism:otherstone_frame', 'gtceu:copper_rod', 'tconstruct:amethyst_bronze_ingot')
 })
 
 ServerEvents.recipes(e => {

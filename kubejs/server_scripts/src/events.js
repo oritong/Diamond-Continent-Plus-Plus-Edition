@@ -36,3 +36,19 @@ BlockEvents.rightClicked('minecraft:dirt', e => {
         e.cancel()
     }
 })
+BlockEvents.rightClicked('minecraft:cauldron', e => {
+    if (
+        e.player.getMainHandItem().getId() === 'minecraft:potion' ||
+        e.player.getOffHandItem().getId() === 'minecraft:potion'
+    ) {
+        e.cancel()
+    }
+})
+BlockEvents.rightClicked('botania:fertilizer', e => {
+    if (
+        e.player.getMainHandItem().getId() === 'botania:fertilizer' ||
+        e.player.getOffHandItem().getId() === 'botania:fertilizer'
+    ) {
+        e.cancel()
+    }
+})

@@ -154,5 +154,17 @@
       "gtceu:pig_iron_block"
     ],
     "resultItems": "tconstruct:pig_iron_block"
+  },
+  {
+    "matchItems": [
+      "embers:ash"
+    ],
+    "resultItems": "gtceu:ash_dust"
+  },
+  {
+    "matchItems": [
+      "gtceu:magical_gold_ingot"
+    ],
+    "resultItems": "kubejs:magical_gold_ingot"
   }
 ]

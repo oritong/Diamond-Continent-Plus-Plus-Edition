@@ -16,6 +16,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default聚乙烯"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0833333333333333d
 			x: -10.0d
@@ -24,6 +25,7 @@
 		{
 			height: 2.0d
 			image: "kubejs:item/circuit/general/general_circuit_lv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.0d
 			x: -13.0d
@@ -32,6 +34,7 @@
 		{
 			height: 2.0d
 			image: "kubejs:item/circuit/general/general_circuit_mv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.0d
 			x: -13.0d
@@ -41,6 +44,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default黏土产铝"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.4166666666666667d
 			x: -10.0d
@@ -50,6 +54,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default钻石矿石浸出"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.0833333333333335d
 			x: -10.0d
@@ -59,6 +64,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default胶水"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.75d
 			x: -10.0d
@@ -68,6 +74,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default陨石处理"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.4166666666666667d
 			x: -10.0d
@@ -76,6 +83,7 @@
 		{
 			height: 2.0d
 			image: "kubejs:item/circuit/general/general_circuit_hv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.0d
 			x: -13.0d
@@ -85,6 +93,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default粉色史莱姆液"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.08d
 			x: -10.0d
@@ -94,6 +103,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:defaultα-氰基丙烯酸乙酯"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 3.0416666666666665d
 			x: -10.5d
@@ -103,6 +113,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default金红石制钛"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.75d
 			x: -10.0d
@@ -112,6 +123,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default——————————————————————————————————————————————————————"
 			height: 0.6111111111111112d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 24.11111111111111d
 			x: -3.5d
@@ -121,6 +133,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default——————————————————————————————————————————————————————"
 			height: 0.6111111111111112d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 24.11111111111111d
 			x: -3.5d
@@ -130,6 +143,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default——————————————————————————————————————————————————————"
 			height: 0.6111111111111112d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 24.11111111111111d
 			x: -3.5d
@@ -138,6 +152,7 @@
 		{
 			height: 2.0d
 			image: "kubejs:item/circuit/general/general_circuit_ev"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.0d
 			x: -13.0d
@@ -147,6 +162,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default钨处理"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.75d
 			x: -10.0d
@@ -156,6 +172,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default铀处理"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.75d
 			x: -10.0d
@@ -165,6 +182,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default铝土矿处理"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.75d
 			x: -10.0d
@@ -174,6 +192,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default土法制铟"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.75d
 			x: -10.0d
@@ -183,6 +202,7 @@
 			click: "quest_enhance:text_v2:17:minecraft:default铂处理(铂族金属处理)"
 			height: 0.45d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 3.04d
 			x: -10.5d
@@ -192,6 +212,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default铂处理/铑"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.5833333333333333d
 			x: 12.5d
@@ -201,6 +222,7 @@
 			click: "quest_enhance:decorative_anchor:3c70e66f-2a31-42c1-b056-6cb993c67e6e"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -3.0d
@@ -210,6 +232,7 @@
 			click: "quest_enhance:decorative_anchor:55a7c99c-d6c7-4e74-8498-92426661c1bf"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -3.0d
@@ -219,6 +242,7 @@
 			click: "quest_enhance:decorative_anchor:d53bef49-57ab-45b4-ae21-86b0c32db87f"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: 11.5d
@@ -228,6 +252,7 @@
 			click: "quest_enhance:decorative_anchor:62d8a299-3884-44b9-ae85-12b7d331af0c"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: 11.5d
@@ -237,6 +262,7 @@
 			click: "quest_enhance:decorative_anchor:90692a61-ab90-4dc3-9e6a-204d0810b57b"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -1.5d
@@ -246,6 +272,7 @@
 			click: "quest_enhance:decorative_anchor:9f6f5bb7-4a98-45e2-9669-23402b29f545"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -1.5d
@@ -255,6 +282,7 @@
 			click: "quest_enhance:decorative_anchor:92998ae2-9e6c-442d-a4e6-4913e06ea90e"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: 7.0d
@@ -264,6 +292,7 @@
 			click: "quest_enhance:decorative_anchor:21307c86-f82c-441c-9eea-82d3af605376"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: 7.0d
@@ -273,6 +302,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default铂处理/钌"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.5833333333333333d
 			x: 8.0d
@@ -282,6 +312,7 @@
 			click: "quest_enhance:decorative_anchor:0eb53026-9221-413e-a9a3-0d71a3802cbe"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -6.0d
@@ -291,6 +322,7 @@
 			click: "quest_enhance:decorative_anchor:bdfa21b3-ab6b-472b-b612-0eb591b6b9d2"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -6.0d
@@ -300,6 +332,7 @@
 			click: "quest_enhance:decorative_anchor:f82165c7-18b6-4e71-a366-bb5d8ae33555"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -0.5d
@@ -309,6 +342,7 @@
 			click: "quest_enhance:decorative_anchor:e4f171d1-44cc-4792-949e-3286b21162f8"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -0.5d
@@ -318,6 +352,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default铂处理/钯"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.5833333333333333d
 			x: 0.5d
@@ -327,6 +362,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default铂处理/铂"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.5833333333333333d
 			x: 0.5d
@@ -336,6 +372,7 @@
 			click: "quest_enhance:decorative_anchor:3299018d-65c0-4059-9117-9f6a935e0197"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -0.5d
@@ -345,6 +382,7 @@
 			click: "quest_enhance:decorative_anchor:4b888156-d3d5-4b2c-9cda-f4d3267d9760"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -6.0d
@@ -354,6 +392,7 @@
 			click: "quest_enhance:decorative_anchor:b8605918-7254-4ff5-95f4-9b21643bada9"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -6.0d
@@ -363,6 +402,7 @@
 			click: "quest_enhance:decorative_anchor:9caa9496-66fb-4856-9295-4e4b36933073"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -0.5d
@@ -372,6 +412,7 @@
 			click: "quest_enhance:decorative_anchor:b11a8de3-8884-4bc3-aa92-287e9a46be79"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -6.0d
@@ -381,6 +422,7 @@
 			click: "quest_enhance:decorative_anchor:8233d8f5-55ff-4aef-a92f-8035a7dc04df"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -6.0d
@@ -390,6 +432,7 @@
 			click: "quest_enhance:decorative_anchor:5a1004fc-3eba-475a-9988-d65f60024dc3"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: 2.5d
@@ -399,6 +442,7 @@
 			click: "quest_enhance:decorative_anchor:97d5bbc7-0149-4a67-9c03-248ac6c13f06"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: 2.5d
@@ -408,6 +452,7 @@
 			click: "quest_enhance:decorative_anchor:23096045-aa0c-46a3-ac9d-8b2f52210cf8"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -6.0d
@@ -417,6 +462,7 @@
 			click: "quest_enhance:decorative_anchor:08390764-fe46-40c7-a36f-8d10dfdfa4d3"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -6.0d
@@ -426,6 +472,7 @@
 			click: "quest_enhance:decorative_anchor:ddecd903-2e76-47e6-b6d5-4b3b0d5ff6f8"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -2.0d
@@ -435,6 +482,7 @@
 			click: "quest_enhance:decorative_anchor:769a1ce7-77cf-4469-8760-f88b39b77560"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -2.0d
@@ -444,6 +492,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default铂处理/铱"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.5833333333333333d
 			x: 3.5d
@@ -453,6 +502,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default铂处理/锇"
 			height: 0.4583333333333333d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.5833333333333333d
 			x: -1.0d
@@ -461,6 +511,7 @@
 		{
 			height: 2.0d
 			image: "kubejs:item/circuit/general/general_circuit_iv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.0d
 			x: 13.5d
@@ -470,6 +521,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default卤水提碘"
 			height: 0.6111111111111112d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.8888888888888888d
 			x: 17.0d
@@ -479,6 +531,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default稀土处理/镧处理"
 			height: 0.45d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 3.04d
 			x: 17.0d
@@ -488,6 +541,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default独居石线"
 			height: 0.6111111111111112d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.3333333333333335d
 			x: 20.0d
@@ -497,6 +551,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default氟碳镧铈线"
 			height: 0.6111111111111112d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.3333333333333335d
 			x: 20.0d
@@ -506,6 +561,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default稀土酸洗线"
 			height: 0.6111111111111112d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.3333333333333335d
 			x: 20.0d
@@ -740,6 +796,7 @@
 	quests: [
 		{
 			id: "283050519B375121"
+			quest_enhance_disable_scroll_paging: false
 			secret: true
 			tasks: [{
 				id: "050C79891B5A1725"
@@ -756,6 +813,7 @@
 			]
 			icon: "gtceu:polyethylene_bucket"
 			id: "35123F2081099924"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -770,6 +828,7 @@
 			dependencies: ["604976F505EFF691"]
 			icon: "gtceu:ethylene_bucket"
 			id: "6C09708F827C2DFD"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0BF99042613C745E"
 				type: "checkmark"
@@ -785,6 +844,7 @@
 			]
 			icon: "gtceu:severely_steam_cracked_heavy_fuel_bucket"
 			id: "604976F505EFF691"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7E0D2632356ECB9E"
 				type: "checkmark"
@@ -800,6 +860,7 @@
 			]
 			icon: "gtceu:naphtha_bucket"
 			id: "274ECC77053E7553"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5837F4FFBF8FA33D"
 				type: "checkmark"
@@ -811,6 +872,7 @@
 		{
 			icon: "gtceu:oil_bucket"
 			id: "62F2086360DFBD78"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6A7452F105EC96CD"
 				type: "checkmark"
@@ -823,6 +885,7 @@
 			dependencies: ["52064B2D14B90E91"]
 			icon: "gtceu:oxygen_bucket"
 			id: "0F5F6A8DA546432D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "00942B137F801F72"
 				type: "checkmark"
@@ -834,6 +897,7 @@
 		{
 			icon: "gtceu:air_bucket"
 			id: "52064B2D14B90E91"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2F2E382F42EE6C7A"
 				type: "checkmark"
@@ -845,6 +909,7 @@
 		{
 			icon: "gtceu:steam_bucket"
 			id: "7C368D5FF2333860"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "004A2158C0AE6226"
 				type: "checkmark"
@@ -857,6 +922,7 @@
 			dependencies: ["62F2086360DFBD78"]
 			icon: "gtceu:sulfuric_light_fuel_bucket"
 			id: "128FF8D3F9F0D6E7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "093999AE2D1AAEA8"
 				type: "checkmark"
@@ -868,6 +934,7 @@
 		{
 			icon: "gtceu:hydrogen_bucket"
 			id: "18D30FFF20E37DF7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5EE7688BCAC5E542"
 				type: "checkmark"
@@ -880,6 +947,7 @@
 			dependencies: ["79878D7F7A9EE850"]
 			icon: "minecraft:diorite"
 			id: "4A25D55B62B2E1FE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7B1E68FEA0C46E7C"
 				type: "checkmark"
@@ -891,6 +959,7 @@
 		{
 			icon: "gtceu:mv_rock_crusher"
 			id: "79878D7F7A9EE850"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "724FA4C15189AD57"
 				type: "checkmark"
@@ -903,6 +972,7 @@
 			dependencies: ["4A25D55B62B2E1FE"]
 			icon: "gtceu:diorite_dust"
 			id: "70A2DD73BD72BC34"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5364B9586C24343A"
 				type: "checkmark"
@@ -915,6 +985,7 @@
 			dependencies: ["70A2DD73BD72BC34"]
 			icon: "gtceu:clay_dust"
 			id: "1D54F67E1D37067E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "02F20D140A8F235F"
 				type: "checkmark"
@@ -927,6 +998,7 @@
 			dependencies: ["1D54F67E1D37067E"]
 			icon: "gtceu:aluminium_dust"
 			id: "73E1346C3EA7C4F8"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -940,6 +1012,7 @@
 		{
 			icon: "gtceu:raw_diamond_block"
 			id: "4086670D8C26484C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0BD488026F4C0A18"
 				type: "checkmark"
@@ -952,6 +1025,7 @@
 			dependencies: ["4086670D8C26484C"]
 			icon: "gtceu:raw_diamond"
 			id: "0785B41D6DFDA7D7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "31AD823188737722"
 				type: "checkmark"
@@ -964,6 +1038,7 @@
 			dependencies: ["0785B41D6DFDA7D7"]
 			icon: "gtceu:crushed_diamond_ore"
 			id: "583F8CF50D9316A7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "39C0907F44CFE861"
 				type: "checkmark"
@@ -976,6 +1051,7 @@
 			dependencies: ["442C99B84BDF6E65"]
 			icon: "gtceu:vanadium_magnetite_dust"
 			id: "1DAE231D72E16D42"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -990,6 +1066,7 @@
 			dependencies: ["583F8CF50D9316A7"]
 			icon: "gtceu:diamond_ore_leachate_bucket"
 			id: "442C99B84BDF6E65"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "47D5CC1CC4DBB118"
 				type: "checkmark"
@@ -1001,6 +1078,7 @@
 		{
 			icon: "gtceu:ethylene_bucket"
 			id: "727C1D8F9A7FD26B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7D80764CF6B45ADA"
 				type: "checkmark"
@@ -1013,6 +1091,7 @@
 			dependencies: ["727C1D8F9A7FD26B"]
 			icon: "gtceu:acetic_acid_bucket"
 			id: "4A25894EAD190D79"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "64CC4ED3386510B5"
 				type: "checkmark"
@@ -1028,6 +1107,7 @@
 			]
 			icon: "gtceu:vinyl_acetate_bucket"
 			id: "5200FCC3B23B8F1E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "610654056835C4BA"
 				type: "checkmark"
@@ -1040,6 +1120,7 @@
 			dependencies: ["5200FCC3B23B8F1E"]
 			icon: "gtceu:polyvinyl_acetate_bucket"
 			id: "687B742CC0CB4195"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3A6E4B90BD9C44C3"
 				type: "checkmark"
@@ -1055,6 +1136,7 @@
 			]
 			icon: "gtceu:glue_bucket"
 			id: "3B3D54D4D6A5CD9B"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1072,6 +1154,7 @@
 			]
 			icon: "gtceu:methyl_acetate_bucket"
 			id: "504C69AC2423C95D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "17DECBE8A2033F07"
 				type: "checkmark"
@@ -1084,6 +1167,7 @@
 			dependencies: ["677104608D243592"]
 			icon: "gtceu:methanol_bucket"
 			id: "660CBB4F19869F4D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "77AD6BB2FFD246AC"
 				type: "checkmark"
@@ -1095,6 +1179,7 @@
 		{
 			icon: "gtceu:carbon_dust"
 			id: "677104608D243592"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "71546C91D148ECD0"
 				type: "checkmark"
@@ -1107,6 +1192,7 @@
 			dependencies: ["776033E7A78A3217"]
 			icon: "gtceu:meteor_slurry_bucket"
 			id: "47E8376D63DF79C8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5B3DEEDF2CCB59AC"
 				type: "checkmark"
@@ -1119,6 +1205,7 @@
 			dependencies: ["47E8376D63DF79C8"]
 			icon: "gtceu:excited_meteor_slurry_bucket"
 			id: "47F9DC2AC609FFD4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2AAFB1741EEF0834"
 				type: "checkmark"
@@ -1131,6 +1218,7 @@
 			dependencies: ["47F9DC2AC609FFD4"]
 			icon: "gtceu:excited_space_fluid_bucket"
 			id: "43ECE8E72E4B95AB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2F4B9C8586A94E61"
 				type: "checkmark"
@@ -1146,6 +1234,7 @@
 			]
 			icon: "gtceu:damascus_steel_dust"
 			id: "3081F41812EA7450"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1160,6 +1249,7 @@
 			dependencies: ["47F9DC2AC609FFD4"]
 			icon: "gtceu:deactivated_meteor_precipitate_dust"
 			id: "231A3C86207FBBD8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3C855D95A894FDC5"
 				type: "checkmark"
@@ -1171,6 +1261,7 @@
 		{
 			icon: "gtceu:steel_dust"
 			id: "6CC170E9F7E67E5E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "72E31353888877B0"
 				type: "checkmark"
@@ -1186,6 +1277,7 @@
 			]
 			icon: "industrialforegoing:pink_slime_bucket"
 			id: "4C8C14D330BE6064"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1200,6 +1292,7 @@
 			dependencies: ["69B86D75151544B7"]
 			icon: "minecraft:silverfish_spawn_egg"
 			id: "7A2213DD44CA3ED1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0296F5A1215929A1"
 				type: "checkmark"
@@ -1211,6 +1304,7 @@
 		{
 			icon: "industrialforegoing:mob_slaughter_factory"
 			id: "259AE3E1B61B8663"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "308A77017A1DC569"
 				type: "checkmark"
@@ -1222,6 +1316,7 @@
 		{
 			icon: "create:mechanical_drill"
 			id: "69B86D75151544B7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0995BD73AE27DE19"
 				type: "checkmark"
@@ -1234,6 +1329,7 @@
 			description: ["从现在开始，默认你已经启动了定向虚空矿机，制作了石油化工产线"]
 			icon: "gtceu:salt_water_bucket"
 			id: "5067DA50A8780529"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "282ACC9D59BF342D"
 				type: "checkmark"
@@ -1246,6 +1342,7 @@
 			dependencies: ["5067DA50A8780529"]
 			icon: "gtceu:sodium_hydroxide_dust"
 			id: "04A1B45718A90675"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0A207C3D64801890"
 				type: "checkmark"
@@ -1258,6 +1355,7 @@
 			dependencies: ["04A1B45718A90675"]
 			icon: "gtceu:silica_gel_matrix_bucket"
 			id: "28B641351279F913"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7A083058E95229C1"
 				type: "checkmark"
@@ -1270,6 +1368,7 @@
 			dependencies: ["28B641351279F913"]
 			icon: "gtceu:silica_gel_powder_dust"
 			id: "716325C6DECFF455"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5BAA4AA0C3AD013C"
 				type: "checkmark"
@@ -1282,6 +1381,7 @@
 			dependencies: ["716325C6DECFF455"]
 			icon: "gtceu:silica_alumina_gel_powder_dust"
 			id: "47A39D1E33D3FFE9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4309B3453C8C1EA7"
 				type: "checkmark"
@@ -1294,6 +1394,7 @@
 			dependencies: ["47A39D1E33D3FFE9"]
 			icon: "gtceu:sieved_zeolite_powder_dust"
 			id: "12D1BDEA4FC20E89"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7D9D45EDD1FE5C7B"
 				type: "checkmark"
@@ -1305,6 +1406,7 @@
 		{
 			icon: "gtceu:chloroacetic_acid_dust"
 			id: "3B0A081D7E9910DC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "20EBAB896F8D4325"
 				type: "checkmark"
@@ -1317,6 +1419,7 @@
 			dependencies: ["3CAD902AF47FF463"]
 			icon: "gtceu:cobalt_acetate_dust"
 			id: "3048DA487DE47062"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "670A4044DEE06140"
 				type: "checkmark"
@@ -1332,6 +1435,7 @@
 			]
 			icon: "gtceu:ethyl_chloroacetate_bucket"
 			id: "3C891A45BF082C75"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "748A8B0137942CA7"
 				type: "checkmark"
@@ -1344,6 +1448,7 @@
 			dependencies: ["12D1BDEA4FC20E89"]
 			icon: "gtceu:absolute_ethanol_bucket"
 			id: "63649BD68EB1CD5E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6C843B02FE58A594"
 				type: "checkmark"
@@ -1356,6 +1461,7 @@
 			dependencies: ["11275913434E37BB"]
 			icon: "gtceu:refined_crude_pyridine_bucket"
 			id: "70CE9AD87692BFDF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0CECC97386841220"
 				type: "checkmark"
@@ -1368,6 +1474,7 @@
 			dependencies: ["0DC5F588A25A7AC1"]
 			icon: "gtceu:ethyl_cyanoacetate_bucket"
 			id: "56E8713C7DAF02F9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "78ADEA757A972A95"
 				type: "checkmark"
@@ -1384,6 +1491,7 @@
 			]
 			icon: "gtceu:diethyl_malonate_bucket"
 			id: "5D630AEC3A95B585"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0B490EA6EB154558"
 				type: "checkmark"
@@ -1395,6 +1503,7 @@
 		{
 			icon: "gtceu:cobalt_chloride_dust"
 			id: "645E943EF835797E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4777337AC32FD551"
 				type: "checkmark"
@@ -1407,6 +1516,7 @@
 			dependencies: ["3C891A45BF082C75"]
 			icon: "gtceu:polyethyl_acetate_mixture_bucket"
 			id: "7DA042B3F4A336BE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2CD749485EC38595"
 				type: "checkmark"
@@ -1419,6 +1529,7 @@
 			dependencies: ["02FD46FDD8A4E2B5"]
 			icon: "gtceu:cobalt_carbonate_dust"
 			id: "3CAD902AF47FF463"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7DD05E5AA42BB7BC"
 				type: "checkmark"
@@ -1430,6 +1541,7 @@
 		{
 			icon: "gtceu:cobalt_nitrate_solution_bucket"
 			id: "02FD46FDD8A4E2B5"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1266F39351EF39E4"
 				type: "checkmark"
@@ -1442,6 +1554,7 @@
 			dependencies: ["5D630AEC3A95B585"]
 			icon: "gtceu:monoethyl_malonamide_dust"
 			id: "0DC5F588A25A7AC1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "50CF4043141A7E1E"
 				type: "checkmark"
@@ -1453,6 +1566,7 @@
 		{
 			icon: "gtceu:formaldehyde_bucket"
 			id: "0C8C3AC1245014DC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6FDC1496AC3BCCA8"
 				type: "checkmark"
@@ -1465,6 +1579,7 @@
 			dependencies: ["676D097463F3EA07"]
 			icon: "gtceu:azeotropic_crude_pyridine_bucket"
 			id: "11275913434E37BB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "38D8E01D02FC6BE7"
 				type: "checkmark"
@@ -1484,6 +1599,7 @@
 			]
 			icon: "gtceu:ethyl_cyanoacrylate_bucket"
 			id: "39F61278A5DF6C8A"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1498,6 +1614,7 @@
 			dependencies: ["70CE9AD87692BFDF"]
 			icon: "gtceu:pyridine_bucket"
 			id: "0905BB4EF2A5B82A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2FEE41CC13110F7E"
 				type: "checkmark"
@@ -1509,6 +1626,7 @@
 		{
 			icon: "gtceu:sulfur_dioxide_bucket"
 			id: "09309FCD76A1985C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6E784E70360A1740"
 				type: "checkmark"
@@ -1520,6 +1638,7 @@
 		{
 			icon: "gtceu:sulfur_dioxide_bucket"
 			id: "3E5D8DC75E859600"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "49307384ECAD531F"
 				type: "checkmark"
@@ -1531,6 +1650,7 @@
 		{
 			icon: "gtceu:acetonitrile_bucket"
 			id: "626E5EFE1ED962C4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1E5ACF88F72058BB"
 				type: "checkmark"
@@ -1543,6 +1663,7 @@
 			dependencies: ["30B86066F707CE21"]
 			icon: "gtceu:benzene_crude_pyridine_bucket"
 			id: "676D097463F3EA07"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "226D1A4C921D44DC"
 				type: "checkmark"
@@ -1558,6 +1679,7 @@
 			]
 			icon: "gtceu:crude_light_pyridine_bucket"
 			id: "30B86066F707CE21"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4C4CB18E355BB2C1"
 				type: "checkmark"
@@ -1569,6 +1691,7 @@
 			dependencies: ["6557F966BE4DD719"]
 			icon: "gtceu:light_oil_fraction_bucket"
 			id: "23312D39ED3875A6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "378C115E2B0EDCDF"
 				type: "checkmark"
@@ -1580,6 +1703,7 @@
 		{
 			icon: "gtceu:ammonia_solution_bucket"
 			id: "3135CFFE827559C2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7F59E293E668728C"
 				type: "checkmark"
@@ -1591,6 +1715,7 @@
 		{
 			icon: "gtceu:coal_tar_bucket"
 			id: "6557F966BE4DD719"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1ECDA7BD05AA8A64"
 				type: "checkmark"
@@ -1603,6 +1728,7 @@
 			dependencies: ["0FB10F9F9C1EF093"]
 			icon: "gtceu:titanium_tetrachloride_bucket"
 			id: "09213981A5634B91"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5FF03F5EC9E631CE"
 				type: "checkmark"
@@ -1615,6 +1741,7 @@
 			dependencies: ["09213981A5634B91"]
 			icon: "gtceu:hot_titanium_ingot"
 			id: "6EF4D7F9C12B9710"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "70652968C1BDE40A"
 				type: "checkmark"
@@ -1627,6 +1754,7 @@
 			dependencies: ["09213981A5634B91"]
 			icon: "gtceu:magnesium_chloride_dust"
 			id: "628762DBC129DE5E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1C751531CBD00B49"
 				type: "checkmark"
@@ -1639,6 +1767,7 @@
 			dependencies: ["628762DBC129DE5E"]
 			icon: "mekanism:salt"
 			id: "1B6CF766AB284EE3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7E2ECFC83464FB6E"
 				type: "checkmark"
@@ -1651,6 +1780,7 @@
 			dependencies: ["1B6CF766AB284EE3"]
 			icon: "gtceu:chlorine_bucket"
 			id: "6B83546B9CAD76AC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "39792723423EB19E"
 				type: "checkmark"
@@ -1663,6 +1793,7 @@
 			dependencies: ["6EF4D7F9C12B9710"]
 			icon: "gtceu:titanium_ingot"
 			id: "236665C116A13B9D"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1676,6 +1807,7 @@
 		{
 			icon: "gtceu:scheelite_dust"
 			id: "107A95883CE133F6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "33354C0B3730ABC7"
 				type: "checkmark"
@@ -1689,6 +1821,7 @@
 			dependency_requirement: "one_completed"
 			icon: "gtceu:tungstic_acid_dust"
 			id: "5440CC9BD1E4EEC9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "69D8E1C7E1DF66BA"
 				type: "checkmark"
@@ -1701,6 +1834,7 @@
 			dependencies: ["5440CC9BD1E4EEC9"]
 			icon: "gtceu:tungsten_trioxide_dust"
 			id: "782DEAE8676D94C0"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "32F985B345A5A2BD"
 				type: "checkmark"
@@ -1713,6 +1847,7 @@
 			dependencies: ["782DEAE8676D94C0"]
 			icon: "gtceu:tungsten_dust"
 			id: "4D809BDBCEA9D1F7"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1726,6 +1861,7 @@
 		{
 			icon: "gtceu:uraninite_dust"
 			id: "52BB171797FDBA82"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3500BB27FA9EA254"
 				type: "checkmark"
@@ -1741,6 +1877,7 @@
 			]
 			icon: "gtceu:uranium_hexafluoride_bucket"
 			id: "2F9700A531FC3360"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "452FA45678D27256"
 				type: "checkmark"
@@ -1752,6 +1889,7 @@
 		{
 			icon: "gtceu:fluorine_bucket"
 			id: "653DB1B78A5EAE2C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "704132AD13B6568C"
 				type: "checkmark"
@@ -1764,6 +1902,7 @@
 			dependencies: ["2F9700A531FC3360"]
 			icon: "gtceu:enriched_uranium_hexafluoride_bucket"
 			id: "1E51295BDFAA4550"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "787909B4D31A93F1"
 				type: "checkmark"
@@ -1776,6 +1915,7 @@
 			dependencies: ["2F9700A531FC3360"]
 			icon: "gtceu:depleted_uranium_hexafluoride_bucket"
 			id: "071B2D8ABF0EB4D3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1C56469F5443BE85"
 				type: "checkmark"
@@ -1788,6 +1928,7 @@
 			dependencies: ["071B2D8ABF0EB4D3"]
 			icon: "gtceu:uranium_dust"
 			id: "057E1CA18C4CAEDA"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1802,6 +1943,7 @@
 			dependencies: ["1E51295BDFAA4550"]
 			icon: "gtceu:uranium_235_dust"
 			id: "5D363F3E30605A2D"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1815,6 +1957,7 @@
 		{
 			icon: "gtceu:crushed_bauxite_ore"
 			id: "687FEEEEDAC0AD43"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "73F31EE808B58103"
 				type: "checkmark"
@@ -1827,6 +1970,7 @@
 			dependencies: ["687FEEEEDAC0AD43"]
 			icon: "gtceu:bauxite_slurry_bucket"
 			id: "77490D51C2F4FBCE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "59E4B96F32E67FC8"
 				type: "checkmark"
@@ -1839,6 +1983,7 @@
 			dependencies: ["77490D51C2F4FBCE"]
 			icon: "gtceu:cracked_bauxite_slurry_bucket"
 			id: "0E1DB279B948BB3D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "35DC5DFE70CE13FA"
 				type: "checkmark"
@@ -1851,6 +1996,7 @@
 			dependencies: ["0E1DB279B948BB3D"]
 			icon: "gtceu:bauxite_slag_dust"
 			id: "1EEB38C996ECC68A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1495E836956BAFF0"
 				type: "checkmark"
@@ -1863,6 +2009,7 @@
 			dependencies: ["1EEB38C996ECC68A"]
 			icon: "gtceu:neodymium_dust"
 			id: "6942D8C0CC96E07B"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1876,6 +2023,7 @@
 		{
 			icon: "gtceu:purified_galena_ore"
 			id: "54B338E51EC2BD51"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6C77B88CC23AA91F"
 				type: "checkmark"
@@ -1887,6 +2035,7 @@
 		{
 			icon: "gtceu:purified_sphalerite_ore"
 			id: "0D214D0B19DA3D05"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "48E5B7433E2D0E0F"
 				type: "checkmark"
@@ -1902,6 +2051,7 @@
 			]
 			icon: "gtceu:indium_concentrate_bucket"
 			id: "68173D60EBEC77FC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "61F04BB27F5EFCF4"
 				type: "checkmark"
@@ -1914,6 +2064,7 @@
 			dependencies: ["68173D60EBEC77FC"]
 			icon: "gtceu:indium_dust"
 			id: "2FA80568C1DC7C65"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -1927,6 +2078,7 @@
 		{
 			icon: "gtceu:purified_pentlandite_ore"
 			id: "51E1DD268BB3F752"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4C03E12612A4E74A"
 				type: "checkmark"
@@ -1938,6 +2090,7 @@
 		{
 			icon: "gtceu:purified_chalcopyrite_ore"
 			id: "71D7F50723194F6E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1D2ACDD68A7244F7"
 				type: "checkmark"
@@ -1954,6 +2107,7 @@
 			dependency_requirement: "one_completed"
 			icon: "gtceu:platinum_group_sludge_dust"
 			id: "5E78270102FA449D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "03CEDB893B0876A7"
 				type: "checkmark"
@@ -1966,6 +2120,7 @@
 			dependencies: ["5E78270102FA449D"]
 			icon: "gtceu:palladium_metal_dust"
 			id: "1F62773375DCBA4D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "74A89ADD17758945"
 				type: "checkmark"
@@ -1978,6 +2133,7 @@
 			dependencies: ["5E78270102FA449D"]
 			icon: "gtceu:platinum_metal_dust"
 			id: "0F71882498B195EB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1C3B0AF2AF8C9A83"
 				type: "checkmark"
@@ -1990,6 +2146,7 @@
 			dependencies: ["0F71882498B195EB"]
 			icon: "gtceu:platinum_slag_dust"
 			id: "41F7E1DB342F1F91"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7030C3B2BF3B7924"
 				type: "checkmark"
@@ -2002,6 +2159,7 @@
 			dependencies: ["097F3D0085B2C62A"]
 			icon: "gtceu:sodium_rutheniate_dust"
 			id: "14FA2C96E0C790A1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "198F63748A4A6D66"
 				type: "checkmark"
@@ -2014,6 +2172,7 @@
 			dependencies: ["7B0BEE6736B13ECD"]
 			icon: "gtceu:rhodium_salt_bucket"
 			id: "64D4606132450B0F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "636CABA49AA424C0"
 				type: "checkmark"
@@ -2026,6 +2185,7 @@
 			dependencies: ["1C3D97C0A2D2E620"]
 			icon: "gtceu:rhodium_filter_cake_dust"
 			id: "1D37C51472D8955A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "66ED5346D91F63A9"
 				type: "checkmark"
@@ -2038,6 +2198,7 @@
 			dependencies: ["14FA2C96E0C790A1"]
 			icon: "gtceu:ruthenium_tetroxide_bucket"
 			id: "69C54B04E1F1B29C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "14F4C10601AF92BA"
 				type: "checkmark"
@@ -2050,6 +2211,7 @@
 			dependencies: ["401CA9062FBA86F6"]
 			icon: "gtceu:ruthenium_dust"
 			id: "58A2947879B9DA77"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2064,6 +2226,7 @@
 			dependencies: ["4BFA46CE22CB5C2F"]
 			icon: "gtceu:acidic_osmium_solution_bucket"
 			id: "00463A43A3ED58C6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "41A7BEA62DA518B8"
 				type: "checkmark"
@@ -2076,6 +2239,7 @@
 			dependencies: ["1585D33C62A83257"]
 			icon: "gtceu:iridium_dioxide_dust"
 			id: "46C424CC1328CACC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "65FCE9FFE9A2F263"
 				type: "checkmark"
@@ -2088,6 +2252,7 @@
 			dependencies: ["7E5FE57B1D140F1E"]
 			icon: "gtceu:platinum_dust"
 			id: "0D6557013BD4F88D"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2105,6 +2270,7 @@
 			]
 			icon: "gtceu:palladium_raw_dust"
 			id: "714FAADF5A968718"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "20DAB5E72EEB7541"
 				type: "checkmark"
@@ -2120,6 +2286,7 @@
 			]
 			icon: "gtceu:palladium_salt_dust"
 			id: "72106F77503BB516"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "18354AD74D244C23"
 				type: "checkmark"
@@ -2132,6 +2299,7 @@
 			dependencies: ["714FAADF5A968718"]
 			icon: "gtceu:palladium_dust"
 			id: "7E85929CFBCDF4CC"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2146,6 +2314,7 @@
 			dependencies: ["00B1221F40FA3D3C"]
 			icon: "gtceu:iridium_chloride_dust"
 			id: "205B7A06B908100E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "72F610BE72EB9539"
 				type: "checkmark"
@@ -2158,6 +2327,7 @@
 			dependencies: ["46C424CC1328CACC"]
 			icon: "gtceu:acidic_iridium_bucket"
 			id: "00B1221F40FA3D3C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "38B4EE02FB51F169"
 				type: "checkmark"
@@ -2170,6 +2340,7 @@
 			dependencies: ["1D84DE112084BA11"]
 			icon: "gtceu:platinum_salt_dust"
 			id: "311E4F581DE0EFDB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "19012CBE8123EE79"
 				type: "checkmark"
@@ -2182,6 +2353,7 @@
 			dependencies: ["1D84DE112084BA11"]
 			icon: "gtceu:platinum_raw_dust"
 			id: "7E5FE57B1D140F1E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "617B6DEC47CDF8CF"
 				type: "checkmark"
@@ -2194,6 +2366,7 @@
 			dependencies: ["69C54B04E1F1B29C"]
 			icon: "gtceu:ruthenium_tetroxide_hot_bucket"
 			id: "41CC4E6D6EB53812"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3C82A0C0B5561470"
 				type: "checkmark"
@@ -2206,6 +2379,7 @@
 			dependencies: ["41CC4E6D6EB53812"]
 			icon: "gtceu:ruthenium_tetroxide_lq_bucket"
 			id: "5DAD14F918775AE0"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "71578EF160CC7A97"
 				type: "checkmark"
@@ -2218,6 +2392,7 @@
 			dependencies: ["5DAD14F918775AE0"]
 			icon: "gtceu:ruthenium_tetroxide_dust"
 			id: "401CA9062FBA86F6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "55D370A5FA4D03F8"
 				type: "checkmark"
@@ -2230,6 +2405,7 @@
 			dependencies: ["1D37C51472D8955A"]
 			icon: "gtceu:rhodium_filter_cake_bucket"
 			id: "64B3420C43CE33A8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2FC2443FD2996BD1"
 				type: "checkmark"
@@ -2242,6 +2418,7 @@
 			dependencies: ["64D4606132450B0F"]
 			icon: "gtceu:rhodium_nitrate_dust"
 			id: "1C3D97C0A2D2E620"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "553E9A31CAB6C84B"
 				type: "checkmark"
@@ -2254,6 +2431,7 @@
 			dependencies: ["4A19FAEB3AF730D2"]
 			icon: "gtceu:rhodium_salt_dust"
 			id: "7B0BEE6736B13ECD"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0C715DB827F32FE9"
 				type: "checkmark"
@@ -2266,6 +2444,7 @@
 			dependencies: ["3A228D247B917E2B"]
 			icon: "gtceu:rhodium_sulfate_bucket"
 			id: "3E712D80238E7D4B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "12BBC292704E1599"
 				type: "checkmark"
@@ -2278,6 +2457,7 @@
 			dependencies: ["0F71882498B195EB"]
 			icon: "gtceu:concentrated_platinum_bucket"
 			id: "1D84DE112084BA11"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6581B5CEC8AE80EE"
 				type: "checkmark"
@@ -2290,6 +2470,7 @@
 			dependencies: ["311E4F581DE0EFDB"]
 			icon: "gtceu:refined_platinum_salt_dust"
 			id: "01B3AB4C0521AE9D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7592E5CAB89F8C61"
 				type: "checkmark"
@@ -2302,6 +2483,7 @@
 			dependencies: ["1D84DE112084BA11"]
 			icon: "gtceu:palladium_rich_ammonia_bucket"
 			id: "2A5D5BE9C7FCF6E0"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "54583A9FC850E60C"
 				type: "checkmark"
@@ -2314,6 +2496,7 @@
 			dependencies: ["30EDB1144BA22580"]
 			icon: "gtceu:iridium_metal_residue_dust"
 			id: "1585D33C62A83257"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4A38DE4B1545E117"
 				type: "checkmark"
@@ -2329,6 +2512,7 @@
 			]
 			icon: "gtceu:rarest_metal_mixture_dust"
 			id: "4BFA46CE22CB5C2F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "12FCD0F5BB8D30FE"
 				type: "checkmark"
@@ -2341,6 +2525,7 @@
 			dependencies: ["41F7E1DB342F1F91"]
 			icon: "gtceu:rhodium_sulfate_gas_bucket"
 			id: "3A228D247B917E2B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5AB0EE605E2DAC90"
 				type: "checkmark"
@@ -2356,6 +2541,7 @@
 			]
 			icon: "gtceu:inert_metal_mixture_dust"
 			id: "097F3D0085B2C62A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1FFE99507AA598F9"
 				type: "checkmark"
@@ -2368,6 +2554,7 @@
 			dependencies: ["7DFA83CEAEA6635B"]
 			icon: "gtceu:rhodium_dust"
 			id: "774860BCF6E506B0"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2382,6 +2569,7 @@
 			dependencies: ["64B3420C43CE33A8"]
 			icon: "gtceu:reprecipitated_rhodium_dust"
 			id: "7DFA83CEAEA6635B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "656DE585A11BF0BF"
 				type: "checkmark"
@@ -2394,6 +2582,7 @@
 			dependencies: ["3E712D80238E7D4B"]
 			icon: "gtceu:roughly_rhodium_metal_dust"
 			id: "4A19FAEB3AF730D2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "366FFB0C68A110E2"
 				type: "checkmark"
@@ -2409,6 +2598,7 @@
 			]
 			icon: "gtceu:iridium_metal_residue_dust"
 			id: "30EDB1144BA22580"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3C7ACD12470FA94F"
 				type: "checkmark"
@@ -2421,6 +2611,7 @@
 			dependencies: ["00463A43A3ED58C6"]
 			icon: "gtceu:osmium_tetroxide_bucket"
 			id: "2A5040164BAACD4B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "658BBD49308EAD54"
 				type: "checkmark"
@@ -2433,6 +2624,7 @@
 			dependencies: ["2A5040164BAACD4B"]
 			icon: "gtceu:osmium_dust"
 			id: "4C73647820F25314"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2447,6 +2639,7 @@
 			dependencies: ["205B7A06B908100E"]
 			icon: "gtceu:iridium_dust"
 			id: "646C384DBBD92A62"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2460,6 +2653,7 @@
 		{
 			icon: "gtceu:saltpeter_dust"
 			id: "0C74C5C16B65682B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7E5F939F722F585C"
 				type: "checkmark"
@@ -2471,6 +2665,7 @@
 		{
 			icon: "mekanism:brine_bucket"
 			id: "3AF07BE4D43FF473"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "11B0AA0668F400E0"
 				type: "checkmark"
@@ -2486,6 +2681,7 @@
 			]
 			icon: "gtceu:iodized_brine_bucket"
 			id: "46FCB750CB24798E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3EDFC6C5A9E9EAC8"
 				type: "checkmark"
@@ -2498,6 +2694,7 @@
 			dependencies: ["46FCB750CB24798E"]
 			icon: "gtceu:iodine_brine_mixture_bucket"
 			id: "0D7F2A3BA1358F4D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "65D77EFA7642A8D5"
 				type: "checkmark"
@@ -2510,6 +2707,7 @@
 			dependencies: ["0D7F2A3BA1358F4D"]
 			icon: "gtceu:iodine_slurry_bucket"
 			id: "048D9E30499CFA36"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1C08EAA49A202531"
 				type: "checkmark"
@@ -2522,6 +2720,7 @@
 			dependencies: ["048D9E30499CFA36"]
 			icon: "gtceu:iodine_dust"
 			id: "03671657B41E96CC"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2535,6 +2734,7 @@
 		{
 			icon: "gtceu:crushed_monazite_ore"
 			id: "732254F5ACED89A6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "40A719C7AA5A6C3A"
 				type: "checkmark"
@@ -2547,6 +2747,7 @@
 			dependencies: ["732254F5ACED89A6"]
 			icon: "gtceu:monazite_rare_earth_turbid_slurry_bucket"
 			id: "1A9E7C1C75BB3408"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "05F69DE6456BE808"
 				type: "checkmark"
@@ -2562,6 +2763,7 @@
 			]
 			icon: "gtceu:red_zircon_dust"
 			id: "431C94D8AAB9D9C8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6242EB6CB3181B87"
 				type: "checkmark"
@@ -2574,6 +2776,7 @@
 			dependencies: ["1A9E7C1C75BB3408"]
 			icon: "gtceu:monazite_dust"
 			id: "6B56B7F1EDF06FE2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "45D6A5FFDC23F851"
 				type: "checkmark"
@@ -2586,6 +2789,7 @@
 			dependencies: ["1A9E7C1C75BB3408"]
 			icon: "gtceu:thorite_dust"
 			id: "2D75CDA39CAC58DC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "031858F18A85E008"
 				type: "checkmark"
@@ -2598,6 +2802,7 @@
 			dependencies: ["1A9E7C1C75BB3408"]
 			icon: "gtceu:hafnium_zirconium_oxide_mixture_dust"
 			id: "2A867EE179347D7B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7B0F2E32CD435D6D"
 				type: "checkmark"
@@ -2610,6 +2815,7 @@
 			dependencies: ["6B56B7F1EDF06FE2"]
 			icon: "gtceu:rare_earth_dust"
 			id: "677E66F6BCD9CB65"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "05B4DDBDDA0F5A81"
 				type: "checkmark"
@@ -2625,6 +2831,7 @@
 			]
 			icon: "gtceu:thorium_dust"
 			id: "0B84AA76EF5966A5"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2639,6 +2846,7 @@
 			dependencies: ["1A9E7C1C75BB3408"]
 			icon: "gtceu:diluted_monazite_rare_earth_mud_slurry_bucket"
 			id: "506C91FD1A4BD88B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "10F5EFDE65F8D86C"
 				type: "checkmark"
@@ -2651,6 +2859,7 @@
 			dependencies: ["506C91FD1A4BD88B"]
 			icon: "gtceu:monazite_sulfate_dust"
 			id: "23C0A772729072C9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1B8AB9A5FF822B5E"
 				type: "checkmark"
@@ -2663,6 +2872,7 @@
 			dependencies: ["431C94D8AAB9D9C8"]
 			icon: "gtceu:zirconium_dust"
 			id: "737FDDE75B2EDD84"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0E5DF66CCAF0FB8F"
 				type: "checkmark"
@@ -2675,6 +2885,7 @@
 			dependencies: ["4E91B0C16CCDFA0B"]
 			icon: "gtceu:hafnium_tetrachloride_solution_bucket"
 			id: "30492D7448BE54FF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2592DDEF61A6F31B"
 				type: "checkmark"
@@ -2687,6 +2898,7 @@
 			dependencies: ["16D9106D8521BDDE"]
 			icon: "gtceu:hafnium_tetrachloride_dust"
 			id: "4E91B0C16CCDFA0B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "16101FF006AE9FD5"
 				type: "checkmark"
@@ -2699,6 +2911,7 @@
 			dependencies: ["33DBF35F9435C51A"]
 			icon: "gtceu:zirconium_tetrachloride_dust"
 			id: "1928687D5D34F67E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1A92311B7B9A9F1A"
 				type: "checkmark"
@@ -2711,6 +2924,7 @@
 			dependencies: ["2A867EE179347D7B"]
 			icon: "gtceu:zirconium_oxide_dust"
 			id: "33DBF35F9435C51A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "495EEE15BD627770"
 				type: "checkmark"
@@ -2723,6 +2937,7 @@
 			dependencies: ["7D692427A87A0C27"]
 			icon: "gtceu:acidic_monazite_dust"
 			id: "198E9AEAA1AF889F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "748D80B2E818C1F9"
 				type: "checkmark"
@@ -2735,6 +2950,7 @@
 			dependencies: ["23C0A772729072C9"]
 			icon: "gtceu:diluted_sulfuric_monazite_solution_bucket"
 			id: "7D692427A87A0C27"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7FD5B1552EF12A0D"
 				type: "checkmark"
@@ -2747,6 +2963,7 @@
 			dependencies: ["198E9AEAA1AF889F"]
 			icon: "gtceu:thorium_phosphate_filter_cake_dust"
 			id: "5220834FE66C1589"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "53B35881CCB8B52A"
 				type: "checkmark"
@@ -2759,6 +2976,7 @@
 			dependencies: ["5220834FE66C1589"]
 			icon: "gtceu:thorium_phosphate_concentrate_dust"
 			id: "51F4AE2FA904B2F1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "487B4554EB77CA92"
 				type: "checkmark"
@@ -2771,6 +2989,7 @@
 			dependencies: ["198E9AEAA1AF889F"]
 			icon: "gtceu:monazite_rare_earth_residue_dust"
 			id: "4CF70196C1C2296A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3BB213A21FE87D9D"
 				type: "checkmark"
@@ -2783,6 +3002,7 @@
 			dependencies: ["4CF70196C1C2296A"]
 			icon: "gtceu:neutralized_monazite_rare_earth_residue_dust"
 			id: "46F97F6EA21BD91A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2DB45F39A3DBAE1C"
 				type: "checkmark"
@@ -2795,6 +3015,7 @@
 			dependencies: ["2A867EE179347D7B"]
 			icon: "gtceu:hafnium_oxide_dust"
 			id: "16D9106D8521BDDE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1C70BBB6A41EA920"
 				type: "checkmark"
@@ -2807,6 +3028,7 @@
 			dependencies: ["4527277DF5794E7E"]
 			icon: "gtceu:cerium_dust"
 			id: "4FE056A74890CC71"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2825,6 +3047,7 @@
 			dependency_requirement: "one_completed"
 			icon: "gtceu:gadolinium_dust"
 			id: "6EB8E8C097056775"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2839,6 +3062,7 @@
 			dependencies: ["26D62A68057FD0DE"]
 			icon: "gtceu:samarium_dust"
 			id: "54C8D8D3058246AB"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2853,6 +3077,7 @@
 			dependencies: ["244DA8095F064B1D"]
 			icon: "gtceu:low_purity_hafnium_dust"
 			id: "229C06459BC74034"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5B4BDC93D8CC9E06"
 				type: "checkmark"
@@ -2868,6 +3093,7 @@
 			]
 			icon: "gtceu:zirconium_ingot"
 			id: "65AE36DC6D878744"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -2882,6 +3108,7 @@
 			dependencies: ["30492D7448BE54FF"]
 			icon: "gtceu:hot_zirconium_ingot"
 			id: "4ACF3BF35B38A214"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "25B1186BE9C5E38D"
 				type: "checkmark"
@@ -2894,6 +3121,7 @@
 			dependencies: ["1928687D5D34F67E"]
 			icon: "gtceu:zirconium_tetrachloride_solution_bucket"
 			id: "244DA8095F064B1D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "06FFF0751C374E64"
 				type: "checkmark"
@@ -2906,6 +3134,7 @@
 			dependencies: ["4425250BB6CA4822"]
 			icon: "gtceu:cerium_dioxide_dust"
 			id: "4527277DF5794E7E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "18DFC56920B6BE58"
 				type: "checkmark"
@@ -2922,6 +3151,7 @@
 			dependency_requirement: "one_completed"
 			icon: "gtceu:cerium_chloride_dust"
 			id: "57D357A8C38DCCCD"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6913BE3774B39184"
 				type: "checkmark"
@@ -2934,6 +3164,7 @@
 			dependencies: ["57D357A8C38DCCCD"]
 			icon: "gtceu:cerium_oxalate_dust"
 			id: "4425250BB6CA4822"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "76148E8F7584F2B7"
 				type: "checkmark"
@@ -2946,6 +3177,7 @@
 			dependencies: ["2857370B6F3D4DFC"]
 			icon: "gtceu:dried_concentrated_monazite_rare_earth_dust"
 			id: "44DB618AB11D471F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "30CB9172FD4201A8"
 				type: "checkmark"
@@ -2958,6 +3190,7 @@
 			dependencies: ["46F97F6EA21BD91A"]
 			icon: "gtceu:concentrated_monazite_hydroxide_dust"
 			id: "2857370B6F3D4DFC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "38AD4937482B322C"
 				type: "checkmark"
@@ -2970,6 +3203,7 @@
 			dependencies: ["46F97F6EA21BD91A"]
 			icon: "gtceu:uranium_residue_dust"
 			id: "5F1A217A2437B86E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "04EA132D929565FE"
 				type: "checkmark"
@@ -2982,6 +3216,7 @@
 			dependencies: ["5F1A217A2437B86E"]
 			icon: "gtceu:neutralized_uranium_residue_dust"
 			id: "4D8829CDC18F56A6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "56791B5F816E257C"
 				type: "checkmark"
@@ -2994,6 +3229,7 @@
 			dependencies: ["7387AD8C4302E808"]
 			icon: "gtceu:concentrated_nitric_monazite_leach_solution_bucket"
 			id: "569000F1B7A2D0D8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4DB00DDE3B068FEB"
 				type: "checkmark"
@@ -3006,6 +3242,7 @@
 			dependencies: ["6E189E02F2ED76C9"]
 			icon: "gtceu:europium_oxide_iii_dust"
 			id: "754161F73E6C36E9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "50903785593AF976"
 				type: "checkmark"
@@ -3018,6 +3255,7 @@
 			dependencies: ["4D8829CDC18F56A6"]
 			icon: "gtceu:uranium_235_dust"
 			id: "17DBBED301E0B2A9"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3032,6 +3270,7 @@
 			dependencies: ["44DB618AB11D471F"]
 			icon: "gtceu:concentrated_nitrated_monazite_rare_earth_solution_bucket"
 			id: "7C875F35EC9CB47F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3FD0A1EB0F263ADC"
 				type: "checkmark"
@@ -3047,6 +3286,7 @@
 			]
 			icon: "gtceu:cerium_dioxide_dust"
 			id: "61AC65E83AB7AE55"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1B1C4F7D29E039E8"
 				type: "checkmark"
@@ -3060,6 +3300,7 @@
 			description: ["然而，你需要在LuV通过聚变得到液态铕之后才能通过独居石得到铕！"]
 			icon: "gtceu:europium_dust"
 			id: "22DE1A1A9A356278"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3077,6 +3318,7 @@
 			]
 			icon: "gtceu:samarium_precipitate_dust"
 			id: "26D62A68057FD0DE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "24B1DD6570D4AF34"
 				type: "checkmark"
@@ -3089,6 +3331,7 @@
 			dependencies: ["7E5E58E21477FE7E"]
 			icon: "gtceu:heterogeneous_monazite_rare_earth_halide_mixture_dust"
 			id: "124FA38EA19F2D3A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "710A487C88ACC0D3"
 				type: "checkmark"
@@ -3101,6 +3344,7 @@
 			dependencies: ["124FA38EA19F2D3A"]
 			icon: "gtceu:saturated_monazite_rare_earth_dust"
 			id: "367116EB224FA9C2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1D34ECD7C9BF255F"
 				type: "checkmark"
@@ -3113,6 +3357,7 @@
 			dependencies: ["754161F73E6C36E9"]
 			icon: "gtceu:europium_oxide_dust"
 			id: "748ED348CB3A5D45"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0ACBC18F9D1F4760"
 				type: "checkmark"
@@ -3125,6 +3370,7 @@
 			dependencies: ["569000F1B7A2D0D8"]
 			icon: "gtceu:cooled_concentrated_nitric_monazite_leach_dust"
 			id: "6E189E02F2ED76C9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6562DC21BADE0CC0"
 				type: "checkmark"
@@ -3141,6 +3387,7 @@
 			dependency_requirement: "one_completed"
 			icon: "gtceu:nitric_monazite_leaching_mixture_bucket"
 			id: "7387AD8C4302E808"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7348DE278CC2166A"
 				type: "checkmark"
@@ -3153,6 +3400,7 @@
 			dependencies: ["4D8829CDC18F56A6"]
 			icon: "gtceu:uranium_dust"
 			id: "4CA5E241CCFDDE76"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3167,6 +3415,7 @@
 			dependencies: ["6E189E02F2ED76C9"]
 			icon: "gtceu:monazite_rare_earth_precipitate_dust"
 			id: "7E5E58E21477FE7E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "717DC7C2EECB21E3"
 				type: "checkmark"
@@ -3179,6 +3428,7 @@
 			dependencies: ["229C06459BC74034"]
 			icon: "gtceu:hafnium_iodide_dust"
 			id: "40205327859E6CE5"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "76AA97E4FB0CEDEC"
 				type: "checkmark"
@@ -3191,6 +3441,7 @@
 			dependencies: ["40205327859E6CE5"]
 			icon: "gtceu:hafnium_ingot"
 			id: "7E20A92555FE961C"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3204,6 +3455,7 @@
 		{
 			icon: "gtceu:crushed_bastnasite_ore"
 			id: "11FD32047D1619C9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "283F8ACA684050C2"
 				type: "checkmark"
@@ -3216,6 +3468,7 @@
 			dependencies: ["11FD32047D1619C9"]
 			icon: "gtceu:fluorocarbon_lanthanum_cerium_rare_earth_turbid_slurry_bucket"
 			id: "777CCF3E7D913743"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4A1A070B44EE5F1D"
 				type: "checkmark"
@@ -3228,6 +3481,7 @@
 			dependencies: ["777CCF3E7D913743"]
 			icon: "gtceu:steam_cracked_fluorocarbon_lanthanum_cerium_slurry_bucket"
 			id: "4F43F7BB6038FB09"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7421E33D4FAC3874"
 				type: "checkmark"
@@ -3240,6 +3494,7 @@
 			dependencies: ["4F43F7BB6038FB09"]
 			icon: "gtceu:prepared_fluorocarbon_lanthanum_cerium_slurry_bucket"
 			id: "32962D31AF41BA36"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6A7D1662EDD825CD"
 				type: "checkmark"
@@ -3252,6 +3507,7 @@
 			dependencies: ["32962D31AF41BA36"]
 			icon: "gtceu:diluted_fluorocarbon_lanthanum_cerium_slurry_bucket"
 			id: "3CAA516B74C6BC27"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7EF3C43486845EC8"
 				type: "checkmark"
@@ -3267,6 +3523,7 @@
 			]
 			icon: "gtceu:rare_earth_ii_dust"
 			id: "60E699A88106B8D1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3F1E7709EFBCC80D"
 				type: "checkmark"
@@ -3282,6 +3539,7 @@
 			]
 			icon: "gtceu:rare_earth_i_dust"
 			id: "3E49AE5FDFA461F8"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "59E5B2A5DB33D483"
 				type: "checkmark"
@@ -3294,6 +3552,7 @@
 			dependencies: ["6ED16517314BA848"]
 			icon: "gtceu:wet_rare_earth_oxide_dust"
 			id: "20326BF5A3813D0D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1F2E38866DFE2189"
 				type: "checkmark"
@@ -3306,6 +3565,7 @@
 			dependencies: ["6673F7D8C9B2CF91"]
 			icon: "gtceu:acid_leached_fluorocarbon_lanthanum_cerium_rare_earth_oxide_dust"
 			id: "361C63CD37D6EC62"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1003D925F2492F9D"
 				type: "checkmark"
@@ -3317,6 +3577,7 @@
 		{
 			icon: "gtceu:hydrochloric_acid_bucket"
 			id: "0FBAA1F6A9208AB6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3DE37D0FAA1BFB8C"
 				type: "checkmark"
@@ -3328,6 +3589,7 @@
 		{
 			icon: "gtceu:sulfuric_acid_bucket"
 			id: "28505415325F06C0"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5F3CEB609432A817"
 				type: "checkmark"
@@ -3343,6 +3605,7 @@
 			]
 			icon: "gtceu:rare_earth_iii_dust"
 			id: "51563C11A243AA29"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "794C8769D0086330"
 				type: "checkmark"
@@ -3358,6 +3621,7 @@
 			]
 			icon: "gtceu:lanthanite_dust"
 			id: "3A71FC5D65F1A89B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4AC5A18CEF973AC4"
 				type: "checkmark"
@@ -3369,6 +3633,7 @@
 		{
 			icon: "gtceu:hydrofluoric_acid_bucket"
 			id: "5A3F334D08C1EA6F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "010DD7232F5F2C96"
 				type: "checkmark"
@@ -3381,6 +3646,7 @@
 			dependencies: ["3CAA516B74C6BC27"]
 			icon: "gtceu:filtered_fluorocarbon_lanthanum_cerium_slurry_bucket"
 			id: "4714273BD96C77D3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "127E55F6BA132B83"
 				type: "checkmark"
@@ -3393,6 +3659,7 @@
 			dependencies: ["361C63CD37D6EC62"]
 			icon: "gtceu:roasted_rare_earth_oxide_dust"
 			id: "6ED16517314BA848"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6FC6FEAE1E1A2047"
 				type: "checkmark"
@@ -3409,6 +3676,7 @@
 			description: ["不过，如果你想要用富铈混合物直接得到氯化铈的话，需要到LuV能源仓才可以"]
 			icon: "gtceu:cerium_rich_mixture_dust"
 			id: "3BA0DE2A046BF8CB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1E25DB08571B1420"
 				type: "checkmark"
@@ -3427,6 +3695,7 @@
 			]
 			icon: "gtceu:yttrium_dust"
 			id: "591CCCF1033C3765"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3444,6 +3713,7 @@
 			]
 			icon: "gtceu:yttrium_thorium_silicate_dust"
 			id: "6E2468776601A491"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "57512B252DF2A7D3"
 				type: "checkmark"
@@ -3456,6 +3726,7 @@
 			dependencies: ["60E699A88106B8D1"]
 			icon: "gtceu:sculk_dust"
 			id: "1CB45CFBC0BBF78B"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3470,6 +3741,7 @@
 			dependencies: ["60E699A88106B8D1"]
 			icon: "gtceu:black_matter_dust"
 			id: "273FAF69886B6468"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3484,6 +3756,7 @@
 			dependencies: ["51563C11A243AA29"]
 			icon: "gtceu:yttrium_niobium_ore_dust"
 			id: "1887A5E624F4DD07"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3298D96929F70D67"
 				type: "checkmark"
@@ -3499,6 +3772,7 @@
 			]
 			icon: "gtceu:strontium_oxide_dust"
 			id: "49233D1007E69448"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "55E4FA27F75151A2"
 				type: "checkmark"
@@ -3511,6 +3785,7 @@
 			dependencies: ["51563C11A243AA29"]
 			icon: "gtceu:erbium_dust"
 			id: "633DA005A4CC1CC8"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3526,6 +3801,7 @@
 			description: ["不过，当你有了LuV能源仓之后，才可以处理莱普生石粉"]
 			icon: "gtceu:lepersonite_dust"
 			id: "07A836C4F7952E0F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7CFAFA0B26756313"
 				type: "checkmark"
@@ -3538,6 +3814,7 @@
 			dependencies: ["4714273BD96C77D3"]
 			icon: "gtceu:fluorocarbon_lanthanum_cerium_rare_earth_oxide_dust"
 			id: "6673F7D8C9B2CF91"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0E66B0410B091E4B"
 				type: "checkmark"
@@ -3550,6 +3827,7 @@
 			dependencies: ["20326BF5A3813D0D"]
 			icon: "gtceu:cerium_rich_rare_earth_oxide_dust"
 			id: "56002A1789FB1FDF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "03DE66964CF8159B"
 				type: "checkmark"
@@ -3562,6 +3840,7 @@
 			dependencies: ["56002A1789FB1FDF"]
 			icon: "gtceu:fluorocarbon_lanthanum_cerium_residual_rare_earth_oxide_dust"
 			id: "0FE9665CA18764A0"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4BDF4AB45270DC94"
 				type: "checkmark"
@@ -3574,6 +3853,7 @@
 			dependencies: ["49233D1007E69448"]
 			icon: "gtceu:strontium_bucket"
 			id: "40528E627A47D7E2"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3588,6 +3868,7 @@
 			dependencies: ["0FE9665CA18764A0"]
 			icon: "gtceu:nitrated_fluorocarbon_lanthanum_cerium_residual_rare_earth_oxide_bucket"
 			id: "03EC31DD416C93F5"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "63FB36CC3678DE98"
 				type: "checkmark"
@@ -3600,6 +3881,7 @@
 			dependencies: ["1C35C6FF8ED63ED1"]
 			icon: "gtceu:neodymium_rare_earth_concentrate_dust"
 			id: "34DBAAF3B0B8D78D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1BED9CFE9F3B1EFD"
 				type: "checkmark"
@@ -3612,6 +3894,7 @@
 			dependencies: ["03EC31DD416C93F5"]
 			icon: "gtceu:fluorocarbon_lanthanum_cerium_residual_rare_earth_oxide_suspension_bucket"
 			id: "1C35C6FF8ED63ED1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6EC804E7C66F7EDC"
 				type: "checkmark"
@@ -3624,6 +3907,7 @@
 			dependencies: ["1C35C6FF8ED63ED1"]
 			icon: "gtceu:samarium_rare_earth_concentrate_dust"
 			id: "637620BA3F110355"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6E15E286F58AE271"
 				type: "checkmark"
@@ -3636,6 +3920,7 @@
 			dependencies: ["1E20C2F6A04FD4FA"]
 			icon: "gtceu:holmium_dust"
 			id: "5FDC9793CCC28444"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3650,6 +3935,7 @@
 			dependencies: ["34DBAAF3B0B8D78D"]
 			icon: "gtceu:lanthanum_chloride_dust"
 			id: "0C5F8997163F910C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "698CAB16214078FC"
 				type: "checkmark"
@@ -3662,6 +3948,7 @@
 			dependencies: ["7ADA4C717E935B11"]
 			icon: "gtceu:nitrated_samarium_terbium_mixture_dust"
 			id: "43F5B101220ECD38"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3F34FA60C2D6E186"
 				type: "checkmark"
@@ -3674,6 +3961,7 @@
 			dependencies: ["6134EE030A8DFC51"]
 			icon: "gtceu:terbium_dust"
 			id: "3B0DAC6D0DB6DF90"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3688,6 +3976,7 @@
 			dependencies: ["0C5F8997163F910C"]
 			icon: "gtceu:lanthanum_dust"
 			id: "1149163A0856363E"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -3702,6 +3991,7 @@
 			dependencies: ["1E20C2F6A04FD4FA"]
 			icon: "gtceu:samarium_terbium_mixture_dust"
 			id: "7ADA4C717E935B11"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "41C3AC2B0E479592"
 				type: "checkmark"
@@ -3714,6 +4004,7 @@
 			dependencies: ["637620BA3F110355"]
 			icon: "gtceu:samarium_fluoride_concentrate_dust"
 			id: "1E20C2F6A04FD4FA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "708AB6E66C7F524D"
 				type: "checkmark"
@@ -3726,6 +4017,7 @@
 			dependencies: ["34DBAAF3B0B8D78D"]
 			icon: "gtceu:neodymium_oxide_dust"
 			id: "438ADB362EBE50DF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "66575F3714857110"
 				type: "checkmark"
@@ -3738,6 +4030,7 @@
 			dependencies: ["43F5B101220ECD38"]
 			icon: "gtceu:terbium_nitrate_dust"
 			id: "6134EE030A8DFC51"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4FD120A5ACCF9AFD"
 				type: "checkmark"
@@ -3750,6 +4043,7 @@
 			dependencies: ["51563C11A243AA29"]
 			icon: "gtceu:fluorocarbon_cerium_ore_dust"
 			id: "4697A7A3B13999B6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6FF028A922AEF870"
 				type: "checkmark"
@@ -3762,6 +4056,7 @@
 			dependencies: ["438ADB362EBE50DF"]
 			icon: "gtceu:neodymium_dust"
 			id: "1605D98C2E16B8CF"
+			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{

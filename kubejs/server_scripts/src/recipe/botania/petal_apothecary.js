@@ -1,11 +1,11 @@
 ServerEvents.recipes(e => {
-    e.custom({
-        "type": "botania:petal_apothecary",
-        "ingredients": [
-            {"tag": 'forge:dyes/white'},{"tag": 'forge:dyes/white'},{"tag": 'forge:dyes/white'},{"tag": 'forge:dyes/white'},
-            {"item": 'kubejs:soul_dust'}
-        ],
-        "output": {"item": 'botania:pure_daisy'},
-        "reagent": {"item": 'kubejs:the_source_of_the_earth'}
-    })
+    e.recipes.botania.petal_apothecary('botania:pure_daisy', ['#forge:dyes/white', '#forge:dyes/white', '#forge:dyes/white', '#forge:dyes/white', 'kubejs:soul_dust'], 'kubejs:the_source_of_the_earth')
+    e.recipes.botania.petal_apothecary('botania:orechid', ['tconstruct:pig_iron_ingot', 'botania:rune_envy', 'botania:rune_lust', 'botania:rune_mana', 'tconstruct:pig_iron_ingot', 'botania:rune_earth', 'botania:rune_fire', 'botania:rune_air'], 'kubejs:the_source_of_the_earth')
+    e.recipes.botania.petal_apothecary('botania:marimorphosis', ['gtceu:wood_corundum_dust', 'gtceu:fire_corundum_dust', 'gtceu:earth_corundum_dust', 'botania:rune_spring', 'gtceu:metal_corundum_dust', 'gtceu:water_corundum_dust', 'gtceu:magical_gold_ingot'], 'botania:orechid')
+    e.recipes.botania.petal_apothecary('occultism:chalk_white_impure', ['gtceu:concrete_dust', 'gtceu:concrete_dust', 'gtceu:caminite_brick_dust', 'gtceu:caminite_brick_dust', '#forge:dyes/white', '#forge:dyes/white'], 'botania:rune_mana')
+    e.recipes.botania.petal_apothecary('occultism:purified_ink', ['gtceu:chemical_black_dye', 'gtceu:fire_corundum_dust', 'gtceu:metal_corundum_dust', 'gtceu:wood_corundum_dust', 'gtceu:water_corundum_dust', 'gtceu:earth_corundum_dust'], 'botania:vial')
+    e.recipes.botania.petal_apothecary('occultism:chalk_gold_impure', ['minecraft:glowstone_dust', 'minecraft:glowstone_dust', 'gtceu:magical_gold_dust', 'gtceu:magical_gold_dust', 'embers:ember_grit', 'embers:ember_grit'], 'botania:rune_mana')
+    e.recipes.botania.petal_apothecary('occultism:chalk_purple_impure', ['gtceu:obsidian_dust', 'gtceu:obsidian_dust', 'botania:rune_mana', 'botania:rune_lust', 'gtceu:fire_corundum_dust', 'gtceu:water_corundum_dust'], 'gtceu:amethyst_rod')
+    e.recipes.botania.petal_apothecary('botania:hopperhock', ['embers:item_vacuum', 'botania:rune_air', 'ars_nouveau:manipulation_essence', 'gtceu:metal_corundum_dust'], 'botania:redstone_root')
+    e.recipes.botania.petal_apothecary('botania:rannuncarpus', ['create:brass_hand', 'ars_nouveau:manipulation_essence', 'botania:rune_sloth', 'botania:mana_diamond'], 'botania:redstone_root')
 })

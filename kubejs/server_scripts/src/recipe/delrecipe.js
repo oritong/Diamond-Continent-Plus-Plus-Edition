@@ -55,6 +55,14 @@ ServerEvents.recipes(e => {
     e.remove({ type: 'mekanism:pigment_extracting' })
     e.remove({ type: 'mekanism:sawing' })
     e.remove({ type: 'mekanism:activating' })
+    e.remove({ type: 'botania:orechid' })
+    e.remove({ id: 'occultism:ritual/summon_foliot_otherstone_trader' })
+    e.remove({ id: 'occultism:ritual/summon_foliot_sapling_trader' })
+    e.remove({ id: 'occultism:ritual/craft_stable_wormhole' })
+    e.remove({ id: 'occultism:ritual/craft_infused_pickaxe' })
+    e.remove({ id: 'occultism:ritual/craft_stabilizer_tier1' })
+    e.remove({ id: 'occultism:ritual/craft_miner_foliot_unspecialized' })
+    e.remove({ id: 'ars_nouveau:imbuement_manipulation_essence' })
 })
 let tconstruct_melting_whitelist = [
     "rose_gold"
@@ -418,7 +426,48 @@ let banthings = [
     'botania:open_bucket',
     'ars_nouveau:enchanting_apparatus',
     'botania:mana_ring',
-    'botania:open_crate'
+    'botania:open_crate',
+    'botania:marimorphosis',
+    'ars_nouveau:arcane_core',
+    'occultism:butcher_knife',
+    'occultism:candle_white',
+    "occultism:book_of_binding_foliot",
+    "occultism:book_of_binding_djinni",
+    "occultism:book_of_binding_afrit",
+    "occultism:book_of_binding_marid",
+    'embers:alchemy_pedestal',
+    "botania:manasteel_shears",
+    "minecraft:shears",
+    'botania:sextant',
+    'botania:exchange_rod',
+    'botania:thorn_chakram',
+    'botania:glass_pickaxe',
+    'minecraft:cobweb',
+    'botania:manaweave_cloth',
+    'ars_nouveau:ritual_wilden_summon',
+    "conveyor_belt_plus:belt",
+    "conveyor_belt_plus:advanced_belt",
+    "conveyor_belt_plus:ultimate_belt",
+    "conveyor_belt_plus:item_chute",
+    "conveyor_belt_plus:advanced_item_chute",
+    "conveyor_belt_plus:ultimate_item_chute",
+    "conveyor_belt_plus:advanced_fluid_chute",
+    "conveyor_belt_plus:fluid_chute",
+    "conveyor_belt_plus:ultimate_fluid_chute",
+    "conveyor_belt_plus:universal_chute",
+    "conveyor_belt_plus:advanced_universal_chute",
+    "conveyor_belt_plus:ultimate_universal_chute",
+    "conveyor_belt_plus:conveyor_support",
+    "conveyor_belt_plus:splitter",
+    'ars_nouveau:abjuration_essence',
+    'embers:item_pipe',
+    'embers:item_extractor',
+    'minecraft:item_frame',
+    "gtnn:ulv_neutron_accelerator",
+    "gtnn:lv_neutron_accelerator",
+    "gtnn:mv_neutron_accelerator",
+    "gtnn:hv_neutron_accelerator",
+    "gtnn:ev_neutron_accelerator"
 ]
 let banlists = [
     'minecraft:crafting_table',
@@ -667,7 +716,60 @@ let banlists = [
     'tgears:mixing/slime/sky',
     'ifeu:big_dissolution_chamber',
     'tconstruct:compat/refined_glowstone_ingot',
-    'sophisticatedbackpacks:upgrade_base'
+    'sophisticatedbackpacks:upgrade_base',
+    'ars_nouveau:sourcestone',
+    'botania:petal_apothecary/orechid',
+    'occultism:crafting/golden_sacrificial_bowl',
+    'occultism:crafting/dictionary_of_spirits',
+    'occultism:crafting/chalk_white_impure',
+    'botania:obedience_stick',
+    'botania:livingwood_twig',
+    'minecraft:writable_book',
+    'occultism:spirit_fire/awakened_feather',
+    'occultism:crafting/book_of_binding_empty',
+    'occultism:crafting/book_of_binding_foliot',
+    'occultism:crafting/book_of_binding_djinni',
+    'occultism:crafting/book_of_binding_afrit',
+    'occultism:crafting/book_of_binding_marid',
+    'occultism:spirit_fire/spirit_attuned_gem',
+    'botania:pure_daisy/livingwood',
+    'occultism:ritual/craft_storage_controller_base',
+    'occultism:ritual/craft_dimensional_matrix',
+    'occultism:crafting/chalk_gold_impure',
+    'occultism:crafting/chalk_purple_impure',
+    'occultism:crafting/storage_controller',
+    'occultism:ritual/craft_storage_remote',
+    'cable_facades:facade_item',
+    'cable_facades:directional_facade_item',
+    'cable_facades:facade_wrench',
+    'botania:phantom_ink',
+    'occultism:spirit_fire/purified_ink',
+    'ars_nouveau:blank_parchment',
+    'create:crafting/kinetics/goggles',
+    'ars_nouveau:imbuement_air_essence',
+    'occultism:crafting/spirit_attuned_pickaxe_head',
+    'botania:mana_pylon',
+    'embers:archaic_light',
+    'botania:terra_plate',
+    'ars_nouveau:imbuement_conjuration_essence',
+    'ars_nouveau:ritual_brazier',
+    'botania:terra_plate/terrasteel_ingot',
+    'occultism:crafting/magic_lamp_empty',
+    'botania:spark',
+    'occultism:crafting/brush',
+    'create:crafting/kinetics/mechanical_harvester',
+    'botania:tornado_rod',
+    'ars_nouveau:imbuement_lapis',
+    'occultism:crafting/divination_rod',
+    'botania:redstone_root',
+    'embers:item_vacuum',
+    'botania:petal_apothecary/hopperhock',
+    'botania:hourglass',
+    'botania:runic_altar/autumn',
+    'botania:petal_apothecary/rannuncarpus',
+    'botania:lens_normal',
+    'industrialforegoing:iron_gear',
+    'gtceu:smelting/sticky_resin_from_slime'
 ]
 let ban_gt_tools = [
     'pickaxe',

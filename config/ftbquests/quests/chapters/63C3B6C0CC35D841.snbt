@@ -10,6 +10,7 @@
 			click: "quest_enhance:decorative_anchor:d394260d-7dd1-4c70-8be8-313788fed7ca"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -19.5d
@@ -19,6 +20,7 @@
 			click: "quest_enhance:decorative_anchor:cd64271f-e64d-4388-a91a-7bcf5a14440f"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -19.5d
@@ -28,6 +30,7 @@
 			click: "quest_enhance:decorative_anchor:1128f498-956b-4c62-9285-a8049982a7bf"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -11.5d
@@ -37,6 +40,7 @@
 			click: "quest_enhance:decorative_anchor:2a2df2f4-3c4f-4376-ab4f-14e41808eecd"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -11.5d
@@ -46,6 +50,7 @@
 			click: "quest_enhance:decorative_anchor:fd0d65dc-17fd-4fac-9844-c81c8154f192"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -9.5d
@@ -55,6 +60,7 @@
 			click: "quest_enhance:decorative_anchor:4421c5ec-e957-4648-80d2-de40033a79eb"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -9.5d
@@ -64,6 +70,7 @@
 			click: "quest_enhance:decorative_anchor:e643587c-addd-402c-92e7-e1724f1a00a5"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -3.0d
@@ -73,6 +80,7 @@
 			click: "quest_enhance:decorative_anchor:d404e755-1bb9-4dcf-8e85-1220952ce35d"
 			height: 0.4d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 0.4d
 			x: -3.0d
@@ -81,6 +89,7 @@
 		{
 			height: 4.0d
 			image: "kubejs:item/circuit/general/general_circuit_ev"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 4.0d
 			x: -15.5d
@@ -89,6 +98,7 @@
 		{
 			height: 4.0d
 			image: "kubejs:item/circuit/general/general_circuit_iv"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 4.0d
 			x: -6.0d
@@ -177,12 +187,23 @@
 			reveal_on_hover: 0b
 			source: "q:33594ea47bac7f95"
 		}
+		{
+			dependency: "q:7035df7fc06fd874"
+			reveal_on_hover: 0b
+			source: "q:5d70e3e281ef05dd"
+		}
+		{
+			dependency: "q:5d89cf1d29bbbaa7"
+			reveal_on_hover: 0b
+			source: "q:5d70e3e281ef05dd"
+		}
 	]
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["46365AC3E3D76DF4"]
 			id: "7035DF7FC06FD874"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "351B077E148F905A"
 				item: "gtceu:iv_machine_hull"
@@ -196,6 +217,7 @@
 			description: ["我不好说什么，总之这是非常折磨的三条线路，详情请到产线里观看"]
 			id: "5D89CF1D29BBBAA7"
 			min_width: 400
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "镧系处理"
 			tasks: [{
 				id: "431EEA8ADBCCC836"
@@ -208,6 +230,7 @@
 		{
 			dependencies: ["5D89CF1D29BBBAA7"]
 			id: "53238F786AD99BC7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "49FE006A5D5E995D"
 				item: "gtceu:iv_field_generator"
@@ -226,6 +249,7 @@
 				"这是速度很快的大炉子，建议做一台"
 			]
 			id: "77540352064F20E5"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "吹火GoGoGo"
 			tasks: [{
 				id: "314FAC23801EB5E1"
@@ -239,6 +263,7 @@
 			dependencies: ["53238F786AD99BC7"]
 			description: ["速度很快的大冰箱，建议做一台"]
 			id: "4018123B21F150F4"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "凛冬之舞"
 			tasks: [{
 				id: "7FE921685507C1AF"
@@ -251,6 +276,7 @@
 		{
 			dependencies: ["7035DF7FC06FD874"]
 			id: "3EF5619FAF1639C7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5BBAAA88F0DA87F0"
 				item: "gtceu:iv_scanner"
@@ -263,6 +289,7 @@
 			dependencies: ["3EF5619FAF1639C7"]
 			description: ["显然，这需要你在镧处理中完成一部分才可以制作"]
 			id: "0C192B81015139A2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7E2763EF3CC99E28"
 				item: "gtceu:data_access_hatch"
@@ -281,6 +308,7 @@
 				"这简直就是一个电路板方块！"
 			]
 			id: "0BBBED9DD5C8E974"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "贵重物品"
 			tasks: [{
 				id: "3AD4DD2D156A9C01"
@@ -294,6 +322,7 @@
 			dependencies: ["7035DF7FC06FD874"]
 			description: ["从IV开始，所有的电路板基板都将需要用PCB工厂来制造了！"]
 			id: "32F631131FCF7C9B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6A60D0F1D9D2A488"
 				item: "gtceu:pcb_factory"
@@ -306,6 +335,7 @@
 			dependencies: ["434BC97D94CA0EE5"]
 			icon: "gtceu:grade_2_purified_water_bucket"
 			id: "24BFE438EDB32EDB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1A935D34E0BC582C"
 				type: "checkmark"
@@ -321,6 +351,7 @@
 			]
 			description: ["量子位电路板只能通过净化水切割获得"]
 			id: "6AB33B77D2F15672"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "42060984C8D7828A"
 				item: "gtceu:quantum_processor_mainframe"
@@ -335,6 +366,7 @@
 				"5D499B67FE07477A"
 			]
 			id: "4EA9BFFEB616B74D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4E98D181C06BD8C6"
 				item: "gtceu:petrochemical_factory"
@@ -347,6 +379,7 @@
 		{
 			dependencies: ["7035DF7FC06FD874"]
 			id: "58ED0AEC383CCB5B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "59A78D4018E192DF"
 				item: "gtceu:iv_energy_input_hatch"
@@ -363,6 +396,7 @@
 				"它可以无条件将你的多方块机器速度x2"
 			]
 			id: "66972495194E3FAB"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "嗑药变强"
 			tasks: [{
 				id: "75173D7B1EB0882D"
@@ -378,6 +412,7 @@
 				"0BBBED9DD5C8E974"
 			]
 			id: "5D499B67FE07477A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0DAB3820469DE34E"
 				item: "gtceu:large_chemical_plant"
@@ -391,6 +426,7 @@
 			hide_dependency_lines: true
 			icon: "gtceu:platinum_dust"
 			id: "1321C9D60B84316E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "2635BC767C71C26A"
@@ -435,6 +471,7 @@
 				"小提示：水不够用的话，不如看看水库仓"
 			]
 			id: "7E57DAF214588503"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "37F20B71605A023D"
 				item: "gtceu:ev_machine_hull"
@@ -447,6 +484,7 @@
 			dependencies: ["7E57DAF214588503"]
 			description: ["暂时比大型研磨塔更强力……确实是暂时性的"]
 			id: "334D9C2B0EDC3DED"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0F5956BEBC91863F"
 				item: "gtnn:maceration_stack_controller"
@@ -458,6 +496,7 @@
 		{
 			dependencies: ["7E57DAF214588503"]
 			id: "2F656161D6C7D3C4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "24A4A09C8BF28EAA"
@@ -487,6 +526,7 @@
 		{
 			dependencies: ["2F656161D6C7D3C4"]
 			id: "173D22A0675A0216"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "45655CCD0887304F"
 				item: "gtmthings:me_export_buffer"
@@ -498,6 +538,7 @@
 		{
 			dependencies: ["31E976095175561A"]
 			id: "7B2EB2F28C4A50D9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4739B2AFA69E2F78"
 				item: "gtceu:tungsten_dust"
@@ -509,6 +550,7 @@
 		{
 			dependencies: ["7B2EB2F28C4A50D9"]
 			id: "4AC266DA3181A796"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "01C61E66A30E8024"
 				item: "gtceu:tungsten_steel_ingot"
@@ -524,6 +566,7 @@
 				"1321C9D60B84316E"
 			]
 			id: "5C3DB672425BFDE6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1A6662D8DAEF9F72"
 				item: "gtceu:ev_voltage_coil"
@@ -536,6 +579,7 @@
 			dependencies: ["5C3DB672425BFDE6"]
 			description: ["居然不用做新的陶瓷，这很酷了"]
 			id: "254E0A5270FE59B7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6439D9212617BD18"
 				item: "gtceu:ev_energy_input_hatch"
@@ -547,6 +591,7 @@
 		{
 			dependencies: ["0FE94778F3C9A0BC"]
 			id: "01F07A2B8AC901AF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1A2DF5B67664C3BE"
 				item: "gtceu:neodymium_dust"
@@ -558,6 +603,7 @@
 		{
 			dependencies: ["1321C9D60B84316E"]
 			id: "69EEF52C14BAE135"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3F497BCA801D1289"
 				item: "minecraft:nether_star"
@@ -570,6 +616,7 @@
 			dependencies: ["683E95AF2286D840"]
 			icon: "gtceu:radon_bucket"
 			id: "0751CA492DBB3C41"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3CED02F87EA9BBF5"
 				type: "checkmark"
@@ -581,6 +628,7 @@
 		{
 			dependencies: ["0FE94778F3C9A0BC"]
 			id: "683E95AF2286D840"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "751C4CE6454AA219"
 				item: "gtceu:uranium_dust"
@@ -593,6 +641,7 @@
 		{
 			dependencies: ["1959E171899FF28E"]
 			id: "46365AC3E3D76DF4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "55695A7653D7E702"
 				item: "kubejs:machine_core_4"
@@ -604,6 +653,7 @@
 		{
 			dependencies: ["5F13831086381854"]
 			id: "47E346F4C3BCA8FE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4FF9422459A8DD39"
 				item: "gtceu:nano_processor_mainframe"
@@ -620,6 +670,7 @@
 				"不过讽刺的是，有了炖屎炉你就可以做大型搅拌罐了"
 			]
 			id: "734CCA88690C11C5"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "炖屎炉"
 			tasks: [{
 				id: "730B64AA2B96F9A4"
@@ -632,6 +683,7 @@
 		{
 			dependencies: ["734CCA88690C11C5"]
 			id: "58CD42021DE4D026"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6D1BEAE62D7D2D97"
 				item: "gtceu:rtm_alloy_coil_block"
@@ -648,6 +700,7 @@
 			]
 			description: [""]
 			id: "25A00F4365FBB2AF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5EB313313DDA64F0"
 				item: "gtceu:large_gas_collector"
@@ -659,6 +712,7 @@
 		{
 			dependencies: ["0751CA492DBB3C41"]
 			id: "734341E526C29224"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "441E193F4CED664F"
 				item: "gtceu:quantum_eye"
@@ -670,6 +724,7 @@
 		{
 			dependencies: ["7E57DAF214588503"]
 			id: "082ABD1C237CDE3E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "360A614F7C750CCE"
 				item: "gtceu:ev_assembler"
@@ -681,6 +736,7 @@
 		{
 			dependencies: ["7E57DAF214588503"]
 			id: "31E976095175561A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6AF011070CD347BA"
 				item: "gtceu:ev_chemical_bath"
@@ -699,6 +755,7 @@
 				"但是很值得"
 			]
 			id: "6D1A85BE753805E1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3E889B972402B189"
 				item: "bettergtae:large_molecular_assembler"
@@ -711,6 +768,7 @@
 			dependencies: ["340FD5EC5E503AAE"]
 			description: [""]
 			id: "1959E171899FF28E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "50342ACB69FFA552"
 				item: "gtceu:indium_dust"
@@ -728,6 +786,7 @@
 			]
 			id: "340FD5EC5E503AAE"
 			min_width: 250
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "溶解之爱"
 			tasks: [{
 				id: "3CF013783644A903"
@@ -744,6 +803,7 @@
 			]
 			description: ["将并行仓放入大型多方块机器，你就可以让大型多方块机器以并行模式运行配方了"]
 			id: "28D7F4DA1C3BCFD4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "21A653FE77DF34AF"
 				item: "gtceu:iv_parallel_hatch"
@@ -755,6 +815,7 @@
 		{
 			dependencies: ["7035DF7FC06FD874"]
 			id: "434BC97D94CA0EE5"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "62CD5E3A2238E1D2"
 				item: "gtceu:clarifier_purification_unit"
@@ -767,6 +828,7 @@
 			can_repeat: true
 			description: ["这是测试使用的任务，如果您是在编辑模式下游玩的话麻烦忽略一下不忽略也行）"]
 			id: "7FD1C07D4AE2EEA4"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					auto: "enabled"
@@ -878,7 +940,6 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["0BBBED9DD5C8E974"]
 			description: [
 				"下界合金线"
 				"硅岩处理"
@@ -892,17 +953,19 @@
 				"聚变"
 			]
 			id: "0616EA12A0567844"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "01681D1365E11118"
 				type: "checkmark"
 			}]
 			title: "LuV内容"
 			x: 0.5d
-			y: -0.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["58CD42021DE4D026"]
 			id: "44039B10587BE157"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6462F9D1B015B0AA"
 				item: "gtceu:uranium_triplatinum_ingot"
@@ -914,6 +977,7 @@
 		{
 			dependencies: ["69EEF52C14BAE135"]
 			id: "52EA85B171C9F6E2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "68873E1B88BFAA66"
 				item: "gtceu:quantum_star"
@@ -926,6 +990,7 @@
 			dependencies: ["656DA9FD638C4257"]
 			icon: "gtceu:grade_1_purified_water_bucket"
 			id: "535C4C8765DCC355"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0E2EC07795F484BC"
 				type: "checkmark"
@@ -937,6 +1002,7 @@
 		{
 			dependencies: ["734341E526C29224"]
 			id: "656DA9FD638C4257"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "794B867EBF864116"
 				item: "gtceu:flocculation_purification_unit"
@@ -948,6 +1014,7 @@
 		{
 			dependencies: ["535C4C8765DCC355"]
 			id: "5F13831086381854"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5D477E6BBC3FA687"
 				item: "gtceu:nano_cpu_chip"
@@ -959,6 +1026,7 @@
 		{
 			dependencies: ["7E57DAF214588503"]
 			id: "39AEB3BE82D80B40"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "64ED69F3C17313DC"
 				item: "superflatcore:heat_exchanger"
@@ -971,6 +1039,7 @@
 			dependencies: ["33594EA47BAC7F95"]
 			icon: "gtceu:reactor_mox_bucket"
 			id: "15B2F4329AE747FC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2B4AD163461A3C9A"
 				type: "checkmark"
@@ -983,6 +1052,7 @@
 			dependencies: ["702D1B4D1A2743BB"]
 			icon: "gtceu:nuclaer_waste_bucket"
 			id: "4900F99EEB81071C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0E973FDCD073F953"
 				type: "checkmark"
@@ -993,7 +1063,13 @@
 		}
 		{
 			dependencies: ["0D0AE5395E4C7556"]
+			description: [
+				""
+				"{image:quest_enhance:textures/ftb/clipboard_1792570861338.png width:199 height:115 align:center fit:true}"
+			]
 			id: "0E9E878894E63387"
+			min_width: 400
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "6F01368BE1914B21"
@@ -1010,6 +1086,31 @@
 					item: "atomicembers:reactor_pump"
 					type: "item"
 				}
+				{
+					id: "334569F8671DC88E"
+					item: "mekanismgenerators:reactor_glass"
+					type: "item"
+				}
+				{
+					id: "1B94BFB2255A60FA"
+					item: "mekanismgenerators:fission_reactor_casing"
+					type: "item"
+				}
+				{
+					id: "25E2E642C15D4E29"
+					item: "embers:dawnstone_block"
+					type: "item"
+				}
+				{
+					id: "50E4FDAF468BC5D8"
+					item: "mekanismgenerators:control_rod_assembly"
+					type: "item"
+				}
+				{
+					id: "17665B6001571926"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					type: "item"
+				}
 			]
 			x: -17.0d
 			y: -9.5d
@@ -1021,6 +1122,7 @@
 			]
 			icon: "gtceu:hot_reactor_mox_bucket"
 			id: "4D7C4156C6BA2D0D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "55826C7691F7BC54"
 				type: "checkmark"
@@ -1037,6 +1139,7 @@
 			]
 			icon: "gtceu:repleted_reactor_mox_bucket"
 			id: "702D1B4D1A2743BB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2CC81BAE78EC5568"
 				type: "checkmark"
@@ -1048,6 +1151,7 @@
 		{
 			dependencies: ["0B61D43354E92CC7"]
 			id: "0D0AE5395E4C7556"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5F7BAAEDA025FFD0"
 				item: "superflatcore:radioactive_fluid_tank"
@@ -1062,6 +1166,7 @@
 				"0D0AE5395E4C7556"
 			]
 			id: "33594EA47BAC7F95"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "6D0D7FAD84E8B4B3"
@@ -1081,6 +1186,7 @@
 		{
 			dependencies: ["19DB31004C991895"]
 			id: "0B61D43354E92CC7"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "355C330FC6DB1A7C"
 				item: "mekanism_extras:enriched_lead"
@@ -1092,6 +1198,7 @@
 		{
 			dependencies: ["0B61D43354E92CC7"]
 			id: "1A0D0B13466C94AB"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "7F0898DF3EA281ED"
@@ -1117,6 +1224,18 @@
 			title: "防辐射套装"
 			x: -17.0d
 			y: -8.0d
+		}
+		{
+			dependencies: ["5D89CF1D29BBBAA7"]
+			id: "5D70E3E281EF05DD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7A26128B6AE1C84B"
+				item: "gtceu:luv_machine_hull"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -0.5d
 		}
 	]
 	title: "第三章 量子神秘仪式（未完成）"

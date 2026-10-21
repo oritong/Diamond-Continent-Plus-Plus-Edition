@@ -1,0 +1,34 @@
+
+#自动存档点。
+#Auto checkpoints.
+[autoCheckpoint]
+	#跟着原版自动保存建点。
+	#Create a checkpoint after each vanilla autosave.
+	enabled = true
+	#原版自动保存间隔（分钟，1-60）。
+	#Vanilla autosave interval in minutes (1-60).
+	#Range: 1 ~ 60
+	intervalMinutes = 5
+
+#回溯行为。
+#Rollback behaviour.
+[rollback]
+	#回溯时重新同步玩家的配方书。
+	#Re-sync the player's recipe book on rollback.
+	syncRecipeBook = false
+	#回溯时只同步读回玩家视野内的区块。
+	#On rollback, sync-load only chunks near the player.
+	syncChunksNearPlayer = true
+	#读档冷却（秒），0 = 关闭。
+	#Rollback cooldown in seconds, 0 = off.
+	#Range: 0 ~ 3600
+	cooldownSeconds = 0
+
+#槽位布局。
+#Slot layout.
+[slots]
+	#手动槽位数量。
+	#Number of manual slots.
+	#Range: 1 ~ 16
+	manualSlotCount = 8
+

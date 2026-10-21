@@ -2,5 +2,9 @@
     "gtceu.machine.parallel_hatch_mk5.tooltip": "允许同时处理至多16个配方。",
     "gtceu.machine.parallel_hatch_mk6.tooltip": "允许同时处理至多64个配方。",
     "gtceu.machine.parallel_hatch_mk7.tooltip": "允许同时处理至多256个配方。",
-    "gtceu.machine.parallel_hatch_mk8.tooltip": "允许同时处理至多1024个配方。"
+    "gtceu.machine.parallel_hatch_mk8.tooltip": "允许同时处理至多1024个配方。",
+    "block.gtceu.creosote": "矮人粗制燃油",
+    "gtceu.multiblock.coke_oven.description": "焦炉是一种多方块结构，用于在早期生产荧石粉和矮人粗制燃油，无需燃料即可工作，内部至多可容纳 32 桶矮人粗制燃油。其存储可通过焦炉仓进行访问。",
+    "gtceu.multiblock.pyrolyse_oven.description": "热解炉是一种用于将原材料处理为矮人粗制燃油、灰烬或重油等各种半成品的多方块结构。",
+    "material.gtceu.creosote": "矮人粗制燃油"
 }

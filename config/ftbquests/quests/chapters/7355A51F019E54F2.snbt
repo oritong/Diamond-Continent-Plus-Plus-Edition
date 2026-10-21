@@ -16,6 +16,7 @@
 		{
 			height: 8.0d
 			image: "kubejs:item/tangmao"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 5.994490358126722d
 			x: -2.5d
@@ -25,6 +26,7 @@
 			height: 2.5d
 			image: "kubejs:textures/ftbq/title.png"
 			order: 1
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 10.0d
 			x: -10.0d
@@ -34,6 +36,7 @@
 			height: 10.0d
 			image: "minecraft:block/diamond_ore"
 			order: -1
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 10.0d
 			x: -10.0d
@@ -42,6 +45,7 @@
 		{
 			height: 5.0d
 			image: "minecraft:item/diamond_pickaxe"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: -20.0d
 			width: 5.0d
 			x: -8.0d
@@ -50,6 +54,7 @@
 		{
 			height: 5.0d
 			image: "minecraft:item/diamond_pickaxe"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: -65.0d
 			width: 5.0d
 			x: -12.0d
@@ -59,6 +64,7 @@
 			height: 8.0d
 			hover: ["画师：伊伊子哦"]
 			image: "kubejs:textures/ftbq/chocofox.png"
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 8.0d
 			x: -18.0d
@@ -68,6 +74,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default这是作者↓记得拷打他"
 			height: 3.0d
 			image: ""
+			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 7.5d
 			x: -18.0d
@@ -114,6 +121,7 @@
 			}
 			id: "1460228D04135D33"
 			min_width: 300
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "啥都没有"
 			tasks: [{
 				id: "700B014E76BC5B87"
@@ -136,6 +144,7 @@
 			]
 			icon: "botania:mana_diamond"
 			id: "56451418E4A6C26F"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "没写全，估计忘了挺多人"
 			tasks: [{
 				id: "225FEF7D75D14391"
@@ -171,6 +180,7 @@
 			}
 			id: "4825CBC688ADD51A"
 			min_width: 350
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4C47B51EA5E2A173"
 				type: "checkmark"
@@ -189,6 +199,7 @@
 				}
 			}
 			id: "0EC780401A0DED53"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "1685178B384392D0"
@@ -229,6 +240,7 @@
 			icon: "minecraft:enchanted_golden_apple"
 			id: "76D58B4C6B1D249F"
 			min_width: 420
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "我学术不端找不到参考资料了"
 			tasks: [{
 				id: "56D4813E677261A6"
@@ -248,6 +260,7 @@
 				}
 			}
 			id: "3660EE649524CB8A"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！格雷！"
 			tasks: [{
 				id: "078AA69A078C03DF"
@@ -258,8 +271,12 @@
 			y: 2.5d
 		}
 		{
-			description: ["魔法线刚玉：来源模组Quark，所有者Vazkii"]
+			description: [
+				"魔法线除土刚玉簇：来源模组Quark，所有者Vazkii"
+				"相当一部分贴图：来源模组：GTLCore、GTOCore（该类贴图已经在物品tooltip标注）"
+			]
 			id: "76046BE9A5F285AF"
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "保护知识产权人人有责"
 			tasks: [{
 				id: "06BFA0BC364124A8"

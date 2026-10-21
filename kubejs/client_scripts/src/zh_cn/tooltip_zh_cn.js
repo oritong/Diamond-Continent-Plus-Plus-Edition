@@ -47,7 +47,11 @@ let tooltip_zh_cn = [
     ['superflatcore:radioactive_fluid_tank', '只能存储核废料等部分放射性流体'],
     ['superflatcore:supercritical_steam_turbine', '机器贴图来源：GTOCore'],
     ['gtceu:isa_mill', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：湿法碾磨\n机器贴图来源：GTOCore'],
-    ['gtceu:flotation_cell_regulator', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：浮选选矿\n机器贴图来源：GTOCore']
+    ['gtceu:flotation_cell_regulator', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：浮选选矿\n机器贴图来源：GTOCore'],
+    ['superflatcore:mana_oppressor', '当此机器处于魔力灌注模式时\n机器正中央最底部的方块决定灌注配方\n具体使用方块可以在EMI的输入物品下方催化剂槽查看\n \n此模式下，机器无法使用并行仓\n并行上限固定为2147483647\n————————————————\n当此机器处于魔力压迫模式时\n机器正中央最底部的方块固定为魔力销毁器\n \n此模式下，机器可以通过并行控制仓让机器同时处理多个相同配方\n————————————————\n该机器使用魔力输入仓输入魔力\n可用配方类型：魔力灌注，魔力压迫'],
+    ['superflatcore:structure_detect', '对着空气潜行右键，可以切换线缆伪装板的开启关闭状态'],
+    ['minecart:diamond_ore', '这是一个虚假的钻石矿石，但是，为什么？'],
+    ['superflatcore:large_coke_oven', '最大并行数固定为32\n可用配方类型：焦炉']
 ]
 let color_tooltip_zh_cn = [
     ['avaritia:infinity_elytra', '"圣城！请带着无翼的我们乘风而起吧！"'],
@@ -57,7 +61,10 @@ let color_tooltip_zh_cn = [
     ['kubejs:periodicium_ingot', '一即为全，全即为一。'],
     ['kubejs:abyssal_alloy_ingot', '从那片猩红的世界归来！']
 ]
-let color_tooltip_added = [
+let color_tooltip_added = [,
+    'superflatcore:large_coke_oven',
+    'superflatcore:structure_detect',
+    'superflatcore:mana_oppressor',
     'gtceu:large_rock_breaker',
     'gtceu:flocculation_purification_unit',
     'gtceu:clarifier_purification_unit',
@@ -223,7 +230,7 @@ color_tooltip_modified.forEach(key => addColorTooltipId(key))
 
 let colorTooltipSharedRoot = typeof global !== 'undefined' ? global : this
 colorTooltipSharedRoot.colorTooltipEntries = colorTooltipIds.map(id => ({
-    key: 'tt.' + id,
+    key: 'ctt.' + id,
     id: id,
     nodes: COLOR_TOOLTIP_STYLE.nodes,
     length: COLOR_TOOLTIP_STYLE.length,
@@ -257,12 +264,12 @@ ClientEvents.lang('zh_cn', e => {
     color_tooltip_zh_cn.forEach(item => {
         const key = item[0]
         const text = item[1]
-        e.add('tt.' + key, text)
+        e.add('ctt.' + key, text)
     })
     color_tooltip_added.forEach(key => {
-        e.add('tt.' + key, '由钻石大陆加豪版添加')
+        e.add('ctt.' + key, '由钻石大陆加豪版添加')
     })
     color_tooltip_modified.forEach(key => {
-        e.add('tt.' + key, '由钻石大陆加豪版修改')
+        e.add('ctt.' + key, '由钻石大陆加豪版修改')
     })
 })

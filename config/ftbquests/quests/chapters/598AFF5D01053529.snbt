@@ -9,6 +9,7 @@
 		click: "quest_enhance:text_v3:1.0:17:minecraft:default这里应该有一个AI生成的玛门图片"
 		height: 0.8d
 		image: ""
+		quest_enhance_exclude_from_box_selection: false
 		rotation: 0.0d
 		width: 7.0d
 		x: 1.0d
@@ -37,6 +38,11 @@
 			reveal_on_hover: 0b
 			source: "q:7321740b2099a890"
 		}
+		{
+			dependency: "q:627c284467c75f1c"
+			reveal_on_hover: 0b
+			source: "q:131b7946472c9b2d"
+		}
 	]
 	quest_links: [ ]
 	quests: [
@@ -48,76 +54,13 @@
 				""
 				"前期在没出镐子之前很多方块都能直接用扳手扳掉，所以请试试，有些右键打开GUI的方块，你则应该尝试用扳手左键直接破坏"
 				""
-				"暂时还没禁用/fly指令，如果你想飞就输入一个，HV末可以做无消耗的天使指环"
+				"当你输入“中国人能飞”可以开启飞行，输入“曼巴out”会关闭飞行，HV末还可以做无消耗的天使指环"
 				""
 				"我的EMI为什么按R/U不生效/在按键绑定改完键位无效？"
 				"你可以在背包左下角的EMI按钮更改按键绑定！"
 			]
 			id: "2D5CD5EEA9A5F7D2"
-			rewards: [
-				{
-					id: "500C0B89A491718B"
-					item: {
-						Count: 1
-						id: "gtceu:neutronium_wrench"
-						tag: {
-							Damage: 0
-							DisallowContainerItem: 0b
-							GT.Behaviours: {
-								Mode: 2b
-								RelocateMinedBlocks: 1b
-								RelocateMobDrops: 1b
-							}
-							GT.Tool: {
-								DefaultEnchantments: [ ]
-								Enchantability: 33
-								HarvestLevel: 6
-								MaxDamage: 65534
-								ToolSpeed: 184.0f
-							}
-							HideFlags: 2
-							RepairCost: 0
-							Unbreakable: 1b
-							display: {
-								Name: "{\"text\":\"跨银河格雷科技有限公司员工CCB-0721号扳手\"}"
-							}
-						}
-					}
-					type: "item"
-				}
-				{
-					count: 66
-					id: "3C3A790BBC930864"
-					item: "kubejs:sn1ckers"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "35DAB7A0775C5F3F"
-					item: "minecraft:bucket"
-					type: "item"
-				}
-				{
-					id: "4473CADDEF2F6F79"
-					item: "ironfurnaces:iron_furnace"
-					type: "item"
-				}
-				{
-					id: "147458EB850590E0"
-					item: "gtceu:lv_glimmer_collector"
-					type: "item"
-				}
-				{
-					id: "66BB1F47B538B20D"
-					item: "gtceu:ulv_solar_panel"
-					type: "item"
-				}
-				{
-					id: "7F505E80C36163B6"
-					item: "ftbquests:book"
-					type: "item"
-				}
-			]
+			quest_enhance_disable_scroll_paging: false
 			subtitle: "暂时未制作初始小屋，故直接发物资"
 			tasks: [{
 				id: "74AF671A2CECDA5F"
@@ -141,6 +84,7 @@
 				"比如鼠标点击空桶，然后再点击多于1000mB微光的输出槽"
 			]
 			id: "4C1ABDA76D9BB434"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -172,6 +116,7 @@
 				"人话：钻石粉和钻石可以在熔炉中当作燃料使用"
 			]
 			id: "5ED754B9534DF786"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -199,6 +144,7 @@
 			dependencies: ["7EF708BDFB69E67B"]
 			description: ["将钻石粉投入微光，一段时间会降级为另一种矿物，但是请注意这个石头是需要矿物锭转换的，这意味着你需要在其中一步把矿物粉烧成锭（例如金粉）"]
 			id: "1A888FE9D2FD317C"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -229,6 +175,7 @@
 				"有时，蠹虫会掉落一些石头精华，你可以通过它快速复制圆石"
 			]
 			id: "01552BF7F242DB97"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -263,6 +210,7 @@
 				}
 			}
 			id: "482089DD743119E4"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -314,6 +262,7 @@
 			]
 			icon: "tconstruct:seared_brick"
 			id: "68EEEBF4E34C20F9"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -356,6 +305,7 @@
 			]
 			icon: "tconstruct:seared_melter"
 			id: "4453F5B69B50FD31"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -409,6 +359,7 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1790442526744.png width:199 height:249 align:center fit:true}"
 			]
 			id: "3AECA1B1629F7C53"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -436,6 +387,7 @@
 			dependencies: ["3AECA1B1629F7C53"]
 			icon: "minecraft:smithing_table"
 			id: "5AA848F6A060E5B5"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -467,6 +419,7 @@
 		{
 			dependencies: ["638FF4C580D2E741"]
 			id: "1817C3BDC200DB0D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -519,6 +472,7 @@
 			]
 			icon: "embers:dawnstone_ingot"
 			id: "0D0627D6A552E6CA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -554,6 +508,7 @@
 			dependencies: ["0D0627D6A552E6CA"]
 			description: ["你可以把微光转化出来的石头丢进水里直接得到圆石了"]
 			id: "7ECD6FA66CD6DC49"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -581,6 +536,7 @@
 			dependencies: ["7ECD6FA66CD6DC49"]
 			description: ["让微光和水相撞，就能无限产出泥土"]
 			id: "74FA9A1CF834F4B4"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -611,6 +567,7 @@
 				"注意本包的无限水被ban了"
 			]
 			id: "0B5C35D8A2C98997"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -637,6 +594,7 @@
 		{
 			dependencies: ["74FA9A1CF834F4B4"]
 			id: "3EF4159CCA450D31"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -673,6 +631,7 @@
 			]
 			icon: "botania:apothecary_plains"
 			id: "151ED4915F391C5A"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -708,6 +667,8 @@
 			dependencies: [
 				"3EF4159CCA450D31"
 				"151ED4915F391C5A"
+				"0032BBD61B7A2397"
+				"627C284467C75F1C"
 			]
 			description: [
 				"白色染料来源骨粉"
@@ -715,6 +676,7 @@
 				"这些东西都要靠把微光转化出来的石头扔进水中获得"
 			]
 			id: "131B7946472C9B2D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "12EB778E356F1E19"
@@ -757,6 +719,7 @@
 			]
 			id: "1430D30721142483"
 			min_width: 300
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "0DDC5C7FB6517EAC"
@@ -786,15 +749,13 @@
 			y: 5.0d
 		}
 		{
-			dependencies: [
-				"0032BBD61B7A2397"
-				"1E626387A015A944"
-			]
+			dependencies: ["1E626387A015A944"]
 			description: [
 				"制作一个砧板，然后左手拿着紫水晶块，右手拿着镐，按两次右键就能直接把紫水晶块敲成紫水晶碎片"
 				"转换方式和胶乳相同"
 			]
 			id: "6B2A65C9134A5496"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -821,6 +782,7 @@
 		{
 			dependencies: ["6B2A65C9134A5496"]
 			id: "473A9FD14D54DD8E"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -851,6 +813,7 @@
 				"请注意，有的配方并不认这种玻璃"
 			]
 			id: "13AE0F27C3C0D1CB"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -877,6 +840,7 @@
 		{
 			dependencies: ["334CAC6BB54ABE14"]
 			id: "17A077B2FB083A02"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -919,6 +883,7 @@
 			dependencies: ["1817C3BDC200DB0D"]
 			description: ["还用教吗"]
 			id: "334CAC6BB54ABE14"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -951,6 +916,7 @@
 				"熔化炉改烧岩浆之后要敲掉重新放，不然钻石还没烧完温度不够"
 			]
 			id: "654865D093F1DA51"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -976,6 +942,7 @@
 		{
 			dependencies: ["654865D093F1DA51"]
 			id: "4AFD20CAADEE3792"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1001,6 +968,7 @@
 		{
 			dependencies: ["5AA848F6A060E5B5"]
 			id: "6A8A2D30647ABF8D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1030,6 +998,7 @@
 			description: ["工作站可以访问旁边容器里的东西，并且直接使用，退出界面还会保存九宫格的东西"]
 			icon: "tconstruct:crafting_station"
 			id: "6E83458C3C6BAFFA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1063,6 +1032,7 @@
 			description: ["把沙子铸模直接放进部件台就可制造各种沙子铸模"]
 			icon: "tconstruct:blank_sand_cast"
 			id: "638FF4C580D2E741"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1102,6 +1072,7 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1785747711706.png width:199 height:138 align:center fit:true}"
 			]
 			id: "4EA7D9FAAE4EDAAA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1129,6 +1100,7 @@
 			dependencies: ["4AFD20CAADEE3792"]
 			description: ["放在基岩上面，然后用自动化手段输入燃料，就能缓慢产出了"]
 			id: "1CFE8FD7D2DBCEC8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "5E8571E40F0B2882"
@@ -1159,6 +1131,7 @@
 		{
 			dependencies: ["1CFE8FD7D2DBCEC8"]
 			id: "52F137AA64E26C0B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1188,6 +1161,7 @@
 			]
 			description: ["恭喜你获得了ULV材料安山合金"]
 			id: "4C837B26E74C7DFE"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1219,6 +1193,7 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1785748277128.png width:199 height:194 align:center fit:true}"
 			]
 			id: "5CB31ED76E42FD68"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1244,10 +1219,11 @@
 		{
 			dependencies: ["5CB31ED76E42FD68"]
 			description: [
-				"一开始的杂酚油很珍贵！所以你还可以用一个耗时更长一点的浸泡配方，这会大量节省你的杂酚油"
-				"甚至你还可以用杂酚油直接在白雏菊处转成熔岩"
+				"一开始的粗制燃油很珍贵！所以你还可以用一个耗时更长一点的浸泡配方，这会大量节省你的粗制燃油"
+				"甚至你还可以用粗制燃油直接在白雏菊处转成熔岩"
 			]
 			id: "12AE30C87EA4B8F2"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1274,6 +1250,7 @@
 			dependencies: ["0D0627D6A552E6CA"]
 			description: ["自带时运4，是你开荒的好帮手"]
 			id: "3F2A31F3F6DA345B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1300,12 +1277,13 @@
 				}
 				type: "item"
 			}]
-			x: 5.0d
-			y: -4.0d
+			x: 2.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["12AE30C87EA4B8F2"]
 			id: "3CDD1DE6CCF285C8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1336,6 +1314,7 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1785749284252.png width:199 height:167 align:center fit:true}"
 			]
 			id: "2FB662AE56514A9D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1362,6 +1341,7 @@
 			dependencies: ["627C284467C75F1C"]
 			description: ["这个箱子很大，你最好忍一忍"]
 			id: "0A4D89A86F70EAB3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1389,6 +1369,7 @@
 			dependencies: ["3CDD1DE6CCF285C8"]
 			description: ["推荐你先去推一推左边的石磨"]
 			id: "4223BC7D96A2C1C4"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1415,6 +1396,7 @@
 			dependencies: ["4223BC7D96A2C1C4"]
 			description: ["此多方块无法进行自动化"]
 			id: "4FA61C3C2B8ECDFA"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1440,6 +1422,7 @@
 		{
 			dependencies: ["4FA61C3C2B8ECDFA"]
 			id: "382132AB2D2E8A1D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1475,6 +1458,7 @@
 			]
 			icon: "industrialforegoing:latex_processing_unit"
 			id: "2C58A1837A9A596B"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1509,6 +1493,7 @@
 			dependencies: ["2C58A1837A9A596B"]
 			description: ["将刚刚获得的干橡胶放入熔炉中，你就可以获得3个橡胶片"]
 			id: "0CAE620D8CFD2817"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1535,6 +1520,7 @@
 			dependencies: ["3CDD1DE6CCF285C8"]
 			description: ["当然，你还可以做大型水车获得更“大”的应力源"]
 			id: "0F2CF7390AF28D38"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1561,6 +1547,7 @@
 			dependencies: ["4C837B26E74C7DFE"]
 			description: ["不过，你真正需要的是旁边那个防腐木"]
 			id: "5251907332B31BA3"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1587,6 +1574,7 @@
 			dependencies: ["0CAE620D8CFD2817"]
 			description: ["这台机器获得了更多强强的配方"]
 			id: "4CAA84E1223C06FD"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1617,6 +1605,7 @@
 				"为了得到黑曜石板，首先你要尝试使用焦黑燃料储罐"
 			]
 			id: "0BB437256E857588"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1646,6 +1635,7 @@
 			]
 			description: ["它可以运行ULV等级的所有搅拌机配方"]
 			id: "0C520656B952357F"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1674,6 +1664,7 @@
 				"4985DFB87A956313"
 			]
 			id: "11953D71C5F7B830"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1703,6 +1694,7 @@
 			]
 			description: ["搅拌机"]
 			id: "4985DFB87A956313"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1735,6 +1727,7 @@
 				"它无法被挖掘掉落……但是挖掘底下的方块可以"
 			]
 			id: "778494922AA86BA7"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					id: "234C46DC1A6A3DCA"
@@ -1762,6 +1755,7 @@
 			dependencies: ["5251907332B31BA3"]
 			description: ["它可以运行ULV电压的锭变板配方"]
 			id: "4BF849A3456D7A9D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1791,6 +1785,7 @@
 			]
 			description: ["它可以运行ULV电压的研磨机配方"]
 			id: "374F25AD8A9902B8"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1817,6 +1812,7 @@
 			dependencies: ["374F25AD8A9902B8"]
 			description: ["用朱砂粉有概率磨出来"]
 			id: "40B3CE611BA52CAC"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1847,6 +1843,7 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1785748128854.png width:199 height:183 align:center fit:true}"
 			]
 			id: "60F39C68B170BE7D"
+			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1873,6 +1870,7 @@
 			dependencies: ["1E626387A015A944"]
 			description: ["在这个整合包里，&d支配之杖&r拥有&a森林法杖&r的所有功能，但请注意，现在切换模式只对着空气生效"]
 			id: "266B7EEAF680F8F6"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "39024341F61FFA36"
 				item: {
@@ -1918,6 +1916,7 @@
 			}
 			id: "5868569BBAB261DC"
 			incompatible: ["1817C3BDC200DB0D"]
+			quest_enhance_disable_scroll_paging: false
 			repeat_cooldown: 180
 			rewards: [{
 				id: "595DCF099591A531"
@@ -1972,6 +1971,7 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1790437462048.png width:199 height:157 align:center fit:true}"
 			]
 			id: "28664F60762A4178"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4E57F37A879E6CFB"
 				item: "gtceu:lazurite_dust"
@@ -1984,6 +1984,7 @@
 			dependencies: ["28664F60762A4178"]
 			description: ["朱砂，旧时被看作是“贤者之石”的重要原料，如今工业上常用来取得汞，在生活方面上应用如血压计、温度计则被电子传感器逐渐取代。"]
 			id: "6406FD3815E516BD"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7520EC99F9F6ADEC"
 				item: "gtceu:cinnabar_dust"
@@ -1996,6 +1997,7 @@
 			dependencies: ["6406FD3815E516BD"]
 			description: ["金，具极佳延展性与抗蚀性，工业上常用来制取高纯导电浆料、半导体键合丝及继电器触点，亦用于航天器热控涂层和化学催化中的纳米金催化剂。"]
 			id: "0BDF7CAFA30C8625"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3F814253DFCB4348"
 				item: "occultism:gold_dust"
@@ -2008,6 +2010,7 @@
 			dependencies: ["0BDF7CAFA30C8625"]
 			description: ["银，具最优导电导热性与延展性，工业上常用来制取导电银浆、电接触材料及银基焊料，亦用于航天器光学镜面涂层和医疗领域的银离子抗菌敷料。"]
 			id: "624A3DE4951878DC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5047B3997CA7C1D0"
 				item: "gtceu:silver_dust"
@@ -2020,6 +2023,7 @@
 			dependencies: ["624A3DE4951878DC"]
 			description: ["铁，具高强度和可磁化性，工业上主要用作结构钢材、合金添加及铸铁件生产，亦用于合成氨催化剂和磁性材料中的铁氧体。"]
 			id: "11136A5854BC375D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2B1370675DA1F704"
 				item: "gtceu:iron_dust"
@@ -2032,6 +2036,7 @@
 			dependencies: ["11136A5854BC375D"]
 			description: ["铜，具优良导电导热性与耐蚀性，工业上常用来制取电线电缆、电气元件及热交换器管材，亦用于铜基合金、电镀工艺及甲醇合成催化剂。"]
 			id: "4CD99C62E50A160D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "03276446647B789D"
 				item: "gtceu:copper_dust"
@@ -2044,6 +2049,7 @@
 			dependencies: ["4CD99C62E50A160D"]
 			description: ["锡，具良好延展性、抗腐蚀性和低熔点，工业上常用来制取焊料、镀锡板及巴氏合金，亦用于生产锡化工产品与ITO靶材。"]
 			id: "33D34164F48E5654"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "009C13E4BC639B3A"
 				item: "gtceu:tin_dust"
@@ -2056,6 +2062,7 @@
 			dependencies: ["33D34164F48E5654"]
 			description: ["铅，具高密度、柔软性和耐蚀性，工业上常用来制取铅酸蓄电池、辐射屏蔽材料及电缆护套，亦用于合金添加和弹药生产。"]
 			id: "5A3300015C343812"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0CFF302476CC2BEB"
 				item: "gtceu:lead_dust"
@@ -2068,6 +2075,7 @@
 			dependencies: ["5A3300015C343812"]
 			description: ["锌，具良好抗腐蚀性和两性化学活性，工业上常用来制取镀锌板、压铸合金及电池负极材料，亦用于生产氧化锌和锌盐。"]
 			id: "584E176ACF331A60"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "18CE10F1B0A373F0"
 				item: "gtceu:zinc_dust"
@@ -2080,6 +2088,7 @@
 			dependencies: ["584E176ACF331A60"]
 			description: ["镍，具良好耐蚀性、韧性和可磁化性，工业上常用来制取不锈钢、镍基高温合金及电镀防护层，亦用于三元电池正极前驱体和加氢催化剂的制备。"]
 			id: "46E71370743D1B30"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2671EF8CFBA774FC"
 				item: "gtceu:nickel_dust"
@@ -2092,6 +2101,7 @@
 			dependencies: ["46E71370743D1B30"]
 			description: ["石英岩，具高硬度、耐酸碱及高温稳定性，工业上常用来制取高纯石英砂、玻璃原料及冶金熔剂，亦用于耐火材料、硅砖和耐磨板材的生产。"]
 			id: "2D33115F397E2142"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "52CD5BA3616C5FD5"
 				item: "gtceu:quartzite_dust"
@@ -2103,6 +2113,7 @@
 		{
 			dependencies: ["2D33115F397E2142"]
 			id: "4BAE1CC894D68AD3"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1FF1A9598022007A"
 				item: "gtceu:stone_dust"
@@ -2114,6 +2125,7 @@
 		{
 			dependencies: ["4BAE1CC894D68AD3"]
 			id: "38F7D47532C410B5"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5CAE6E7ED9CABF01"
 				item: "mekanism:sawdust"
@@ -2125,6 +2137,7 @@
 		{
 			dependencies: ["4C1ABDA76D9BB434"]
 			id: "2165593F0142B150"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3C69E1B821ADCC44"
 				item: "gtceu:lazurite_gem"
@@ -2136,6 +2149,7 @@
 		{
 			dependencies: ["2165593F0142B150"]
 			id: "7CA46AA30826D8E2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "163444A241708969"
 				item: "gtceu:cinnabar_gem"
@@ -2152,6 +2166,7 @@
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成金锭来进行这一条线路的转化"]
 			id: "41DB3559E16C803B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "01C171E76F608032"
 				item: "minecraft:gold_ingot"
@@ -2168,6 +2183,7 @@
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成银锭来进行这一条线路的转化"]
 			id: "7B974AF4BBD29C1A"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3BBCAF21BF5B0032"
 				item: "gtceu:silver_ingot"
@@ -2184,6 +2200,7 @@
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成铁锭来进行这一条线路的转化"]
 			id: "044120EFE92736C4"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2999286123D10D54"
 				item: "minecraft:iron_ingot"
@@ -2200,6 +2217,7 @@
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成铜锭来进行这一条线路的转化"]
 			id: "65A1D327C480C448"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "20C20D7AA496C499"
 				item: "minecraft:copper_ingot"
@@ -2216,6 +2234,7 @@
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成锡锭来进行这一条线路的转化"]
 			id: "462DB71BD135AEAE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6803BB5D5E792CDE"
 				item: "gtceu:tin_ingot"
@@ -2232,6 +2251,7 @@
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成铅锭来进行这一条线路的转化"]
 			id: "7ED39B32CFB9F219"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "73BABF1C16A2CCCF"
 				item: "gtceu:lead_ingot"
@@ -2248,6 +2268,7 @@
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成锌锭来进行这一条线路的转化"]
 			id: "65EE00CC9FD7D7D9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1B78E7ABF6AFAE90"
 				item: "gtceu:zinc_ingot"
@@ -2264,6 +2285,7 @@
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成镍锭来进行这一条线路的转化"]
 			id: "7AD58A693BD554CA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1AF16702877F83E4"
 				item: "gtceu:nickel_ingot"
@@ -2275,6 +2297,7 @@
 		{
 			dependencies: ["7AD58A693BD554CA"]
 			id: "7EF708BDFB69E67B"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3579C81DB3068B67"
 				item: "gtceu:quartzite_gem"
@@ -2286,6 +2309,7 @@
 		{
 			dependencies: ["1A888FE9D2FD317C"]
 			id: "421D25DAFA6AB153"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0C823D4279B1153F"
 				item: "kubejs:wood_ingot"
@@ -2303,6 +2327,7 @@
 				"你的扳手在打伤害这一块还是很强的，为什么不试试呢？"
 			]
 			id: "40758DC488854E69"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0A038AA7F4DDF58D"
 				item: "minecraft:cobblestone"
@@ -2317,6 +2342,7 @@
 				"40758DC488854E69"
 			]
 			id: "2517A690E04828D0"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2B7F0506A8B54671"
 				item: "minecraft:gravel"
@@ -2331,6 +2357,7 @@
 				"2517A690E04828D0"
 			]
 			id: "5F208AC5569891FA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "22971B7289FE34A3"
 				item: "minecraft:sand"
@@ -2342,6 +2369,7 @@
 		{
 			dependencies: ["044120EFE92736C4"]
 			id: "118BB97FE9ED1992"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "26C674A595DB88ED"
 				item: "minecraft:anvil"
@@ -2358,6 +2386,7 @@
 				"{@pagebreak}"
 			]
 			id: "6D214B135D559FAE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6C46EB9B20E95E99"
 				item: "gtceu:quartzite_plate"
@@ -2372,6 +2401,7 @@
 				"68EEEBF4E34C20F9"
 			]
 			id: "160CB0C1D3CE7053"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5009C6155287AB66"
 				item: "tconstruct:seared_ingot_gauge"
@@ -2383,6 +2413,7 @@
 		{
 			dependencies: ["17A077B2FB083A02"]
 			id: "45FE9E31F64400EC"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "16CC0C93FF84BBFA"
 				item: "gtceu:glass_dust"
@@ -2397,6 +2428,7 @@
 				"5AA848F6A060E5B5"
 			]
 			id: "627C284467C75F1C"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2F15C5657BD69540"
 				item: {
@@ -2425,6 +2457,7 @@
 		{
 			dependencies: ["334CAC6BB54ABE14"]
 			id: "6DB9F76FF9A75F0E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2B26325BF58DB0E8"
 				item: "minecraft:diamond_block"
@@ -2441,6 +2474,7 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1787924417555.png width:199 height:164 align:center fit:true}"
 			]
 			id: "763B0D1E26284360"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "03320A12DA3650A9"
 				item: "gtceu:diamond_plate"
@@ -2452,13 +2486,14 @@
 		{
 			dependencies: ["01552BF7F242DB97"]
 			id: "0032BBD61B7A2397"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "64E0C08A4A6EF0B8"
 				item: "farmersdelight:cutting_board"
 				type: "item"
 			}]
-			x: 0.5d
-			y: 3.5d
+			x: 6.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["131B7946472C9B2D"]
@@ -2467,6 +2502,7 @@
 				"使用白雏菊转化钻石块"
 			]
 			id: "1E626387A015A944"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1453C01731521782"
 				item: "minecraft:amethyst_block"
@@ -2481,6 +2517,7 @@
 				"520EFCE7BC9653FE"
 			]
 			id: "58B9C653543260AF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6712E153807AE613"
 				item: "gtceu:stone_plate"
@@ -2492,6 +2529,7 @@
 		{
 			dependencies: ["7BCD24837AFD3835"]
 			id: "7D83EFAAC499A29E"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1AA62998F2DF76A1"
 				item: "gtceu:lv_electric_motor"
@@ -2503,6 +2541,7 @@
 		{
 			dependencies: ["40B3CE611BA52CAC"]
 			id: "7BCD24837AFD3835"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "13A59B55FD777F50"
 				item: "gtceu:magnetic_iron_rod"
@@ -2520,6 +2559,7 @@
 			]
 			icon: "mekanism:teleportation_core"
 			id: "2914796D18ABB5A9"
+			quest_enhance_disable_scroll_paging: false
 			repeat_cooldown: 35
 			rewards: [{
 				auto: "invisible"
@@ -2541,6 +2581,7 @@
 		{
 			dependencies: ["4453F5B69B50FD31"]
 			id: "520EFCE7BC9653FE"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "44B3FB24A7CB07B7"
 				item: "tconstruct:plate_cast"
@@ -2553,6 +2594,7 @@
 			dependencies: ["7321740B2099A890"]
 			description: ["你需要用匠魂浇筑液态铁，而不是机械动力的注液器……"]
 			id: "0CD9FB717DAEFFB2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "75C9804A20FF2797"
 				item: "create:whisk"
@@ -2564,6 +2606,7 @@
 		{
 			dependencies: ["5AA848F6A060E5B5"]
 			id: "7321740B2099A890"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0E551CCF658DEF90"
 				item: "tgears:whisk_cast"
@@ -2575,6 +2618,7 @@
 		{
 			dependencies: ["58B9C653543260AF"]
 			id: "27133F2D50837FED"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3902884718B6E20D"
 				item: "gtceu:stone_gear"
@@ -2582,6 +2626,21 @@
 			}]
 			x: 6.5d
 			y: 8.0d
+		}
+		{
+			dependencies: [
+				"13AE0F27C3C0D1CB"
+				"0D0627D6A552E6CA"
+			]
+			id: "21B11DC27061D7F1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5CBFDA25A516BC6A"
+				item: "ars_nouveau:source_jar"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
 		}
 	]
 	title: "第一章 钻石级别生存指南"

@@ -7,7 +7,23 @@
 	id: "617C8B71A9FDF7A6"
 	order_index: 3
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:a5d41ae3bd5aad9"
+			reveal_on_hover: 0b
+			source: "q:12cd39460daf1374"
+		}
+		{
+			dependency: "q:2423e936d001f8fb"
+			reveal_on_hover: 0b
+			source: "q:1c46c635b82a429c"
+		}
+		{
+			dependency: "q:2423e936d001f8fb"
+			reveal_on_hover: 0b
+			source: "q:8e9bfd379881999"
+		}
+	]
 	quest_links: [
 		{
 			id: "628A9A555EFCEDCD"
@@ -55,7 +71,7 @@
 			id: "3B7845DDD19ED673"
 			linked_quest: "0915454B214E367B"
 			x: -3.5d
-			y: 3.5d
+			y: 6.0d
 		}
 		{
 			id: "6750EE3A42F88377"
@@ -69,11 +85,42 @@
 			x: -2.0d
 			y: 3.5d
 		}
+		{
+			id: "5E319AB29EF1AC4C"
+			linked_quest: "79A4B99D85F13A01"
+			x: -3.0d
+			y: 10.0d
+		}
+		{
+			id: "05AF2D8EF3628671"
+			linked_quest: "4F719BA8877E171A"
+			x: 10.5d
+			y: 13.0d
+		}
+		{
+			id: "19E42956066F8F13"
+			linked_quest: "7CA7A07372909787"
+			x: 10.5d
+			y: 14.5d
+		}
+		{
+			id: "477392A926BD51BC"
+			linked_quest: "1E2721FDD3080AED"
+			x: 9.0d
+			y: 14.5d
+		}
+		{
+			id: "049C4970B5BF4334"
+			linked_quest: "2766BE64FA02A3E5"
+			x: 3.0d
+			y: 14.5d
+		}
 	]
 	quests: [
 		{
 			dependencies: ["5ED94F26402E7983"]
 			id: "1E482FF49AE20CEF"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0F6CA6003627451F"
 				item: "botania:alchemy_catalyst"
@@ -89,6 +136,7 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1790476367368.png width:199 height:219 align:center fit:true}"
 			]
 			id: "38CC541264238E60"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "19D82476BB9131D9"
 				type: "checkmark"
@@ -102,8 +150,11 @@
 			description: [
 				"用流体管道把储罐或者魔力池中的魔力提取出来！"
 				"存放到各种流体储罐中，就可以了"
+				""
+				"但请注意，放置在世界中的液态魔力将会在一段时间后回归大自然（俗称消失）"
 			]
 			id: "10E350B2B317C0D1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "43519C9CA49B32B9"
 				item: "technicalflowers:mana_bucket"
@@ -115,6 +166,7 @@
 		{
 			dependencies: ["10E350B2B317C0D1"]
 			id: "70F2A6DF165048B2"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "23ADA5B187A0ECA7"
 				item: { Count: 11, id: "gtceu:pig_iron_dust" }
@@ -126,6 +178,7 @@
 		{
 			dependencies: ["70F2A6DF165048B2"]
 			id: "33096E13C55CEB66"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1807D4C3AFB8039D"
 				item: "tconstruct:pig_iron_ingot"
@@ -137,6 +190,7 @@
 		{
 			dependencies: ["33096E13C55CEB66"]
 			id: "4B5270FA3B6156C1"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7C6C3B6891E898B2"
 				item: {
@@ -155,6 +209,7 @@
 			dependencies: ["33096E13C55CEB66"]
 			description: ["本整合包中，你可以拿着它在GUI内当做流体垃圾桶使用！"]
 			id: "783506FB61C5935D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1B793A70297EF4D2"
 				item: "botania:open_bucket"
@@ -166,9 +221,10 @@
 		{
 			dependencies: ["7B7EE052F528C38D"]
 			id: "68EC627C228DA84D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0CAB28AEDEAA20FA"
-				item: "gtceu:magical_gold_ingot"
+				item: "kubejs:magical_gold_ingot"
 				type: "item"
 			}]
 			x: 10.5d
@@ -177,6 +233,7 @@
 		{
 			dependencies: ["33096E13C55CEB66"]
 			id: "7B7EE052F528C38D"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0EA9458C9E0C5746"
 				item: "gtceu:magical_gold_dust"
@@ -188,6 +245,7 @@
 		{
 			dependencies: ["68EC627C228DA84D"]
 			id: "593A7BEF65D0DE50"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "717D58A595C802A2"
 				item: "ars_nouveau:enchanting_apparatus"
@@ -202,6 +260,7 @@
 				"593A7BEF65D0DE50"
 			]
 			id: "471ECE81F2F7FC13"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "51096C2540CD3316"
 				item: {
@@ -220,6 +279,7 @@
 		{
 			dependencies: ["3CDD1DE6CCF285C8"]
 			id: "583D5FCC60DCA357"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5EF4325467B9BCAE"
 				item: "botania:open_crate"
@@ -230,7 +290,9 @@
 		}
 		{
 			dependencies: ["68EC627C228DA84D"]
+			description: [""]
 			id: "39473947F19B6093"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "01123B4E53D0EEFE"
 				item: "botania:mana_ring"
@@ -242,6 +304,7 @@
 		{
 			dependencies: ["5A0D1CCAC594BCD9"]
 			id: "555CBC67B73A371F"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2F7A9317DB0F1283"
 				item: "botania:runic_altar"
@@ -251,14 +314,978 @@
 			y: 5.0d
 		}
 		{
-			id: "3B3D8B4B36A5E175"
+			dependencies: [
+				"555CBC67B73A371F"
+				"33096E13C55CEB66"
+			]
+			id: "7137604DDFAB39BA"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "3E1BEAE0111F15D3"
+				id: "4FC0641F3ACB1C7B"
+				item: "botania:orechid"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"68EC627C228DA84D"
+				"0A5D41AE3BD5AAD9"
+			]
+			id: "529ADDC4BF179618"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C3AACB6BB8B97EA"
 				item: "botania:marimorphosis"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -5.0d
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7137604DDFAB39BA"]
+			id: "0A5D41AE3BD5AAD9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "0037FEAD96A7D524"
+					item: "gtceu:water_corundum_dust"
+					type: "item"
+				}
+				{
+					id: "57A37189B52E7348"
+					item: "gtceu:earth_corundum_dust"
+					type: "item"
+				}
+				{
+					id: "4E258953B1DD1BAF"
+					item: "gtceu:fire_corundum_dust"
+					type: "item"
+				}
+				{
+					id: "7424EBE834433EBE"
+					item: "gtceu:wood_corundum_dust"
+					type: "item"
+				}
+				{
+					id: "41A54DF69303B96E"
+					item: "gtceu:metal_corundum_dust"
+					type: "item"
+				}
+			]
+			title: "刚玉粉"
+			x: 9.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2080A1679FF1CC8D"]
+			id: "73D84F69C3F09938"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1C0987E02D207743"
+				item: "botania:obedience_stick"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["529ADDC4BF179618"]
+			id: "65B4FDE0F2077ED1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01B9D1A5DCA22D53"
+				item: "minecraft:blackstone"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"5ED94F26402E7983"
+				"555CBC67B73A371F"
+			]
+			id: "7916AD2A7A52E822"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0396954C43F14486"
+				item: {
+					Count: 1
+					id: "occultism:chalk_white"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["33096E13C55CEB66"]
+			description: ["用屠刀击杀蠹虫，有概率得到动物油脂"]
+			id: "1C28FD700541EBD7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6F26B96F8FFD155C"
+				item: {
+					Count: 1
+					id: "occultism:butcher_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1C28FD700541EBD7"]
+			id: "493054A6B64FB533"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3F9FCD7BDA907FC1"
+				item: "occultism:tallow"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["493054A6B64FB533"]
+			id: "2D12417B72CC2ED7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5E42C9D0280DD8FC"
+				item: "occultism:candle_white"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["65B4FDE0F2077ED1"]
+			id: "02A291E49F8D3672"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "66E36FA8ED414F80"
+				item: "occultism:sacrificial_bowl"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"02A291E49F8D3672"
+				"0915454B214E367B"
+			]
+			id: "4A9C763185E33BCD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6016163B3357E3DE"
+				item: "occultism:golden_sacrificial_bowl"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4AFD20CAADEE3792"]
+			id: "46127F630E20F967"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "693218DCE005D9DA"
+				item: {
+					Count: 1
+					id: "occultism:dictionary_of_spirits"
+					tag: {
+						"modonomicon:book_id": "occultism:dictionary_of_spirits"
+						"modonomicon:book_open_state": "closed"
+					}
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["79A4B99D85F13A01"]
+			id: "12CD39460DAF1374"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "179DE6359AA8D9FE"
+				item: "occultism:taboo_book"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"5ED94F26402E7983"
+				"555CBC67B73A371F"
+			]
+			id: "5038D48066B9D190"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6457D88856A80E12"
+				item: {
+					Count: 1
+					id: "occultism:chalk_gold"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4D370B99966F2F29"]
+			id: "5F4B2E05C87E3D29"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3B3DB9466A02EB08"
+				item: "occultism:book_of_binding_foliot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["1E482FF49AE20CEF"]
+			id: "320C93213A1B1B15"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0CF4AEE53931F0E6"
+				item: "occultism:spirit_attuned_gem"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["320C93213A1B1B15"]
+			id: "0AB07BC1A97F2474"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6FB47F4595003BDA"
+				item: "occultism:spirit_attuned_crystal"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"5038D48066B9D190"
+				"2D12417B72CC2ED7"
+				"4A9C763185E33BCD"
+				"02A291E49F8D3672"
+				"0AB07BC1A97F2474"
+				"7916AD2A7A52E822"
+			]
+			id: "2608C0624FC603F5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2294D978C45F320A"
+				item: "occultism:awakened_feather"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"2608C0624FC603F5"
+				"12CD39460DAF1374"
+			]
+			id: "4D370B99966F2F29"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3F17196558AC6061"
+				item: "occultism:book_of_binding_empty"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"46127F630E20F967"
+				"5F4B2E05C87E3D29"
+			]
+			id: "47B18280CF6C3DA8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0856067F7119D0A4"
+				item: {
+					Count: 1
+					id: "occultism:book_of_binding_bound_foliot"
+					tag: {
+						spiritName: "Karncloline"
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"47B18280CF6C3DA8"
+				"65B4FDE0F2077ED1"
+			]
+			description: ["你需要用黑石交易"]
+			id: "2423E936D001F8FB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0852AC6985653170"
+				item: "occultism:otherstone"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["529ADDC4BF179618"]
+			description: [
+				"接下来你将进行刚玉自动化挑战"
+				"1.异构花会将石头转化为随机的其它种类变质石"
+				"2.按照下一页的表格对应放置基底和变质石头"
+				"3.在距离一格的位置放置注液器并注入液态魔力"
+				"4.每次注液器都会消耗一些魔力，并且为下方变质石注入魔力，每次注入魔力变质石都有可能退化为黑石"
+				"5.注入过后每次都有概率让变质石上方长出刚玉簇，而黑石上方不能长出刚玉簇"
+				"6.变质石和黑石上方的刚玉簇都可以通过注入魔力的方式继续生长为最高等级的刚玉簇"
+				"7.收获刚玉簇得到刚玉"
+				"{image:quest_enhance:textures/ftb/clipboard_1791180441779.png width:150 height:95 align:center}"
+				""
+				"{@pagebreak}"
+				""
+				"{quest_enhance_table:eNrVUctOwkAU_Ze7HpPWUsD-CmmaAiNt0kdSimgIC2KMjxjwgQEfWKMbEiKKsNCCf-O08BfOFAQSN-5MN3dmzrlz7rn3VmDbdkzVVXawU9RtCyQBQc42SqZVBCmJQMNqHjsguU4JI1ANvWCZ2HJBghw9KIPAVbMGVsp63tVA4hA4dlnRsF7QaBafRmDo1pLmEWRthyoqtIhNdTeSKZ5Lp1M_lZY4L_BikuNFagcbxgpOpASRS2zRsnjXXcFRWWo5kwFydBPWj8nBfjh6oPaC1xGLd10aw1qPRnLn0Tg7PAcZ0fSXD-I3SaM9HXVDb8hy3ybB8JNdnvrBfStCroMJE5s2Tr_eO-x3r00Gg3UBzyf-FWOem-TkdnbxSDqtteeYas-RsOnNLmsLdlwP2vUlRZMD_4z0OwtElhGY2Clg1pm8GEXR3TMioMJ6jmY631g0_T8sLFL5531V0W_3fKzdb8bavRBr94lYuxfj416ufgOcpiwb}"
+			]
+			id: "2080A1679FF1CC8D"
+			min_width: 255
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "最恐怖的产线"
+			tasks: [
+				{
+					id: "1A793DD1FC7D401A"
+					item: "gtceu:fire_corundum_gem"
+					type: "item"
+				}
+				{
+					id: "386871D8F29E54CD"
+					item: "gtceu:earth_corundum_gem"
+					type: "item"
+				}
+				{
+					id: "799C66986D4C5ED3"
+					item: "gtceu:metal_corundum_gem"
+					type: "item"
+				}
+				{
+					id: "6E83EF1CC3DB10C5"
+					item: "gtceu:water_corundum_gem"
+					type: "item"
+				}
+				{
+					id: "14F675A86425B468"
+					item: "gtceu:wood_corundum_gem"
+					type: "item"
+				}
+			]
+			title: "刚玉"
+			x: 15.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2423E936D001F8FB"]
+			id: "1023134FBB78DD7A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "58A746642B9DA7CE"
+				item: "occultism:datura"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["1023134FBB78DD7A"]
+			id: "61EEFF27A3726A25"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: "occultism:spirit_fire"
+				id: "0538E0BA11D813F8"
+				observe_type: 0
+				timer: 0L
+				title: "将魔鬼之梦果扔在地面上，并用打火石点燃它"
+				to_observe: "occultism:spirit_fire"
+				type: "observation"
+			}]
+			title: "制作：灵火"
+			x: 4.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["61EEFF27A3726A25"]
+			id: "273BFE0964ED8337"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "37F20A9AFD656949"
+				item: {
+					Count: 1
+					id: "occultism:chalk_purple"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["273BFE0964ED8337"]
+			id: "76D0F2053E4755F8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5358B674683E7DC4"
+				item: "occultism:book_of_binding_djinni"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"76D0F2053E4755F8"
+				"4F719BA8877E171A"
+			]
+			id: "1766F5A52383C632"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2FBDCCDBC96E49A7"
+				item: "occultism:storage_controller"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["68EC627C228DA84D"]
+			id: "511C4B6FD8991A79"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "37356D5EA3A805FB"
+				item: "superflatcore:mana_oppressor"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"7CA7A07372909787"
+				"1C46C635B82A429C"
+			]
+			id: "2E4468A965736FF2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "18B7B29B98FDB076"
+				item: {
+					Count: 1
+					id: "occultism:storage_remote"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["68EC627C228DA84D"]
+			id: "26A4C107E379F879"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6EF0A7036EAC8A05"
+				item: "ars_nouveau:ritual_brazier"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["47B18280CF6C3DA8"]
+			description: ["你需要用白雏菊交易"]
+			id: "43D29728CEA867B7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "21CBC072D55E198B"
+				item: "occultism:otherworld_sapling"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["43D29728CEA867B7"]
+			description: ["它可以分离出粘性树脂，于是，你可以直接获得胶水"]
+			id: "7D22BA9F52AD6CDC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "15B57E210F16E2D1"
+				item: "occultism:otherworld_log"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 14.5d
+		}
+		{
+			id: "0686DA3E3A646322"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6F7FB1D1277D7D38"
+				item: {
+					Count: 1
+					id: "botania:manasteel_shears"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"43D29728CEA867B7"
+				"0686DA3E3A646322"
+			]
+			id: "672C6BE220A8804B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "32E3E68BEFA2254E"
+				item: "occultism:otherworld_leaves"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"7405CACB81F262D1"
+				"2423E936D001F8FB"
+			]
+			id: "1C46C635B82A429C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "76EB83724C7BC885"
+				item: {
+					Count: 1
+					id: "occultism:stable_wormhole"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 7.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1E2721FDD3080AED"]
+			id: "7405CACB81F262D1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6E6142A5747FBABE"
+				item: "botania:mana_pearl"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["33096E13C55CEB66"]
+			id: "19EBEC33BC167EF9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "248EE487E518FCD1"
+				item: "botania:sextant"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "盖世六分仪"
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4D370B99966F2F29"]
+			id: "455EDC8731864A7A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01C92C2529A63004"
+				item: "ars_nouveau:manipulation_essence"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["68EC627C228DA84D"]
+			id: "00FB1635BA50DB6D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2F8CFE742347D0C1"
+				item: "botania:thorn_chakram"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["672C6BE220A8804B"]
+			id: "1E4B7DAEFF3F76CB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "21A0177DDC8FA059"
+				item: "ars_nouveau:magebloom_fiber"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1E4B7DAEFF3F76CB"]
+			id: "3B1785A9000511BB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "51DDEC20258DCCAA"
+				item: "botania:mana_string"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["590F1A18F70CD87B"]
+			id: "3B70E80DB0F59A0E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1374FD995815F7E2"
+				item: {
+					Count: 1
+					id: "botania:glass_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["590F1A18F70CD87B"]
+			id: "60BE4C7CC059E751"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "66ED1E73F78FF8C1"
+				item: "botania:manaweave_cloth"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["68EC627C228DA84D"]
+			id: "6C1922C21818A594"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "15CB0E0A858D976B"
+				item: "botania:phantom_ink"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B1785A9000511BB"]
+			id: "590F1A18F70CD87B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6E7CA3BBCF07D98F"
+				item: "tconstruct:silky_cloth"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["590F1A18F70CD87B"]
+			id: "71B9C752913FC52D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4708EEA607C64932"
+				item: "ars_nouveau:blank_parchment"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["60BE4C7CC059E751"]
+			id: "21B1BB4ED07E2953"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "571757992A4A3314"
+				item: {
+					Count: 1
+					id: "botania:spell_cloth"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 4.5d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"21B1BB4ED07E2953"
+				"3B70E80DB0F59A0E"
+			]
+			id: "19FE9C446B0CC1D3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "65C0EACD03C760FC"
+				item: {
+					Count: 1
+					id: "occultism:infused_pickaxe"
+					tag: {
+						Damage: 0
+						spiritName: "Azurrinndor"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["2423E936D001F8FB"]
+			id: "08E9BFD379881999"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: "occultism:iesnium_ore"
+				id: "6128476A6C4E1B47"
+				observe_type: 0
+				timer: 0L
+				title: "用凝矿兰转化异界石……"
+				to_observe: "occultism:iesnium_ore"
+				type: "observation"
+			}]
+			title: "艾瑟金属矿石"
+			x: 1.5d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"19FE9C446B0CC1D3"
+				"08E9BFD379881999"
+			]
+			id: "3011E2E10D2A4053"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3EB3DFA5E08D5BA9"
+				item: "occultism:iesnium_ingot"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["0E70687E24FB1CF4"]
+			id: "68F087F8FD509CC2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "493BAF45113CA71B"
+				item: "botania:terrasteel_ingot"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["3011E2E10D2A4053"]
+			description: [
+				"多方块的楼梯具有方向性！"
+				"如果放置之后仍不能生效，请调转方向在另一侧放置！"
+			]
+			id: "0E70687E24FB1CF4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "600C6CE8C5DE07D8"
+				item: "botania:terra_plate"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 20.5d
+		}
+		{
+			dependencies: ["26A4C107E379F879"]
+			id: "2DE9E73C6545ACC4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "15F5D73D8762027E"
+				item: "ars_nouveau:ritual_wilden_summon"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2DE9E73C6545ACC4"]
+			id: "49C17A30B063B75B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4FF41AA50D6FAA9A"
+				item: "ars_nouveau:conjuration_essence"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2DE9E73C6545ACC4"]
+			id: "750E0B4FCC848BA3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "60E7488756B2021E"
+				item: "ars_nouveau:wilden_tribute"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["61EEFF27A3726A25"]
+			id: "0ADFBE436F53BB8D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "023F10B7901239F6"
+				item: "gtceu:infinite_dust"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["68F087F8FD509CC2"]
+			id: "08AC356C7FB14102"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3136E753D6CAF51B"
+				item: "occultism:magic_lamp_empty"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["1766F5A52383C632"]
+			id: "66BD21BA1C042505"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "199C8222D9FC8EE2"
+				item: "occultism:storage_stabilizer_tier1"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7405CACB81F262D1"]
+			id: "0E2B758C25D6B054"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72580CA6DFA18478"
+				item: "botania:spark"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["2080A1679FF1CC8D"]
+			id: "26C6F1AD40FACB11"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4743EE3BF65395D2"
+				item: {
+					Count: 1
+					id: "botania:tornado_rod"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 16.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["68EC627C228DA84D"]
+			id: "5738A5CC212528E2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1A77E0CAF4252F80"
+				item: "botania:hourglass"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["151ED4915F391C5A"]
+			id: "3AEDE10AA75C4652"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4AF98738D35CC4F0"
+				item: "botania:hopperhock"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["151ED4915F391C5A"]
+			id: "03E27784BED23955"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7CBE47C9F8E92D70"
+				item: "botania:rannuncarpus"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5ED94F26402E7983"]
+			id: "336878A4B0D994A9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "582F32068D18EED3"
+				item: "botania:lens_normal"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
 		}
 	]
 	title: "人人都喜欢的魔法线——上（未完成）"

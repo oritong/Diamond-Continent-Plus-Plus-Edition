@@ -1,7 +1,11 @@
 LootJS.modifiers(e => {
     e.addBlockLootModifier('minecraft:infested_stone').addSequenceLoot(LootEntry.of('minecraft:cobblestone').when((c) => c.randomChance(0.5)))
     e.addEntityLootModifier('minecraft:silverfish').addLoot(LootEntry.of('kubejs:stone_essence').when((c) => c.randomChance(0.4)))
+    e.addEntityLootModifier('minecraft:silverfish').matchMainHand('occultism:butcher_knife').addLoot(LootEntry.of('occultism:tallow').when((c) => c.randomChance(0.45)))
+    e.addBlockLootModifier('occultism:iesnium_ore').removeLoot(Ingredient.all)
+    e.addBlockLootModifier('occultism:iesnium_ore').matchMainHand('occultism:infused_pickaxe').addLoot('occultism:raw_iesnium')
     e.addBlockLootModifier('kubejs:chaos_corundum_ore')
+        .removeLoot('kubejs:chaos_corundum_ore')
         .addLoot(LootEntry.of('gtceu:metal_corundum_dust').when((c) => c.randomChance(0.35)))
         .addLoot(LootEntry.of('gtceu:wood_corundum_dust').when((c) => c.randomChance(0.35)))
         .addLoot(LootEntry.of('gtceu:water_corundum_dust').when((c) => c.randomChance(0.35)))

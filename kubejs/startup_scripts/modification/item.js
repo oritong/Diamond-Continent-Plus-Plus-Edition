@@ -11,4 +11,7 @@ ItemEvents.modification(e => {
     e.modify("create:super_glue", modification => {
         modification.setMaxDamage(325)
     })
+    e.modify("botania:glass_pickaxe", modification => {
+        modification.setMaxDamage(1296)
+    })
 })

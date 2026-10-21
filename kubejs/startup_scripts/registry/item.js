@@ -83,6 +83,7 @@ StartupEvents.registry('item', e => {
     e.create('stone_essence')
     e.create('empty_pellet')
     e.create('soul_dust')
+    e.create('magical_gold_ingot').tag('forge:ingots/magical_gold').tag('forge:ingots')
 })
 
 FunctionalStorageJSEvents.register(e => {
@@ -146,8 +147,8 @@ GTCEuStartupEvents.registry('gtceu:material', e => {
     e.create('aluminum_sulfate').dust().color(0xf2f2f2).components("2x aluminium", "3x sulfur", "12x oxygen")
     e.create('alum').gem().color(0xe8f4ff).components("1x potassium", "1x aluminium", "2x sulfur", "24x hydrogen", "20x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
     e.create('metal_corundum').gem().color(0xfed83d)
-    e.create('wood_corundum').gem().color(0x5e7c16)
-    e.create('water_corundum').gem().color(0x3c44aa)
+    e.create('wood_corundum').gem().color(0x80c71f)
+    e.create('water_corundum').gem().color(0x3ab3da)
     e.create('fire_corundum').gem().color(0xb02e26)
     e.create('earth_corundum').gem().color(0x835432)
     e.create('alumina_ceramic').ingot().color(0xffffff).iconSet(GTMaterialIconSet.BRIGHT).flags(GTMaterialFlags.GENERATE_PLATE).flags(GENERATE_RAW_CERAMIC_BLOCK)
@@ -249,6 +250,8 @@ GTCEuStartupEvents.registry('gtceu:material', e => {
     e.create('pig_iron').ingot().color(0xff69b4).iconSet(GTMaterialIconSet.METALLIC).formula('MaFe??', false)
     e.create('livingrock').dust().color(0xf7f4ec)
     e.create('magical_gold').ingot().color(0xffd700).iconSet(GTMaterialIconSet.METALLIC).formula('MaAu??', false)
+    e.create('sunshine_compound').ingot().liquid().color(0xffd700).iconSet(GTMaterialIconSet.METALLIC).blastTemp(3000, 'HIGH', GTValues.VA[GTValues.EV], 40 * 20).formula('ThirdSun', false)
+    e.create('infinite').dust().color(0x000000).secondaryColor(0x808080).formula('/*∞*/', false)
     e.create('fv_low_carbon_nuclear_grade_structural_alloy').ingot().liquid().color(0x7b8588).iconSet(GTMaterialIconSet.METALLIC).components("1x iron", "18x chromium", "10x nickel", "3x molybdenum", "2x tungsten").flags(GTMaterialFlags.GENERATE_PLATE, GTMaterialFlags.GENERATE_DENSE).blastTemp(4235, 'HIGH', 1900, 960)
     e.create("fall_king").ingot().fluid().blastTemp(5400, "high", 30720, 365 * 20).components("1x helium", "1x lithium", "1x cobalt", "1x platinum", "1x erbium").color(0xffcf6b).iconSet(GTMaterialIconSet.BRIGHT)
 })

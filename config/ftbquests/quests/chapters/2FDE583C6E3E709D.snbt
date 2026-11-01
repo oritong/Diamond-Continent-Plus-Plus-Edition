@@ -1,0 +1,238 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2FDE583C6E3E709D"
+	group: ""
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "ftblibrary:icons/money_bag"
+		}
+	}
+	id: "2FDE583C6E3E709D"
+	order_index: 6
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			description: [
+				"烧到宇宙的尽头"
+				"究极无敌耐烧王"
+			]
+			icon: "avaritia:star_fuel"
+			id: "59C1FAF44E5F89D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "enabled"
+				id: "64E75ACA5931D560"
+				item: "avaritia:star_fuel"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "价格：$8"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "5CC58421FB43EA9B"
+				item: "rainrot:data_pearl"
+				type: "item"
+			}]
+			title: "恒星燃料"
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			can_repeat: true
+			description: [
+				""
+				"给你前期的抽屉增大可存储数量"
+			]
+			icon: "kubejs:aluminium_upgrade"
+			id: "3C519C7CBFF2963F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "enabled"
+				id: "5FC687F0C3B113BC"
+				item: "kubejs:aluminium_upgrade"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "价格：$12"
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "0FD34D4FF0F505DF"
+				item: "rainrot:data_pearl"
+				type: "item"
+			}]
+			title: "铝升级"
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			can_repeat: true
+			description: [
+				""
+				"给你前期慢到极点还没有过滤的管道加点料"
+			]
+			icon: "pipez:advanced_upgrade"
+			id: "7C61DD6184C9C930"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "enabled"
+				id: "2F335DF1C467D21A"
+				item: "pipez:advanced_upgrade"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "价格：$16"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "07B42EB5B162F6BF"
+				item: "rainrot:data_pearl"
+				type: "item"
+			}]
+			title: "高级管道升级"
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5ED94F26402E7983"]
+			description: [
+				"我不知道您是怎么了，为什么会缺mana"
+				"投入有魔力的魔力池得到一些mana"
+			]
+			icon: "botania:black_lotus"
+			id: "7BC7121D85483B95"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "enabled"
+				id: "33304771454DC656"
+				item: "botania:black_lotus"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "价格：$6"
+			tasks: [{
+				consume_items: true
+				count: 6L
+				id: "5F9CBA498F1327F6"
+				item: "rainrot:data_pearl"
+				type: "item"
+			}]
+			title: "黑莲花"
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			can_repeat: true
+			description: ["以旧换新"]
+			icon: {
+				Count: 1
+				id: "gtceu:polybenzimidazole_mallet"
+				tag: {
+					Damage: 0
+					DisallowContainerItem: 0b
+					GT.Behaviours: { }
+					GT.Tool: {
+						DefaultEnchantments: [ ]
+						Enchantability: 10
+						MaxDamage: 1023
+					}
+					HideFlags: 2
+				}
+			}
+			id: "28B14E8566EA7FAA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "enabled"
+				id: "29ADC37632CBF031"
+				item: {
+					Count: 1
+					id: "gtceu:polybenzimidazole_mallet"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							Enchantability: 10
+							MaxDamage: 1023
+						}
+						HideFlags: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "价格：$18"
+			tasks: [
+				{
+					consume_items: true
+					count: 18L
+					id: "107AB420C73241A7"
+					item: "rainrot:data_pearl"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "10C2A2AD3A4C1C04"
+					item: {
+						Count: 1
+						id: "ftbfiltersystem:smart_filter"
+						tag: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(gtceu:tools/crafting_mallets)"
+						}
+					}
+					title: "Any #gtceu:tools/crafting_mallets"
+					type: "item"
+				}
+			]
+			title: "换一把更耐用的软锤"
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			can_repeat: false
+			description: ["只要在你的背包或是饰品栏就能增加时间，拿着它右键机器就能加快机器的运作速度"]
+			icon: {
+				Count: 1
+				id: "tiab:time_in_a_bottle"
+				tag: { }
+			}
+			icon_scale: 1.2d
+			id: "0C30CE78FBFCF84B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "enabled"
+				id: "10BBBD625637EF70"
+				item: {
+					Count: 1
+					id: "tiab:time_in_a_bottle"
+					tag: { }
+				}
+				team_reward: true
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "价格：$128"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "01DB2620CDA3768A"
+				item: "rainrot:data_pearl"
+				type: "item"
+			}]
+			title: "神器：时间之瓶（不可重复兑换）"
+			x: -5.5d
+			y: -2.5d
+		}
+	]
+	title: "商店"
+}

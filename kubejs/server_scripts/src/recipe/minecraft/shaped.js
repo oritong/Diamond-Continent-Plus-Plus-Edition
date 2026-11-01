@@ -268,7 +268,7 @@ ServerEvents.recipes(e => {
         'EFE'
     ], {
         A: 'gtceu:wrought_iron_bolt',
-        B: 'gtceu:lv_electric_motor',
+        B: 'ulvcovm:ulv_electric_motor',
         C: 'minecraft:furnace',
         D: 'kubejs:machine_core_1',
         E: 'gtceu:steel_plate',
@@ -280,7 +280,7 @@ ServerEvents.recipes(e => {
         'AEA'
     ], {
         A: 'gtceu:wrought_iron_plate',
-        B: 'gtceu:lv_electric_motor',
+        B: 'ulvcovm:ulv_electric_motor',
         C: 'minecraft:bucket',
         D: 'kubejs:machine_core_1',
         E: 'minecraft:smooth_stone'
@@ -328,8 +328,8 @@ ServerEvents.recipes(e => {
         'EFE'
     ], {
         A: 'gtceu:steel_plate',
-        B: 'gtceu:lv_electric_pump',
-        C: 'gtceu:lv_conveyor_module',
+        B: 'ulvcovm:ulv_electric_pump',
+        C: 'ulvcovm:ulv_conveyor_module',
         D: 'kubejs:machine_core_1',
         E: 'gtceu:tin_single_cable',
         F: 'minecraft:smooth_stone'
@@ -515,7 +515,7 @@ ServerEvents.recipes(e => {
         'BCB',
         'BDB'
     ], {
-        A: 'gtceu:cupronickel_foil',
+        A: 'gtceu:cupronickel_coil_block',
         B: 'gtceu:caminite_brick_plate',
         C: 'embers:mechanical_core',
         D: 'embers:mini_boiler'
@@ -546,7 +546,7 @@ ServerEvents.recipes(e => {
         B: 'gtceu:double_steel_plate',
         C: 'kubejs:machine_core_1',
         D: 'gtceu:tin_single_cable',
-        E: '#forge:tools/wrenches'
+        E: '#gtceu:tools/crafting_wrenches'
     })
     e.shaped('gtceu:cleanroom', [
         'AAA',
@@ -1850,7 +1850,7 @@ ServerEvents.recipes(e => {
         A: 'gtceu:wrought_iron_plate',
         B: 'gtceu:wood_drum',
         C: 'gtceu:small_bronze_gear',
-        D: '#forge:tools/wrenches',
+        D: '#gtceu:tools/crafting_wrenches',
         E: '#gtceu:tools/crafting_hammers'
     })
     e.shaped('8x tconstruct:pattern', [
@@ -2460,5 +2460,182 @@ ServerEvents.recipes(e => {
         A: 'gtceu:stone_rod',
         B: 'minecraft:paper',
         C: 'minecraft:slime_ball'
+    })
+    e.shaped('superflatcore:steel_component_assembly_line', [
+        'ABA',
+        'CDC',
+        'EFE'
+    ], {
+        A: 'gtceu:lv_robot_arm',
+        B: 'gtnn:lv_wrap_circuit',
+        C: 'gtceu:double_invar_plate',
+        D: 'gtceu:lv_machine_hull',
+        E: 'gtceu:lv_conveyor_module',
+        F: 'gtceu:lv_electric_pump'
+    })
+    e.shaped('embers:tinker_lens', [
+        'ABC',
+        'DEB',
+        'ABF'
+    ], {
+        A: 'gtceu:wrought_iron_screw',
+        B: 'gtceu:lead_rod',
+        C: '#gtceu:tools/crafting_hammers',
+        D: 'gtceu:long_wrought_iron_rod',
+        E: '#forge:glass_panes/colorless',
+        F: '#gtceu:tools/crafting_screwdrivers'
+    })
+    e.shaped('toolbelt:belt', [
+        ' A ',
+        'ABA',
+        'CAC'
+    ], {
+        A: 'gtceu:long_annealed_copper_rod',
+        B: '#gtceu:tools/crafting_hammers',
+        C: 'toolbelt:pouch'
+    })
+    e.shaped('toolbelt:pouch', [
+        'ABA',
+        'CCB',
+        'ABA'
+    ], {
+        A: 'gtceu:steel_bolt',
+        B: 'gtceu:double_dawnstone_plate',
+        C: 'gtceu:gold_bolt'
+    })
+    e.shaped('ulvcovm:ulv_conveyor_module', [
+        'A A',
+        'BCB',
+        'A A'
+    ], {
+        A: 'gtceu:lead_single_cable',
+        B: 'ulvcovm:ulv_electric_motor',
+        C: 'create:belt_connector'
+    })
+    e.shaped('ulvcovm:ulv_electric_motor', [
+        'ABC',
+        'BDB',
+        'CBA'
+    ], {
+        A: 'gtceu:lead_double_wire',
+        B: 'gtceu:tin_single_wire',
+        C: 'gtceu:copper_rod',
+        D: 'gtceu:magnetic_iron_rod'
+    })
+    e.shaped('superflatcore:large_coke_oven', [
+        'ABA',
+        'BCB',
+        'ABA'
+    ], {
+        A: 'gtceu:long_invar_rod',
+        B: 'gtceu:double_steel_plate',
+        C: 'gtceu:coke_oven'
+    })
+    e.shaped('minecraft:blast_furnace', [
+        'AAA',
+        'ABA',
+        'CCC'
+    ], {
+        A: 'gtceu:steel_plate',
+        B: 'minecraft:furnace',
+        C: 'minecraft:smooth_stone'
+    })
+    e.shaped('buildinggadgets2:template_manager', [
+        'ABC',
+        'DEF',
+        'DED'
+    ], {
+        A: 'gtceu:lv_emitter',
+        B: '#gtceu:circuits/lv',
+        C: 'gtceu:lv_sensor',
+        D: 'mekanism:ingot_steel',
+        E: 'minecraft:iron_trapdoor',
+        F: 'gtceu:computer_monitor_cover'
+    })
+    e.shaped('buildinggadgets2:gadget_building', [
+        'ABA',
+        'CDE',
+        'AFA'
+    ], {
+        A: 'gtceu:double_wrought_iron_plate',
+        B: 'gtceu:computer_monitor_cover',
+        C: 'gtceu:diamond_gear',
+        D: '#gtceu:circuits/lv',
+        E: 'embers:caminite_button',
+        F: 'gtceu:lv_power_unit'
+    })
+    e.shaped('buildinggadgets2:gadget_exchanging', [
+        'ABA',
+        'CDE',
+        'AFA'
+    ], {
+        A: 'gtceu:double_wrought_iron_plate',
+        B: 'gtceu:computer_monitor_cover',
+        C: 'gtceu:diamond_grinding_head',
+        D: '#gtceu:circuits/lv',
+        E: 'embers:caminite_button',
+        F: 'gtceu:lv_power_unit'
+    })
+    e.shaped('buildinggadgets2:gadget_copy_paste', [
+        'ABA',
+        'CDE',
+        'AFA'
+    ], {
+        A: 'gtceu:double_wrought_iron_plate',
+        B: 'gtceu:computer_monitor_cover',
+        C: 'gtceu:data_stick',
+        D: '#gtceu:circuits/lv',
+        E: 'embers:caminite_button',
+        F: 'gtceu:lv_power_unit'
+    })
+    e.shaped('buildinggadgets2:gadget_destruction', [
+        'ABA',
+        'CDE',
+        'AFA'
+    ], {
+        A: 'gtceu:double_wrought_iron_plate',
+        B: 'gtceu:computer_monitor_cover',
+        C: 'gtceu:diamond_drill_head',
+        D: '#gtceu:circuits/lv',
+        E: 'embers:caminite_button',
+        F: 'gtceu:lv_power_unit'
+    })
+    e.shaped('create_hypertube:hypertube_funnel', [
+        ' A ',
+        ' B ',
+        ' C '
+    ], {
+        A: 'gtceu:brass_plate',
+        B: 'create_hypertube:hypertube',
+        C: 'gtceu:rubber_plate'
+    })
+    e.shaped('create_hypertube:hypertube_funnel', [
+        ' A ',
+        ' B ',
+        ' C '
+    ], {
+        A: 'gtceu:brass_plate',
+        B: 'create_hypertube:hypertube',
+        C: 'gtceu:styrene_butadiene_rubber_plate'
+    })
+    e.shaped('create_hypertube:hypertube_funnel', [
+        ' A ',
+        ' B ',
+        ' C '
+    ], {
+        A: 'gtceu:brass_plate',
+        B: 'create_hypertube:hypertube',
+        C: 'gtceu:styrene_butadiene_rubber_plate'
+    })
+    e.shaped('mekanism:electrolytic_core', [
+        'ABA',
+        'CBC',
+        'DED'
+    ], {
+        A: 'gtceu:glass_tube',
+        B: 'gtceu:double_steel_plate',
+        C: 'gtceu:graphite_dust',
+        D: 'gtceu:fine_copper_wire',
+        E: 'gtceu:red_alloy_rod'
     })
 })

@@ -1,0 +1,1073 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hv"
+	group: "1118A4C838238AC3"
+	icon: "kubejs:general_circuit_hv"
+	id: "6621DD66CF9AD1E5"
+	images: [{
+		click: "quest_enhance:text_v2:17:minecraft:default大型机器"
+		height: 1.82d
+		image: ""
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 5.6d
+		x: 27.0d
+		y: -6.5d
+	}]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0AB658BB37CE8852"]
+			icon: "gtceu:polytetrafluoroethylene_bucket"
+			id: "0013270E60571D70"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "23FD4B3BCD80DC97"
+				type: "checkmark"
+			}]
+			title: "液态聚四氟乙烯"
+			x: 14.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0013270E60571D70"]
+			id: "4C88BBF7878ECF12"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3D79ECF32C3A42C7"
+				item: "gtceu:large_chemical_reactor"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0AB658BB37CE8852"]
+			description: [
+				"ae2其余物品配方将在之后进行一次大幅重新修订"
+				"忘说了，本包AE无限频道"
+			]
+			icon: "ae2:singularity"
+			id: "107EAEEE788AF74B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "388632272CBEB21E"
+					item: "ae2:drive"
+					type: "item"
+				}
+				{
+					id: "10D94AD404354EE4"
+					item: "ae2:crafting_terminal"
+					type: "item"
+				}
+				{
+					id: "6D1C5DB0D7E6B9DA"
+					item: "ae2:pattern_encoding_terminal"
+					type: "item"
+				}
+				{
+					id: "5EAF0ADF414C1169"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+				{
+					id: "37CDAB66E3FE06E4"
+					item: "ae2:pattern_provider"
+					type: "item"
+				}
+				{
+					id: "4693596BA70C4025"
+					item: "ae2:molecular_assembler"
+					type: "item"
+				}
+				{
+					id: "17C07F0DD5678228"
+					item: "ae2:item_cell_housing"
+					type: "item"
+				}
+				{
+					id: "55B41E88ADF98AE9"
+					item: "ae2:fluid_cell_housing"
+					type: "item"
+				}
+			]
+			title: "AE2"
+			x: 14.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4C88BBF7878ECF12"]
+			id: "38F5E377925716F6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2AA5E5A13A1D2469"
+				item: "gtnn:exxonmobil_chemical_plant"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			hide_dependency_lines: true
+			id: "40010973EDAC92F9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "19A9023164B84007"
+				item: "gtceu:pyrolyse_oven"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"38F5E377925716F6"
+				"40010973EDAC92F9"
+				"6BEFCF0AB1EF0DE1"
+			]
+			description: ["它将会在EV后大量使用"]
+			icon: "gtceu:ethyl_cyanoacrylate_bucket"
+			id: "55759F7501B98E22"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0F6CBDF960C15963"
+				type: "checkmark"
+			}]
+			title: "α-氰基丙烯酸乙酯"
+			x: 16.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["55759F7501B98E22"]
+			id: "0AA8CD77C1AB2C4F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "22CB19304494DE8F"
+				item: "gtceu:auto_maintenance_hatch"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0AB658BB37CE8852"]
+			id: "6BEFCF0AB1EF0DE1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "19832504849DF4BE"
+				item: "gtceu:distillation_tower"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0AB658BB37CE8852"]
+			id: "4C470DB6628E9043"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "06497271AC07F1F9"
+				item: "gtceu:cracker"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0AB658BB37CE8852"]
+			description: [
+				"这里是魔法线！"
+				"想我了吗？"
+				"余烬炼金台如是说"
+			]
+			id: "212DB96CD57E4788"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "20FB65FFEA720A04"
+				item: "ae2:not_so_mysterious_cube"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"107EAEEE788AF74B"
+				"012BAB48DF58C558"
+			]
+			description: [
+				"老大你怎么在魔法线里"
+				"不过后面LuV出了聚变也是能完成的"
+			]
+			id: "2FE5EBFC1A6F6522"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "070684942A2A4B0C"
+				item: {
+					Count: 1
+					id: "expatternprovider:infinity_cell"
+					tag: {
+						record: {
+							"#c": "ae2:f"
+							id: "minecraft:water"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["212DB96CD57E4788"]
+			id: "012BAB48DF58C558"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "628891973F022D31"
+				item: "superflatcore:super_infinite_water_cover"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["776033E7A78A3217"]
+			description: [
+				"以防你不知道通过机器外壳可以传电"
+				""
+				"{image:quest_enhance:textures/ftb/clipboard_1785982262092.png width:199 height:93 align:center fit:true}"
+			]
+			id: "7D7F11A4AB3D66EE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "MassacrE II 3rc4224M"
+			tasks: [{
+				id: "52B0AC7F81855663"
+				item: "industrialforegoing:mob_slaughter_factory"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7D7F11A4AB3D66EE"]
+			icon: "gtceu:pink_glimmer_bucket"
+			id: "1259F05598926219"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1C420E0D91DA0663"
+				type: "checkmark"
+			}]
+			title: "粉红微光"
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1259F05598926219"
+				"140E6453D0046FA6"
+			]
+			id: "0FB10F9F9C1EF093"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6DFA4FF543CBAAB4"
+				item: "gtceu:rutile_dust"
+				type: "item"
+			}]
+			x: 17.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"601A9625B6574272"
+				"0FB10F9F9C1EF093"
+			]
+			id: "28EC9866F65A5C41"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "55C2E2112CC501D4"
+				item: "gtceu:titanium_ingot"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["491B5FE70B7F892F"]
+			id: "601A9625B6574272"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "34D39FBD84F57440"
+				item: "gtceu:vacuum_freezer"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EAC3EB0280AB24F"]
+			hide_dependency_lines: true
+			id: "491B5FE70B7F892F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5928FA06AF8DD213"
+				item: "gtceu:micro_processor_computer"
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["601A9625B6574272"]
+			id: "21DD16F616F8E3D8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0D4AFB95D0356F48"
+				item: "gtceu:nichrome_coil_block"
+				type: "item"
+			}]
+			x: 20.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"212DB96CD57E4788"
+				"5D89CF1D29BBBAA7"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"当你合成了第一个，你就可以在组装机快速复制了"
+				"不过，你可以在IV做了镧系处理后获得它"
+			]
+			icon: {
+				Count: 1
+				id: "entangled:block"
+				tag: { }
+			}
+			id: "7BC2CF6D9DC69C94"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "70CE8F4CF66D2345"
+					item: {
+						Count: 1
+						id: "entangled:block"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "34EFD7E038C47B33"
+					item: "entangled:item"
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0AB658BB37CE8852"]
+			description: [
+				"你终于获得了超强的虚空矿机"
+				"这里还有虚空矿机的升级版——定向虚空矿机，它能挖到虚空矿机挖不到的一些矿物"
+			]
+			id: "47557042D9E07961"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "05C6FEB893E18263"
+				item: "gtnn:homemade_bedrock_ore_machine"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["47557042D9E07961"]
+			description: [
+				"定向虚空矿机可以快速开采你指定的矿物或流体，但是它需要消耗对应的宝石浆液与钻井液"
+				"请注意：它在流程上是必须的"
+				""
+			]
+			hide_dependent_lines: true
+			id: "0FE94778F3C9A0BC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "017950D9B27C2E2C"
+				item: "gtceu:directional_void_miner"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"21DD16F616F8E3D8"
+				"28EC9866F65A5C41"
+			]
+			description: [""]
+			id: "1652AD2D0A4C04A0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "315D11C9F803A050"
+				item: "gtceu:titanium_nitride_ceramic_plate"
+				type: "item"
+			}]
+			x: 20.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1652AD2D0A4C04A0"
+				"16068A541924F309"
+			]
+			id: "36B47A0460B23945"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "49BF7CACBEBAD7A1"
+				item: "gtceu:hv_energy_input_hatch"
+				type: "item"
+			}]
+			x: 22.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["491B5FE70B7F892F"]
+			id: "51EBCC28E908B06F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "20FCFFFCB6F7307F"
+				item: "gtceu:micro_processor_mainframe"
+				type: "item"
+			}]
+			x: 19.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0AB658BB37CE8852"]
+			id: "737250D0DBC8B535"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "50ED1C5EB870568D"
+				item: "minecraft:blaze_powder"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"737250D0DBC8B535"
+				"3A86A081D7F0D645"
+			]
+			description: ["恭喜，在这个任务点亮之后，你解锁了多方块专用的无线电仓室"]
+			id: "0173FC868285B307"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "69E5391E3E16DA94"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			x: 19.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0AB658BB37CE8852"]
+			id: "3A86A081D7F0D645"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "74783738CDBF4BFD"
+				item: "gtceu:hv_chemical_bath"
+				type: "item"
+			}]
+			x: 19.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3A86A081D7F0D645"]
+			id: "3BC4BD5AD2370156"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "41C21C21E5752589"
+				item: "gtceu:orange_glass_lens"
+				type: "item"
+			}]
+			x: 20.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3BC4BD5AD2370156"]
+			id: "6CC27CC4B10E9336"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0147142D7E53DC38"
+				item: "gtceu:lpic_wafer"
+				type: "item"
+			}]
+			x: 22.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6CC27CC4B10E9336"
+				"659DA1F5572B9728"
+			]
+			id: "16068A541924F309"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "07416EC711BC2FC6"
+				item: "gtceu:lpic_chip"
+				type: "item"
+			}]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0AB658BB37CE8852"]
+			hide_dependency_lines: true
+			id: "659DA1F5572B9728"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "291D797407307376"
+				item: "gtceu:hv_cutter"
+				type: "item"
+			}]
+			x: 20.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["36B47A0460B23945"]
+			description: ["从现在开始，你可以制作大型机器了，可喜可贺，可喜可贺"]
+			id: "1A244E61C382C390"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5D4A9686DCA2B98A"
+				item: "gtceu:beryllium_copper_ingot"
+				type: "item"
+			}]
+			x: 24.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A244E61C382C390"]
+			description: ["恭喜你，员工，你即将达到EV，接下来的任务将会变得比较简略，只介绍流程中比较有用的东西"]
+			id: "063FD60FD3B0E34D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7415226AF78C34DF"
+				item: "kubejs:machine_core_3"
+				type: "item"
+			}]
+			x: 27.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["51ABE2B35BB0F02A"]
+			description: ["而另一种，就是通过便携传送器，直接选定传送目标并传送"]
+			id: "46D2C4821B19BD62"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "40B9223EB03D7626"
+				item: "mekanism:portable_teleporter"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 20.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0173FC868285B307"]
+			description: [
+				"将传送机如此摆放，并通电，就可以制作传送门"
+				"{image:quest_enhance:textures/ftb/clipboard_1788058346221.png width:199 height:96 align:center fit:true}"
+				"它有两种用法，第一种是为两个传送机连上相同的频率，就可以传送到对方的位置"
+			]
+			icon: "mekanism:teleporter"
+			id: "51ABE2B35BB0F02A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "30303A259A2A3EE5"
+					item: "mekanism:teleporter"
+					type: "item"
+				}
+				{
+					id: "06D48F4273AF73C0"
+					item: "mekanism:teleporter_frame"
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0173FC868285B307"]
+			id: "67F7313F0F3B2383"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "19AADEB821A60EC5"
+				item: "sfm:cable"
+				type: "item"
+			}]
+			x: 20.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["67F7313F0F3B2383"]
+			id: "4391D56AFCC8F76B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "61380059EF746D51"
+				item: "sfm:manager"
+				type: "item"
+			}]
+			x: 22.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3A86A081D7F0D645"]
+			id: "78E37B173F124C9F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "247076EF8BCEDD26"
+				item: "industrialforegoing:pink_slime_ingot"
+				type: "item"
+			}]
+			x: 22.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"78E37B173F124C9F"
+				"0173FC868285B307"
+			]
+			id: "0A5F155793BE9E9E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "00D31315B1775D87"
+				item: {
+					Count: 1
+					id: "shrink:shrinking_device"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 22.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"0173FC868285B307"
+				"590F1A18F70CD87B"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"我为员工的工作而兴奋"
+				"中分刘海与量子发旋"
+				"看见那台机器输入堵塞"
+				"感觉装上扳手就能修复"
+				"这不得赶紧跑赶紧跑"
+				"Power Power 电网马上崩溃了"
+				"在小型实验室面前"
+				"脱下防护服进行检修"
+				"『什——么？』"
+				"A.我"
+				"Viva（万岁）不是失败！"
+				"只是产能不尽如人意！"
+				"嗯、低效主义者"
+				"想要飞！想要飞！想要飞！"
+				"polyester聚合 不行吗？"
+				"用信用点购买爱情"
+				"用纳米材料交换未来"
+				"对不起了"
+			]
+			id: "2766BE64FA02A3E5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "科技线和魔法线都能做"
+			tasks: [{
+				id: "3D1083453522F822"
+				item: "angelring:angel_ring"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 20.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["063FD60FD3B0E34D"]
+			hide_dependent_lines: true
+			id: "599B2079CB71CC31"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "53C87B2FE2EE50F3"
+				item: "kubejs:multi_functional_casing"
+				type: "item"
+			}]
+			x: 27.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "70D1643DD46E7BB1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "25DA478CF444B60C"
+				item: "gtceu:large_maceration_tower"
+				type: "item"
+			}]
+			x: 26.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "0D3216D7CACAA038"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4C281ABC54778C98"
+				item: "gtceu:large_chemical_bath"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "196D09F471F8FFBC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "74C40D1F018082B4"
+				item: "gtceu:large_centrifuge"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "347015C9CA72698E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "68F362D4433E1164"
+				item: "gtceu:large_mixer"
+				type: "item"
+			}]
+			x: 29.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "2483049DBF90D892"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "68706B8FBBEC16A0"
+				item: "gtceu:large_electrolyzer"
+				type: "item"
+			}]
+			x: 26.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "21BE8DD89064B141"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A384728C4841F29"
+				item: "gtceu:large_electromagnet"
+				type: "item"
+			}]
+			x: 28.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			description: ["但请注意，此机器在EV获得钨钢后才可使用"]
+			id: "50E285378D9DE64E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "71D231D5AC892B2C"
+				item: "gtceu:large_packer"
+				type: "item"
+			}]
+			x: 27.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "47DEA1F437E31AF6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0B99ABD8118DB397"
+				item: "gtceu:large_assembler"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "6D01EBDD7437E964"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "30879507FF91767A"
+				item: "gtceu:large_circuit_assembler"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "1D9373A1D480A26C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "22D70F71E6C387E3"
+				item: "gtceu:large_arc_smelter"
+				type: "item"
+			}]
+			x: 26.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "05EE665E2433FCC2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0DDFA7F3B38C57DF"
+				item: "gtceu:large_engraving_laser"
+				type: "item"
+			}]
+			x: 28.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "2629817AF4760957"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5173FDE4032254E5"
+				item: "gtceu:large_sifting_funnel"
+				type: "item"
+			}]
+			x: 29.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "6C2F09A18A2B1F75"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "113F4B9B85E60004"
+				item: "gtceu:large_autoclave"
+				type: "item"
+			}]
+			x: 26.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "1FD4AFAA3DD721B3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3A1730E9FF65AF3C"
+				item: "gtceu:large_material_press"
+				type: "item"
+			}]
+			x: 27.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "3EDED41D144A4415"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "08219E9FF907CE3F"
+				item: "gtceu:large_brewer"
+				type: "item"
+			}]
+			x: 28.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "422F931DDD1D72DC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "719F78DE76A4E864"
+				item: "gtceu:large_cutter"
+				type: "item"
+			}]
+			x: 29.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "7C9E1520A99C0A5C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7703C716287D219E"
+				item: "gtceu:large_distillery"
+				type: "item"
+			}]
+			x: 25.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "66F46FA533BA2A3A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01D442CD4C073DB4"
+				item: "gtceu:large_distillery"
+				type: "item"
+			}]
+			x: 29.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "56115114B3EA7910"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A1978FF35013A17"
+				item: "gtceu:large_extractor"
+				type: "item"
+			}]
+			x: 29.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "2C47182003C4850C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "71303E51BB88C2D0"
+				item: "gtceu:large_extruder"
+				type: "item"
+			}]
+			x: 28.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "5CD60F84FB7C9EB3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2A40F1A1742681A6"
+				item: "gtceu:large_solidifier"
+				type: "item"
+			}]
+			x: 26.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "01B9459663647A98"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0F14C30C66BDE360"
+				item: "gtceu:large_wiremill"
+				type: "item"
+			}]
+			x: 28.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "2031CC13B1AB43D5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3D5895FFAF126CC9"
+				item: "gtnn:large_dehydrator"
+				type: "item"
+			}]
+			x: 27.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["063FD60FD3B0E34D"]
+			id: "34AF0DC553FADADB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0FD828151C73ACCA"
+				item: "gtceu:cleaning_maintenance_hatch"
+				type: "item"
+			}]
+			x: 27.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			id: "2395296EE8FBCFCB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "55C281DB2E275AAC"
+				item: "industrial_platform:industrial_platform"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "1982CC5156BE84AE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "15CFF22179BE69A9"
+				item: "gtceu:large_metallurgic_infuser"
+				type: "item"
+			}]
+			x: 27.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["599B2079CB71CC31"]
+			id: "2CD1A66995AB7365"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5732115CE91A33A0"
+				item: "gtceu:large_rock_breaker"
+				type: "item"
+			}]
+			x: 27.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0173FC868285B307"]
+			description: ["将拥有药水效果的药水过滤卡插入到灌注塔中并启用，你就能一直持续得到相应的BUFF……"]
+			id: "0865F53DE2DEEC4F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "654D9B475F399124"
+				item: "pylons:infusion_pylon"
+				type: "item"
+			}]
+			x: 22.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1A244E61C382C390"]
+			id: "6F647B47E03F7DFE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "519C9E8ACF01D266"
+				item: {
+					Count: 1
+					id: "create:extendo_grip"
+					tag: {
+						Damage: 0
+						Unbreakable: 1
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 24.5d
+			y: 3.0d
+		}
+	]
+	title: "&6HV&r 我并没有蒸馏你的产线"
+}

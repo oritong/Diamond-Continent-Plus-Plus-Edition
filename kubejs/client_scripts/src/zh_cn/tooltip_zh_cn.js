@@ -2,7 +2,7 @@ ItemEvents.tooltip(e => {
 })
 //格式[物品, tooltip]
 let tooltip_zh_cn = [
-    ['kubejs:stone_hammer', '脆弱到不能用来合成机器，只能在工作台里敲碎一些方块'],
+    ['kubejs:stone_hammer', '过于粗糙，无法用来合成其它东西，只能用来在工作台敲碎方块'],
     ['mekanism:basic_control_circuit', '§aULV等级'],
     ['kubejs:general_circuit_ulv', 'ULV等级'],
     ['mekanism:advanced_control_circuit', '§cLV级电路'],
@@ -51,7 +51,8 @@ let tooltip_zh_cn = [
     ['superflatcore:mana_oppressor', '当此机器处于魔力灌注模式时\n机器正中央最底部的方块决定灌注配方\n具体使用方块可以在EMI的输入物品下方催化剂槽查看\n \n此模式下，机器无法使用并行仓\n并行上限固定为2147483647\n————————————————\n当此机器处于魔力压迫模式时\n机器正中央最底部的方块固定为魔力销毁器\n \n此模式下，机器可以通过并行控制仓让机器同时处理多个相同配方\n————————————————\n该机器使用魔力输入仓输入魔力\n可用配方类型：魔力灌注，魔力压迫'],
     ['superflatcore:structure_detect', '对着空气潜行右键，可以切换线缆伪装板的开启关闭状态'],
     ['minecart:diamond_ore', '这是一个虚假的钻石矿石，但是，为什么？'],
-    ['superflatcore:large_coke_oven', '最大并行数固定为32\n可用配方类型：焦炉']
+    ['superflatcore:large_coke_oven', '最大并行数固定为32\n可用配方类型：焦炉'],
+    ['superflatcore:steel_component_assembly_line', '§7很抱歉，它并不能节省你的材料……§r\n耗时倍数：2\n可组装的最大部件等级取决于消声仓等级\n消声仓为满时机器停机\n仅允许有且仅有§6一个§r能源仓\n最大并行数固定为32\n可用配方类型：原始部件装配线']
 ]
 let color_tooltip_zh_cn = [
     ['avaritia:infinity_elytra', '"圣城！请带着无翼的我们乘风而起吧！"'],
@@ -61,7 +62,8 @@ let color_tooltip_zh_cn = [
     ['kubejs:periodicium_ingot', '一即为全，全即为一。'],
     ['kubejs:abyssal_alloy_ingot', '从那片猩红的世界归来！']
 ]
-let color_tooltip_added = [,
+let color_tooltip_added = [
+    'superflatcore:steel_component_assembly_line',
     'superflatcore:large_coke_oven',
     'superflatcore:structure_detect',
     'superflatcore:mana_oppressor',

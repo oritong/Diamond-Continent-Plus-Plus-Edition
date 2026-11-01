@@ -2,8 +2,8 @@
 #过渡参数（客户端）：存档 = 饱和度，读档 = 模糊。
 #Transition settings (client): save = saturation, restore = blur.
 [transition]
-	#淡入时长（秒），两种过渡共用。
-	#Fade-in duration in seconds, shared by both transitions.
+	#淡入时长（秒），所有过渡共用。
+	#Fade-in duration in seconds, shared by every transition.
 	#Range: 0.01 ~ 5.0
 	fadeInSeconds = 0.22
 	#存档过渡的淡出时长（秒）。
@@ -26,6 +26,10 @@
 	#Cap in ticks to wait for chunks after a restore.
 	#Range: 0 ~ 200
 	restoreSettleTicks = 10
+	#死亡回溯过渡的淡出时长（秒）：那圈视野红边消失得有多快。
+	#Fade-out duration in seconds for the death-rollback transition.
+	#Range: 0.01 ~ 5.0
+	deathFadeOutSeconds = 0.6
 
 #时间树界面的记忆。
 #Time-tree UI memory.

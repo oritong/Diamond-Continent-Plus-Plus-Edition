@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "czpmr"
+	group: "1118A4C838238AC3"
+	icon: "kubejs:general_circuit_zpm"
+	id: "3EA96A4AB4BD8FFE"
+	order_index: 7
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [ ]
+	title: "&cZPM&r 超维度等任务章节"
+}

@@ -1,6 +1,7 @@
 [
     {
         "matchItems": [
+            "cable_facades:facade_wrench",
             "pipez:wrench",
             "pipez:gas_pipe",
             "mekanism:block_salt",

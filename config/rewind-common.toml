@@ -23,6 +23,12 @@
 	#Rollback cooldown in seconds, 0 = off.
 	#Range: 0 ~ 3600
 	cooldownSeconds = 0
+	#死亡后自动回溯到时间线上最近的那个节点。
+	#Roll back to the nearest node on the timeline after death.
+	rollbackOnDeath = false
+	#原地回滚：世界不关、不重登，直接在活着的服务器里倒回去。模组数据看起来没回滚就关掉它。
+	#In-place rollback: rewind without closing the world. Turn off when mod data seems not to roll back.
+	inPlaceRollback = true
 
 #槽位布局。
 #Slot layout.

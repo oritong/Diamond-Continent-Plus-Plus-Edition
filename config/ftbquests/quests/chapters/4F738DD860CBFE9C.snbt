@@ -8,7 +8,7 @@
 	images: [
 		{
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default一即为全"
-			height: 4.0d
+			height: 1.0d
 			image: ""
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
@@ -18,7 +18,7 @@
 		}
 		{
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default全即为一"
-			height: 4.0d
+			height: 1.0d
 			image: ""
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
@@ -1043,10 +1043,12 @@
 			size: 8.0d
 			tasks: [{
 				consume_items: true
+				count: 64L
 				id: "0B6076EDC1E0F3CC"
 				item: "kubejs:periodicium_ingot"
 				type: "item"
 			}]
+			title: "你不再是菜鸟了！"
 			x: -1.0d
 			y: -5.0d
 		}

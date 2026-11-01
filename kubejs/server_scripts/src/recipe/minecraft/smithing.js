@@ -53,6 +53,7 @@ ServerEvents.recipes(e => {
     e.recipes.minecraft.smithing_transform('create:mechanical_harvester', 'gtceu:wrought_iron_buzz_saw_blade', 'create:andesite_casing', 'gtceu:wrought_iron_buzz_saw_blade')
     e.recipes.minecraft.smithing_transform('angelring:angel_ring', 'tconstruct:silky_cloth', 'gtceu:electrum_ring', 'botania:tornado_rod')
     e.recipes.minecraft.smithing_transform('occultism:divination_rod', 'occultism:otherstone_frame', 'gtceu:copper_rod', 'tconstruct:amethyst_bronze_ingot')
+    e.recipes.minecraft.smithing_transform('gtceu:wrought_iron_crowbar', 'gtceu:wrought_iron_rod', 'gtceu:long_wrought_iron_rod', 'gtceu:stone_rod')
 })
 
 ServerEvents.recipes(e => {

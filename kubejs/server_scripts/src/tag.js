@@ -35,6 +35,7 @@ ServerEvents.tags('item', e => {
     e.add('forge:ingots/infused_alloy', 'mekanism:alloy_infused')
     e.add('forge:ingots/atomic_alloy', 'mekanism:alloy_atomic')
     e.add('forge:ingots/reinforced_alloy', 'mekanism:alloy_reinforced')
+    e.remove('gtceu:tools/crafting_wrenches', 'cable_facades:facade_wrench')
 })
 ServerEvents.tags('block', e => {
     wrench_pickup.forEach(a => {

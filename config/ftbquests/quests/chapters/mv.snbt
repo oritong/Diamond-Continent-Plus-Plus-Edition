@@ -1,0 +1,608 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mv"
+	group: "1118A4C838238AC3"
+	icon: "kubejs:general_circuit_mv"
+	id: "61D4B971AB409DB1"
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			hide_dependent_lines: true
+			id: "628F9AEA4BC1BBA9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "710156813CD9E165"
+				item: "gtceu:cleanroom"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			description: [
+				"通过钻石浸出液，你可以获得钒、磷、锰等其他元素"
+				"你问钻石浸出液的矿从哪来？"
+				"请去看粗钻石块的配方"
+			]
+			id: "4991F65AE3B05137"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2068D47564249526"
+				item: "gtceu:mv_cutter"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"17D8F5C49FD1F716"
+				"4991F65AE3B05137"
+			]
+			hide_dependent_lines: true
+			id: "716C059B55D6CC86"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "35C3EEDA776F6D2B"
+				item: "gtceu:silicon_wafer"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			hide_dependency_lines: true
+			id: "5F50163EE5184245"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "127AB0B8BCA92A1F"
+				item: "gtceu:mv_lathe"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4730981E347672EC"]
+			id: "635DF0E3D4D53F46"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2C8503D658448AF7"
+				item: "gtceu:mv_laser_engraver"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["4CB53324615C5A43"]
+			id: "4730981E347672EC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "723A41B842D6124B"
+				item: "gtceu:mv_emitter"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"6A826C7DF898C487"
+				"635DF0E3D4D53F46"
+				"716C059B55D6CC86"
+				"628F9AEA4BC1BBA9"
+			]
+			id: "26B96B08F23D6879"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5FEB5E116662D193"
+				item: "gtceu:ulpic_wafer"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["26B96B08F23D6879"]
+			id: "1569BBAFD4FE4560"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "02A8F7137B7636A0"
+				item: "gtceu:ulpic_chip"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5F50163EE5184245"]
+			id: "6A826C7DF898C487"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1D6C16BD05DDC8CC"
+				item: "gtceu:sapphire_lens"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"114040F075845B2A"
+				"1569BBAFD4FE4560"
+			]
+			id: "31C6A78070C42C1F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "10F859144BCC5A08"
+				item: "gtceu:mv_energy_input_hatch"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"03AC8E2375D7EBBC"
+				"3473E60E02BE60C8"
+			]
+			id: "114040F075845B2A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "79BEC01CA0A1A106"
+				item: "gtceu:alumina_ceramic_block"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C2E66D757D1E68F"]
+			id: "03AC8E2375D7EBBC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "78DC3A952321CD04"
+				item: "gtceu:kanthal_coil_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			id: "5C2E66D757D1E68F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "43EA364C2AE5AE9C"
+				item: "gtceu:mv_chemical_bath"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5AACF159669755B3"
+				"03AC8E2375D7EBBC"
+				"3473E60E02BE60C8"
+			]
+			description: [
+				"一直筛选你的石英粉就有概率获得赛特斯石英粉"
+				"哦对了，你最好从一开始就开始筛"
+			]
+			id: "3B6B305584EE346F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "70B7D7A4AB72B13F"
+				item: "ae2:quartz_fiber"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3B6B305584EE346F"]
+			id: "5C73633BF1891BC6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2F36071CD70DE488"
+				item: "ae2:fluix_glass_cable"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C73633BF1891BC6"]
+			id: "7B7308D10C02709D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7B0AA6F266D11E4F"
+				item: "ae2:energy_acceptor"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C73633BF1891BC6"]
+			description: [""]
+			id: "134C9323847EE0ED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5F2D706B4ACA1CEA"
+				item: "ae2:annihilation_plane"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5C73633BF1891BC6"]
+			description: ["如果你没有做LV的魔法线，你只能先做HV搅拌机和土制虚空矿机以制作LV力场发生器了"]
+			id: "617BD1B231291FC5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6C964819832D8D54"
+				item: "ae2:storage_bus"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"617BD1B231291FC5"
+				"134C9323847EE0ED"
+				"7B7308D10C02709D"
+			]
+			description: [
+				"当你将破坏面板在世界顶点使其对着宇宙，那么它就可以从宇宙中获取到陨石粉"
+				""
+				"{image:quest_enhance:textures/ftb/clipboard_1785898010267.png width:199 height:79 align:center fit:true}"
+			]
+			id: "776033E7A78A3217"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "天空粉"
+			tasks: [{
+				id: "65C253F6104B70EB"
+				item: "ae2:sky_dust"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1DD02FAA0FE60E2E"]
+			id: "5AACF159669755B3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "31A88AFA6F81E1B5"
+				item: "mekanism:dust_quartz"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			id: "1DD02FAA0FE60E2E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "57B638EA5656A72C"
+				item: "gtceu:mv_centrifuge"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["31C6A78070C42C1F"]
+			id: "6CC1902CC17749CC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "086CCEFCD7615C8E"
+				item: "gtceu:stainless_steel_ingot"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6CC1902CC17749CC"]
+			id: "0AB658BB37CE8852"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "07C22B706D43DF63"
+				item: "gtceu:hv_machine_hull"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["222DE3F2DA123486"]
+			description: [
+				"化工合成胶水是一件非常耗力气的活"
+				"橡胶树被遗弃的世界就像这样非常的难玩"
+				"{image:quest_enhance:textures/ftb/clipboard_1784355381903.png width:400 height:140 align:center fit:true}"
+				"虽然你能用甲苯和胶乳快速制作，但那也是HV的事情了"
+				""
+				"不过，你还可以通过离心从魔法线得到的异界树直接获得胶水"
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:glue_bucket"
+			id: "3473E60E02BE60C8"
+			min_width: 400
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "10117932EADABEF2"
+				type: "checkmark"
+			}]
+			title: "胶水"
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5ED94F26402E7983"]
+			description: ["既然现在没有激光蚀刻机，你也只能做魔力钻石获取MV的发射器了……"]
+			id: "4CB53324615C5A43"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "149611BF1391FC20"
+				item: "botania:mana_diamond"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["094FE4A5EB340B2F"]
+			hide_dependency_lines: true
+			id: "17D8F5C49FD1F716"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5549FAF42C132CA6"
+				item: "gtceu:silicon_boule"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"716C059B55D6CC86"
+				"5478D91050E32859"
+				"635DF0E3D4D53F46"
+				"628F9AEA4BC1BBA9"
+			]
+			id: "111D96A7D3EFD813"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4A1853DC911C594E"
+				item: "gtceu:cpu_wafer"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"716C059B55D6CC86"
+				"3CC2B3F7F6DD7E34"
+				"635DF0E3D4D53F46"
+				"628F9AEA4BC1BBA9"
+			]
+			id: "15352D358B718BEB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "24DBE73DEC8EF275"
+				item: "gtceu:ram_wafer"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"716C059B55D6CC86"
+				"4F841AADE1A00093"
+				"635DF0E3D4D53F46"
+				"628F9AEA4BC1BBA9"
+			]
+			id: "48E35D44FCC79D11"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4DF1F78D4F6901C8"
+				item: "gtceu:ilc_wafer"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5F50163EE5184245"]
+			id: "5478D91050E32859"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7708F493C4248C41"
+				item: "gtceu:diamond_lens"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5F50163EE5184245"]
+			id: "3CC2B3F7F6DD7E34"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "452D22FD7E428CB9"
+				item: "gtceu:emerald_lens"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5F50163EE5184245"]
+			id: "4F841AADE1A00093"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1D704FA7621CE175"
+				item: "gtceu:ruby_lens"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["111D96A7D3EFD813"]
+			id: "644375CED9EE5555"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6007892316D9A9A8"
+				item: "gtceu:cpu_chip"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["15352D358B718BEB"]
+			id: "1C0774522CEC2E56"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0766B2B83F919A29"
+				item: "gtceu:ram_chip"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["48E35D44FCC79D11"]
+			id: "07716153A03B7022"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "74FD290DA00A9699"
+				item: "gtceu:ilc_chip"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"07716153A03B7022"
+				"1C0774522CEC2E56"
+				"5307043E55C8536F"
+			]
+			id: "67DFF2295F70A596"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5C82F21EB0153FAE"
+				item: "gtceu:advanced_integrated_circuit"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1C949F143B38B9CB"]
+			id: "5307043E55C8536F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3D7142F61DFD2FED"
+				item: "gtceu:transistor"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["03AC8E2375D7EBBC"]
+			id: "1C949F143B38B9CB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4707CA5CD601CF33"
+				item: "gtceu:silicon_ingot"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67DFF2295F70A596"]
+			id: "4EAC3EB0280AB24F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "02B76E6A66FA57A3"
+				item: "gtceu:mv_circuit_assembler"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"4EAC3EB0280AB24F"
+				"644375CED9EE5555"
+			]
+			id: "3A9BD475630ADA02"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "17D4789DD5677223"
+				item: "mekanism:elite_control_circuit"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["67DFF2295F70A596"]
+			id: "4B7A99E57F5F5621"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "132A5D3077875953"
+				item: "superflatcore:basic_air_intake_cover"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3473E60E02BE60C8"]
+			id: "273F0D0F9FBF6DC6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0ADFBDC52067E98B"
+				item: "gtceu:lv_dual_input_hatch"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B7308D10C02709D"]
+			id: "2AEC86DE3F47F93E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7D0379AA46FB178A"
+				item: "ae2:crystal_resonance_generator"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+	]
+	title: "&bMV&r 蓝色妖姬和他的切尔西"
+}

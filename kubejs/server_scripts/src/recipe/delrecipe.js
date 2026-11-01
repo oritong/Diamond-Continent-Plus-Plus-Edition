@@ -6,11 +6,6 @@ ServerEvents.recipes(e => {
     banlists.forEach(Lists => {
         e.remove({ id: Lists })
     })
-    ban_gt_tools.forEach(a => {
-        ban_gt_materials.forEach(b => {
-            e.remove({ id: `gtceu:shaped/${a}_${b}` })
-        })
-    })
     e.remove({ type: 'gtceu:primitive_blast_furnace' })
     e.remove({ not: { id: 'mekanism:metallurgic_infusing/alloy/infused' }, output: 'mekanism:alloy_infused' })
     e.remove({ type: 'createaddition:rolling' })
@@ -245,7 +240,6 @@ let banthings = [
     "botania:rune_earth",
     "botania:rune_summer",
     "botania:rune_air",
-    'gtceu:mv_energy_input_hatch',
     "gtceu:hv_machine_hull",
     'industrialforegoing:pink_slime_ingot',
     'shrink:shrinking_device',
@@ -260,7 +254,6 @@ let banthings = [
     "sfm:tunnelled_cable",
     "sfm:tunnelled_fancy_cable",
     'sfm:network_tool',
-    'gtceu:hv_energy_input_hatch',
     "curvy_pipes:redstone_cable",
     "functionalstorage:oak_1",
     "functionalstorage:oak_2",
@@ -378,8 +371,6 @@ let banthings = [
     'create:extendo_grip',
     'gtceu:qbit_cpu_chip',
     'gtceu:fiber_reinforced_printed_circuit_board',
-    'gtceu:iv_energy_input_hatch',
-    'gtceu:ev_energy_input_hatch',
     'entangled:item',
     'gtceu:data_access_hatch',
     "minecraft:lever",
@@ -467,7 +458,15 @@ let banthings = [
     "gtnn:lv_neutron_accelerator",
     "gtnn:mv_neutron_accelerator",
     "gtnn:hv_neutron_accelerator",
-    "gtnn:ev_neutron_accelerator"
+    "gtnn:ev_neutron_accelerator",
+    'minecraft:blast_furnace',
+    "buildinggadgets2:template_manager",
+    "buildinggadgets2:gadget_building",
+    "buildinggadgets2:gadget_exchanging",
+    "buildinggadgets2:gadget_copy_paste",
+    "buildinggadgets2:gadget_cut_paste",
+    "buildinggadgets2:gadget_destruction",
+    'create_hypertube:hypertube_funnel'
 ]
 let banlists = [
     'minecraft:crafting_table',
@@ -769,35 +768,20 @@ let banlists = [
     'botania:petal_apothecary/rannuncarpus',
     'botania:lens_normal',
     'industrialforegoing:iron_gear',
-    'gtceu:smelting/sticky_resin_from_slime'
-]
-let ban_gt_tools = [
-    'pickaxe',
-    'mortar',
-    'hammer',
-    'knife',
-    'screwdriver',
-    'file',
-    'saw',
-    'shovel',
-    'wire_cutter',
-    'wrench',
-    'spade',
-    'mining_hammer',
-    'axe',
-    'scythe',
-    'hoe',
-    'butchery_knife',
-    'sword'
-]
-let ban_gt_materials = [
-    'wrought_iron',
-    'bronze',
-    'rose_gold',
-    'flint',
-    'iron',
-    'diamond',
-    'steel'
+    'gtceu:smelting/sticky_resin_from_slime',
+    'embers:tinker_lens',
+    'embers:iron_plate_hammering',
+    'embers:copper_plate_hammering',
+    'embers:lead_plate_hammering',
+    'embers:silver_plate_hammering',
+    'embers:dawnstone_plate_hammering',
+    'gtceu:assembler/electric_motor_lv_iron',
+    'gtceu:shaped/electric_motor_lv_iron',
+    'gtnn:component_assembly_line/electric_motor_lv_iron',
+    'toolbelt:belt',
+    'toolbelt:pouch',
+    'ulvcovm:shaped/ulv_electric_conveyor',
+    'ulvcovm:shaped/ulv_electric_motor'
 ]
 /*
 // 物品过滤器例子 + 配方移除例子

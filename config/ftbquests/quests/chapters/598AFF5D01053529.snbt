@@ -3,18 +3,39 @@
 	default_quest_shape: ""
 	filename: "598AFF5D01053529"
 	group: "1118A4C838238AC3"
-	icon: "oritong:diamond_upgrade_smithing_template"
+	icon: "kubejs:general_circuit_ulv"
 	id: "148D027119BA7339"
-	images: [{
-		click: "quest_enhance:text_v3:1.0:17:minecraft:default这里应该有一个AI生成的玛门图片"
-		height: 0.8d
-		image: ""
-		quest_enhance_exclude_from_box_selection: false
-		rotation: 0.0d
-		width: 7.0d
-		x: 1.0d
-		y: 14.0d
-	}]
+	images: [
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:default这里应该有一个AI生成的玛门图片"
+			height: 0.8d
+			image: ""
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 7.0d
+			x: 1.0d
+			y: 14.0d
+		}
+		{
+			height: 2.5d
+			image: "ironfurnaces:block/million_furnace_front"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.5d
+			x: 11.3d
+			y: -4.1d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:default熔炉升级"
+			height: 1.0d
+			image: ""
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.0d
+			x: 11.25d
+			y: -5.5d
+		}
+	]
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [
@@ -43,6 +64,151 @@
 			reveal_on_hover: 0b
 			source: "q:131b7946472c9b2d"
 		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:6406fd3815e516bd"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:7ca46aa30826d8e2"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:bdf7cafa30c8625"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:41db3559e16c803b"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:624a3de4951878dc"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:7b974af4bbd29c1a"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:11136a5854bc375d"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:44120efe92736c4"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:4cd99c62e50a160d"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:65a1d327c480c448"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:33d34164f48e5654"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:462db71bd135aeae"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:5a3300015c343812"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:7ed39b32cfb9f219"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:584e176acf331a60"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:65ee00cc9fd7d7d9"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:2d33115f397e2142"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:7ef708bdfb69e67b"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:4bae1cc894d68ad3"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:1a888fe9d2fd317c"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:38f7d47532c410b5"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:421d25dafa6ab153"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:7ad58a693bd554ca"
+		}
+		{
+			dependency: "q:5ed754b9534df786"
+			reveal_on_hover: 0b
+			source: "q:46e71370743d1b30"
+		}
+		{
+			dependency: "q:4453f5b69b50fd31"
+			reveal_on_hover: 0b
+			source: "q:738778006c4e1aed"
+		}
+		{
+			dependency: "q:21b11dc27061d7f1"
+			reveal_on_hover: 0b
+			source: "q:1430d30721142483"
+		}
+		{
+			dependency: "q:45fe9e31f64400ec"
+			reveal_on_hover: 0b
+			source: "q:5ecee7574e367c9e"
+		}
+		{
+			dependency: "q:7ecd6fa66cd6dc49"
+			reveal_on_hover: 0b
+			source: "q:702fd68e8c291ea3"
+		}
+		{
+			dependency: "q:382132ab2d2e8a1d"
+			reveal_on_hover: 0b
+			source: "q:25fd150829b37b1c"
+		}
 	]
 	quest_links: [ ]
 	quests: [
@@ -56,11 +222,21 @@
 				""
 				"当你输入“中国人能飞”可以开启飞行，输入“曼巴out”会关闭飞行，HV末还可以做无消耗的天使指环"
 				""
-				"我的EMI为什么按R/U不生效/在按键绑定改完键位无效？"
-				"你可以在背包左下角的EMI按钮更改按键绑定！"
+				"我的EMI为什么在按键绑定改完键位无效？"
+				"你需要在背包左下角的EMI按钮更改按键绑定！"
+				""
+				"为什么这个按钮点下去完不成这个任务？"
+				"点击这个任务左上角的三角形来查看依赖项并把小贴士中的必须项读完！"
 			]
 			id: "2D5CD5EEA9A5F7D2"
+			min_width: 350
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CDEBD944C48F767"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "暂时未制作初始小屋，故直接发物资"
 			tasks: [{
 				id: "74AF671A2CECDA5F"
@@ -76,7 +252,7 @@
 				"将微光收集器放置在地底，然后挖开上方的方块，并且放一个太阳能板在顶端，可以缓慢的收集“微光”"
 				"请注意，它至少要在Y＜-12的地底才可以工作"
 				""
-				"{image:quest_enhance:textures/ftb/clipboard_1787068883938.png width:199 height:136 align:center fit:true}"
+				"{image:quest_enhance:textures/ftb/clipboard_1787068883938.png width:199 height:136 align:center}"
 				""
 				"请注意将机器的编程电路改为1，否则机器不会运行！"
 				""
@@ -84,21 +260,14 @@
 				"比如鼠标点击空桶，然后再点击多于1000mB微光的输出槽"
 			]
 			id: "4C1ABDA76D9BB434"
+			min_width: 300
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "6A4C1AF5F7D34213"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "0DC18F9F2F9BA248"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68F235E7EA6744BA"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "巨著"
 			tasks: [{
 				id: "21331EB7AB67FF6F"
@@ -117,20 +286,12 @@
 			]
 			id: "5ED754B9534DF786"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "7EF719461A31823C"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "1EC486C504C019C4"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56D51B4153147C2D"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "闪亮"
 			tasks: [{
 				id: "4590C4BF5C09B2C2"
@@ -141,24 +302,20 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["7EF708BDFB69E67B"]
+			dependencies: [
+				"7EF708BDFB69E67B"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["将钻石粉投入微光，一段时间会降级为另一种矿物，但是请注意这个石头是需要矿物锭转换的，这意味着你需要在其中一步把矿物粉烧成锭（例如金粉）"]
 			id: "1A888FE9D2FD317C"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "5FA8E396E8D2839F"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "31B0AE4CB77DDADF"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "133C72CAAAB49A37"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "并非石头"
 			tasks: [{
 				id: "680E5294A5101627"
@@ -176,20 +333,12 @@
 			]
 			id: "01552BF7F242DB97"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3E414BFC8B72139D"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "0A7123DB61A9CCE0"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3124DECADAABD842"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "那木头呢"
 			tasks: [{
 				id: "69D342741DF0AB8C"
@@ -211,44 +360,24 @@
 			}
 			id: "482089DD743119E4"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "600260243BDCB231"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "36B07D7A28D22E5D"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E87912501565F0F"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "石锤了，这包就是石"
-			tasks: [
-				{
-					id: "1F3DF00E83D43442"
-					item: {
-						Count: 1
-						id: "kubejs:stone_hammer"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "1F3DF00E83D43442"
+				item: {
+					Count: 1
+					id: "kubejs:stone_hammer"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-				{
-					id: "245ACF0883CB8E10"
-					item: "minecraft:gravel"
-					type: "item"
-				}
-				{
-					id: "20E2C2161771B4BB"
-					item: "minecraft:sand"
-					type: "item"
-				}
-			]
+				type: "item"
+			}]
 			x: -2.5d
 			y: 9.5d
 		}
@@ -263,20 +392,12 @@
 			icon: "tconstruct:seared_brick"
 			id: "68EEEBF4E34C20F9"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "59567370BE0CCCCD"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "4D1F09BE2ACB817B"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "347A5927E83362E2"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "黑哥们的语言是不通的"
 			tasks: [
 				{
@@ -306,20 +427,12 @@
 			icon: "tconstruct:seared_melter"
 			id: "4453F5B69B50FD31"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "630296229745705D"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "4C44D4CFB1E15242"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3EA747ECA954C652"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "再次见面"
 			tasks: [
 				{
@@ -360,20 +473,12 @@
 			]
 			id: "3AECA1B1629F7C53"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "77D77B3063982FA7"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "158C0EB0DA406BB4"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BFBEEF14F9DADB4"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "锻压成型"
 			tasks: [{
 				id: "2636241DAA65E2A2"
@@ -388,20 +493,12 @@
 			icon: "minecraft:smithing_table"
 			id: "5AA848F6A060E5B5"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "6D95878EE991256A"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "1678763CD909994E"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39DE3714187DEEFF"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "锻造台也来支持了"
 			tasks: [{
 				icon: "minecraft:smithing_table"
@@ -420,20 +517,12 @@
 			dependencies: ["638FF4C580D2E741"]
 			id: "1817C3BDC200DB0D"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "1EC40A68ABFFE5B3"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "2E26FDB6B654AA70"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30F174AE99FDFA34"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "吓哭了"
 			tasks: [{
 				id: "27C2FC8EF7C160E6"
@@ -473,20 +562,12 @@
 			icon: "embers:dawnstone_ingot"
 			id: "0D0627D6A552E6CA"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "5727B6976DEFBB5A"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "699878561503D599"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "458458EEF219BC89"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "余烬神力"
 			tasks: [
 				{
@@ -509,20 +590,12 @@
 			description: ["你可以把微光转化出来的石头丢进水里直接得到圆石了"]
 			id: "7ECD6FA66CD6DC49"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "51600606D4BAAF04"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "131ACCDB6BAFF440"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10A4D81A4E698512"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "为什么银鱼不会游泳"
 			tasks: [{
 				id: "2184ADDA1BCFF332"
@@ -537,20 +610,12 @@
 			description: ["让微光和水相撞，就能无限产出泥土"]
 			id: "74FA9A1CF834F4B4"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "2DBCB51A8D424C43"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "0BD9EA1D2F4748AF"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "76935E228E630829"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "生命之源"
 			tasks: [{
 				id: "46A3CEAF2B98DDDC"
@@ -563,25 +628,18 @@
 		{
 			dependencies: ["7ECD6FA66CD6DC49"]
 			description: [
-				"此操作会消耗水"
+				"将沙子扔到水里，一段时间后就会转成黏土块"
+				"黏土块直接挖掘就会得到黏土球"
 				"注意本包的无限水被ban了"
 			]
 			id: "0B5C35D8A2C98997"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "6DEE64BEF397B497"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "61C55E1EB32BA227"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E29ACCBD2DDB07D"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "黏黏"
 			tasks: [{
 				id: "3961CA0EC1041F29"
@@ -595,20 +653,12 @@
 			dependencies: ["74FA9A1CF834F4B4"]
 			id: "3EF4159CCA450D31"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "51DFB034E9F5054D"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "52B8A0CD693BA95D"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0330224C830A5FDB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "就是个看上去无法形容的宝石"
 			tasks: [{
 				id: "1151D76AAA7F9C77"
@@ -632,20 +682,12 @@
 			icon: "botania:apothecary_plains"
 			id: "151ED4915F391C5A"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3C4EE90E4AB2E579"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "1BD6FEC32E13BCFA"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "606E641C40DF5C64"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "植物魔法也来了"
 			tasks: [
 				{
@@ -685,15 +727,9 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "0304C9A0DBD3EC8F"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "0CA64FE1E019B3E5"
+					id: "1DEE5297466A0272"
 					table_id: 7726132512131049101L
-					type: "loot"
+					type: "random"
 				}
 			]
 			subtitle: "救命吧怎么有这么慢的玩意"
@@ -706,19 +742,22 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["1E626387A015A944"]
+			dependencies: [
+				"1E626387A015A944"
+				"21B11DC27061D7F1"
+			]
 			description: [
 				"请注意魔源石用的石头是用圆石烧成的石头，不是从微光转化出来的石头"
 				""
-				"你可以制作奥数基座来进行一个简单的小自动化"
-				"最好可以多做一些魔源罐来储存魔力，魔力永远不嫌多"
-				"当然如果你真的不缺魔力，你还可以做魔力发射器全部排进魔力销毁器就是了"
-				"如果你实在太非，岩浆块也可以被白雏菊转换成熔岩"
-				""
-				"{image:quest_enhance:textures/ftb/clipboard_1785747882092.png width:295 height:106 align:center fit:true}"
+				"火山魔源通道通过燃烧可燃物来产生魔源，它会自动将魔源输入到附近的有空余位置的魔力容器（例如魔源罐）"
+				"那么你猜猜你现在手里最多且燃烧时间最长的可燃物是什么东西（）"
+				"运行时，火山魔源通道有时会转化下方3x3大小的石头成岩浆块，然后将岩浆块转化为熔岩。"
+				"这一过程是随机的，你需要一直运行它。"
+				"火山魔源通道会从附近的地面上拾取可燃物自动运行，或是从附近的奥数基座上得到可燃物来自动运行。"
+				"奥数基座可以通过漏斗管道等手段自动交互。"
 			]
 			id: "1430D30721142483"
-			min_width: 300
+			min_width: 450
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
@@ -728,15 +767,9 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "0F3DA643E7857557"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "6AE456F23DF59E21"
+					id: "78363D604FC3560C"
 					table_id: 7726132512131049101L
-					type: "loot"
+					type: "random"
 				}
 			]
 			subtitle: "最吃运气的一集"
@@ -756,20 +789,13 @@
 			]
 			id: "6B2A65C9134A5496"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "2B6C341A7B03897B"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "262B986EE56361A3"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19C6A4BF896B26B0"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			subtitle: "其实这是农夫乐事"
 			tasks: [{
 				id: "398CA918D9324B74"
@@ -783,20 +809,13 @@
 			dependencies: ["6B2A65C9134A5496"]
 			id: "473A9FD14D54DD8E"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "1B7A23E5262DBA92"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "5F4DCFABE2CD1738"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D96476EDBC03C51"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			subtitle: "不能堆叠导致的"
 			tasks: [{
 				id: "633F2BF98E1951DD"
@@ -810,24 +829,17 @@
 			dependencies: ["45FE9E31F64400EC"]
 			description: [
 				"用玻璃粉在匠魂炉里燃烧成熔融玻璃"
+				"然后再把熔融玻璃导入铸造盆获得"
 				"请注意，有的配方并不认这种玻璃"
 			]
 			id: "13AE0F27C3C0D1CB"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "6447330492493F66"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "23F2D88C426E06E6"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6358307339489A1C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "！？透透？！"
 			tasks: [{
 				id: "4E49D2B6E1B8AC7A"
@@ -841,20 +853,12 @@
 			dependencies: ["334CAC6BB54ABE14"]
 			id: "17A077B2FB083A02"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "5FF484E6177E5235"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "4E21E2EB70DEA9F5"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "549B3670622C905B"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "可能有点用但是有用又不太可能"
 			tasks: [{
 				id: "0D1747398551A783"
@@ -884,20 +888,12 @@
 			description: ["还用教吗"]
 			id: "334CAC6BB54ABE14"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "375DC50A1C223EBF"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "7EDCB5F219F8DDD4"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BC33F464FA41533"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "钻石大陆"
 			tasks: [{
 				id: "709846C4F5A5B880"
@@ -910,27 +906,18 @@
 		{
 			dependencies: ["1430D30721142483"]
 			description: [
-				"在火山魔源通道下方3x3的位置放置石头，石头将会被逐渐转换为熔岩"
 				"你可以以超级快的速度大批量合成锻铁了"
 				"同时，你可以把熔岩放入焦黑燃料储罐中，代替焦黑加热器的位置，获得更高的温度和更快的融化速度"
 				"熔化炉改烧岩浆之后要敲掉重新放，不然钻石还没烧完温度不够"
 			]
 			id: "654865D093F1DA51"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "4CFD750C72A39585"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "57271AF0646851C7"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73D765C2D5472EAE"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3457E38F177AF3E9"
 				item: "minecraft:lava_bucket"
@@ -943,46 +930,30 @@
 			dependencies: ["654865D093F1DA51"]
 			id: "4AFD20CAADEE3792"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "2AE78970208AC1DE"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "08E79C7F52C149C6"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32E77A8695491792"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "509B2C5AC5989761"
 				item: "gtceu:caminite_brick_plate"
 				type: "item"
 			}]
 			x: 0.5d
-			y: 6.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5AA848F6A060E5B5"]
 			id: "6A8A2D30647ABF8D"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "1A5E68B3CF0A35FB"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "7F5D173BADE826D9"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F3662AC533C5350"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "用处不小"
 			tasks: [{
 				id: "3C5121091A545772"
@@ -999,20 +970,12 @@
 			icon: "tconstruct:crafting_station"
 			id: "6E83458C3C6BAFFA"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "0222A46CC222023F"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "24FB8E5A0AB1ED24"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59C5AEE112CBF9C1"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "好用的东西棒棒棒"
 			tasks: [{
 				icon: "tconstruct:crafting_station"
@@ -1033,20 +996,12 @@
 			icon: "tconstruct:blank_sand_cast"
 			id: "638FF4C580D2E741"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "436873C4310D36F1"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "77281DC529F51912"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "547FF1235C5930F7"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "你是风儿我是沙"
 			tasks: [{
 				id: "236741761E81D141"
@@ -1073,20 +1028,12 @@
 			]
 			id: "4EA7D9FAAE4EDAAA"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "4BDF7DDA4F547155"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "34956DDECBFA3CDF"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "53FBC3C63594B305"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "没有木龙头"
 			tasks: [{
 				id: "3CED09A3189CDAF6"
@@ -1098,8 +1045,15 @@
 		}
 		{
 			dependencies: ["4AFD20CAADEE3792"]
-			description: ["放在基岩上面，然后用自动化手段输入燃料，就能缓慢产出了"]
+			description: [
+				"古代法典是余烬的书，余烬是一个稍显麻烦的模组，请注意多读书"
+				""
+				"将开采机放在基岩上，并且通过自动化手段输入燃料（例如漏斗）"
+				"它就会自动运行并开采矿物"
+				"如果你目前没有抽出物品的方式，你只能通过挖掘机器获得里面开采出的物品"
+			]
 			id: "1CFE8FD7D2DBCEC8"
+			min_width: 300
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
@@ -1109,15 +1063,9 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "2B08219267B9970D"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "4545AEB2CCDBD18E"
+					id: "150E04A79AA250F5"
 					table_id: 7726132512131049101L
-					type: "loot"
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -1132,20 +1080,12 @@
 			dependencies: ["1CFE8FD7D2DBCEC8"]
 			id: "52F137AA64E26C0B"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "13DA2C4F70F97306"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "4A215A4D5486229C"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D8B36B2F1183CB0"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5A53E6EBAA70F159"
 				item: "embers:ember_grit"
@@ -1155,66 +1095,47 @@
 			y: 6.5d
 		}
 		{
-			dependencies: [
-				"52F137AA64E26C0B"
-				"4EA7D9FAAE4EDAAA"
-			]
+			dependencies: ["54F53677D45D52B3"]
 			description: ["恭喜你获得了ULV材料安山合金"]
 			id: "4C837B26E74C7DFE"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "1F90EF6A4367E6EA"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "0AE9B5C441465527"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "009EE52D5116AF74"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "680689865F9D2878"
 				item: "create:andesite_alloy"
 				type: "item"
 			}]
 			x: 5.0d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["4C837B26E74C7DFE"]
 			description: [
-				"焦炉是你在这个整合包中的第一个gt机器，你可以像这样对着焦炉仓进行自动化"
-				""
-				""
-				"{image:quest_enhance:textures/ftb/clipboard_1785748277128.png width:199 height:194 align:center fit:true}"
+				"焦炉是你在这个整合包中的第一个格雷机器"
+				"空手潜行右键机器主机可以在世界投影机器结构"
+				"你可以对着EMI中的机器按下查看用途按键来查看机器的多方块"
+				"多方块预览右侧的ALL按钮可以分层查看机器每一层如何摆放"
 			]
 			id: "5CB31ED76E42FD68"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "7E783BAF1732C23F"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "284319EB4E77E159"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75F1DA1940ABB291"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "130EEFEF0BB114F7"
 				item: "gtceu:coke_oven"
 				type: "item"
 			}]
 			x: 6.5d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["5CB31ED76E42FD68"]
@@ -1224,47 +1145,31 @@
 			]
 			id: "12AE30C87EA4B8F2"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3FEE2FB2E994C8C2"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "286AF767A45972D6"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "117D4CC148D3081B"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1FE03CADA4FBFDA0"
 				item: "gtceu:creosote_bucket"
 				type: "item"
 			}]
 			x: 8.0d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["0D0627D6A552E6CA"]
 			description: ["自带时运4，是你开荒的好帮手"]
 			id: "3F2A31F3F6DA345B"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "15DD2403BC7E7142"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "4CB2CE8560F61BE7"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27CE9025DFF4D0C7"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "我爱钻石"
 			tasks: [{
 				id: "49D5ADB211846FA0"
@@ -1284,27 +1189,19 @@
 			dependencies: ["12AE30C87EA4B8F2"]
 			id: "3CDD1DE6CCF285C8"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "6235B5085A0C7EA6"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "36AA13297F8E0774"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D5167A6D1E84740"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2D9968981FA40EDC"
 				item: "gtceu:treated_wood_planks"
 				type: "item"
 			}]
 			x: 9.5d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["3CDD1DE6CCF285C8"]
@@ -1315,47 +1212,33 @@
 			]
 			id: "2FB662AE56514A9D"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "19564B06B915BE3E"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "25B7AF32D4D3A247"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30C8D1E4D08EBFE0"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "1CD8A993620F77E8"
 				item: "gtceu:primitive_pump"
 				type: "item"
 			}]
 			x: 11.0d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["627C284467C75F1C"]
 			description: ["这个箱子很大，你最好忍一忍"]
 			id: "0A4D89A86F70EAB3"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "388AEC14834246AD"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "71149B957C80427D"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D649DA6CD1D1A52"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			subtitle: "其实还是太小了……"
 			tasks: [{
 				id: "213FE14C4346552F"
@@ -1370,80 +1253,56 @@
 			description: ["推荐你先去推一推左边的石磨"]
 			id: "4223BC7D96A2C1C4"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "5F7A5EBA30456828"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "59069D098FB5440E"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2ADAF8579635197A"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "547784F1E61A9DAC"
 				item: "kubejs:raw_compressed_fireclay"
 				type: "item"
 			}]
 			x: 9.5d
-			y: 6.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["4223BC7D96A2C1C4"]
 			description: ["此多方块无法进行自动化"]
 			id: "4FA61C3C2B8ECDFA"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "26910299F8B80206"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "426CBD7C0CC0F982"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "331111B32A7A2451"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "05576CC47EE9C99C"
 				item: "gtceu:primitive_blast_furnace"
 				type: "item"
 			}]
 			x: 9.5d
-			y: 8.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["4FA61C3C2B8ECDFA"]
 			id: "382132AB2D2E8A1D"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3AF09A3BF4F37532"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "4C3F8F49849AADA6"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31A3A9A9149A293C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2A817624B2EC7158"
 				item: "mekanism:ingot_steel"
 				type: "item"
 			}]
 			x: 9.5d
-			y: 9.5d
+			y: 11.0d
 		}
 		{
 			dependencies: [
@@ -1459,20 +1318,12 @@
 			icon: "industrialforegoing:latex_processing_unit"
 			id: "2C58A1837A9A596B"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "7CF52273DBAD1140"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "7A824622E02D436A"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33FF0344614B1EE4"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [
 				{
 					id: "7FBDF3F57C989B06"
@@ -1487,108 +1338,76 @@
 			]
 			title: "胶乳加工机"
 			x: 9.5d
-			y: 11.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["2C58A1837A9A596B"]
 			description: ["将刚刚获得的干橡胶放入熔炉中，你就可以获得3个橡胶片"]
 			id: "0CAE620D8CFD2817"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "41E07BAFC8CA66D5"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "681909A16F03FD82"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2408CCB0A35DE4A6"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "60B13E6B4EAFDE4F"
 				item: "gtceu:rubber_plate"
 				type: "item"
 			}]
 			x: 8.0d
-			y: 11.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["3CDD1DE6CCF285C8"]
 			description: ["当然，你还可以做大型水车获得更“大”的应力源"]
 			id: "0F2CF7390AF28D38"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "13ACD605019DFF4E"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "5A489196F99B042F"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15B29C1C8D030234"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "111BAFABA4881E62"
 				item: "create:water_wheel"
 				type: "item"
 			}]
 			x: 11.0d
-			y: 6.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["4C837B26E74C7DFE"]
 			description: ["不过，你真正需要的是旁边那个防腐木"]
 			id: "5251907332B31BA3"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "713AA4D18EDF2415"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "15BE793FB54A8551"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "54188961C69DE46B"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "46AD7E1888E940CD"
 				item: "create:andesite_casing"
 				type: "item"
 			}]
 			x: 5.0d
-			y: 6.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["0CAE620D8CFD2817"]
 			description: ["这台机器获得了更多强强的配方"]
 			id: "4CAA84E1223C06FD"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "0C439905AE8754F5"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "235DB9738E0289AE"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0312D41AE8FF43D5"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "为什么输入必须有流体"
 			tasks: [{
 				id: "7666DE4A2B424278"
@@ -1596,7 +1415,7 @@
 				type: "item"
 			}]
 			x: 6.5d
-			y: 11.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["382132AB2D2E8A1D"]
@@ -1606,27 +1425,20 @@
 			]
 			id: "0BB437256E857588"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "686497D9B213833B"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "0A9506D91E67DF3F"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E87765A30019B36"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "208E7EF10BE179B0"
 				item: "oritong:steel_upgrade_smithing_template"
 				type: "item"
 			}]
 			x: 11.0d
-			y: 9.5d
+			y: 11.0d
 		}
 		{
 			dependencies: [
@@ -1636,56 +1448,41 @@
 			description: ["它可以运行ULV等级的所有搅拌机配方"]
 			id: "0C520656B952357F"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "2084F89BDD8D2AC2"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "11A95BE9CC7467EB"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BAC486ED724D40C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2C8CE6C32D0F5029"
 				item: "create:mechanical_mixer"
 				type: "item"
 			}]
 			x: 3.5d
-			y: 8.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
 				"4CAA84E1223C06FD"
 				"4985DFB87A956313"
+				"5ECEE7574E367C9E"
 			]
 			id: "11953D71C5F7B830"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "12BCD8AF2F49CAB0"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "2B7AF5E7D22BE11B"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71853C321FF1C7AF"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "35C8D1FF1DADDB26"
 				item: "kubejs:raw_vacuum_tube"
 				type: "item"
 			}]
 			x: 5.0d
-			y: 11.0d
+			y: 12.5d
 		}
 		{
 			dependencies: [
@@ -1695,33 +1492,25 @@
 			description: ["搅拌机"]
 			id: "4985DFB87A956313"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "7BDB1A46E77B218A"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "778300E7FAAA39A9"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7DF6423DCCCAB0D1"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7BE58A2DCF6C6528"
 				item: "gtceu:red_alloy_dust"
 				type: "item"
 			}]
 			x: 3.5d
-			y: 9.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["11953D71C5F7B830"]
 			description: [
-				"恭喜你完成了第一章"
-				"接下来是第二章"
+				"恭喜你完成了模组大乱炖的ULV"
+				"接下来是更加恐怖的LV"
 				"这个东西给你，它可以给你喝很多好喝的汽水"
 				"如果你搞丢了它，你只能在MV把它重新制作回来了"
 				"它无法被挖掘掉落……但是挖掘底下的方块可以"
@@ -1736,47 +1525,40 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "624D8C3124543422"
+					id: "029CF63BF0D248FA"
 					table_id: 7726132512131049101L
 					type: "random"
 				}
 			]
 			shape: "gear"
 			size: 2.0d
+			subtitle: "不能用你的嘴抽真空"
 			tasks: [{
 				id: "1D06BF62FE08C13D"
 				item: "gtceu:vacuum_tube"
 				type: "item"
 			}]
 			x: 5.0d
-			y: 13.0d
+			y: 14.5d
 		}
 		{
 			dependencies: ["5251907332B31BA3"]
 			description: ["它可以运行ULV电压的锭变板配方"]
 			id: "4BF849A3456D7A9D"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "0286B3A6C84E085A"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "24800A1C8055D06B"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "676C2D5A6CB87655"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "75BD03A28837ACE8"
 				item: "create:mechanical_press"
 				type: "item"
 			}]
 			x: 6.5d
-			y: 6.5d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -1786,84 +1568,61 @@
 			description: ["它可以运行ULV电压的研磨机配方"]
 			id: "374F25AD8A9902B8"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "34D949D84B8760E3"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "5AB644928DECC011"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "403FB589062A4E2A"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7B08D97EE5DFA542"
 				item: "create:millstone"
 				type: "item"
 			}]
 			x: 5.0d
-			y: 8.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["374F25AD8A9902B8"]
 			description: ["用朱砂粉有概率磨出来"]
 			id: "40B3CE611BA52CAC"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "3453175D1E1A8099"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "24625D07DB639B8D"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41494C936FC77D40"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3D4D8D4CFC18EF95"
 				item: "minecraft:redstone"
 				type: "item"
 			}]
 			x: 5.0d
-			y: 9.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["1CFE8FD7D2DBCEC8"]
 			description: [
-				"可以作为插件扩展机器的接触面，像这样来自动化你的矿机"
-				""
-				"{image:quest_enhance:textures/ftb/clipboard_1785748128854.png width:199 height:183 align:center fit:true}"
+				"机械核心可以扩展机器的交互面，对着机械核心交互可以当做交互了该机械核心链接的机器的交互面"
+				"如你所见：这是一个最简单的使用例：从矿机中输出物品到箱子里"
+				"{image:quest_enhance:textures/ftb/clipboard_1793191885750.png width:199 height:90 align:center fit:true}"
 			]
 			id: "60F39C68B170BE7D"
+			min_width: 350
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "00EF81636D8D7F81"
-					table_id: 264598077089540674L
-					type: "loot"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "2517A8EFE230E511"
-					table_id: 7726132512131049101L
-					type: "loot"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A6C7FC63E6640E8"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "59CD0CF2FB54EDC1"
 				item: "embers:mechanical_core"
 				type: "item"
 			}]
-			x: 2.0d
+			x: 0.5d
 			y: 8.0d
 		}
 		{
@@ -1871,6 +1630,13 @@
 			description: ["在这个整合包里，&d支配之杖&r拥有&a森林法杖&r的所有功能，但请注意，现在切换模式只对着空气生效"]
 			id: "266B7EEAF680F8F6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A17E8BCE415A584"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "39024341F61FFA36"
 				item: {
@@ -1972,6 +1738,12 @@
 			]
 			id: "28664F60762A4178"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4BBA0FF2375331FD"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4E57F37A879E6CFB"
 				item: "gtceu:lazurite_dust"
@@ -1981,10 +1753,20 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["28664F60762A4178"]
+			dependencies: [
+				"28664F60762A4178"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["朱砂，旧时被看作是“贤者之石”的重要原料，如今工业上常用来取得汞，在生活方面上应用如血压计、温度计则被电子传感器逐渐取代。"]
 			id: "6406FD3815E516BD"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71756F7E12417C73"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7520EC99F9F6ADEC"
 				item: "gtceu:cinnabar_dust"
@@ -1994,10 +1776,20 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["6406FD3815E516BD"]
+			dependencies: [
+				"6406FD3815E516BD"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["金，具极佳延展性与抗蚀性，工业上常用来制取高纯导电浆料、半导体键合丝及继电器触点，亦用于航天器热控涂层和化学催化中的纳米金催化剂。"]
 			id: "0BDF7CAFA30C8625"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B0D9768576248FE"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3F814253DFCB4348"
 				item: "occultism:gold_dust"
@@ -2007,10 +1799,20 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["0BDF7CAFA30C8625"]
+			dependencies: [
+				"0BDF7CAFA30C8625"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["银，具最优导电导热性与延展性，工业上常用来制取导电银浆、电接触材料及银基焊料，亦用于航天器光学镜面涂层和医疗领域的银离子抗菌敷料。"]
 			id: "624A3DE4951878DC"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18EB092AB4675F5C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5047B3997CA7C1D0"
 				item: "gtceu:silver_dust"
@@ -2020,10 +1822,20 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["624A3DE4951878DC"]
+			dependencies: [
+				"624A3DE4951878DC"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["铁，具高强度和可磁化性，工业上主要用作结构钢材、合金添加及铸铁件生产，亦用于合成氨催化剂和磁性材料中的铁氧体。"]
 			id: "11136A5854BC375D"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70B23B592D076C2A"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2B1370675DA1F704"
 				item: "gtceu:iron_dust"
@@ -2033,10 +1845,20 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["11136A5854BC375D"]
+			dependencies: [
+				"11136A5854BC375D"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["铜，具优良导电导热性与耐蚀性，工业上常用来制取电线电缆、电气元件及热交换器管材，亦用于铜基合金、电镀工艺及甲醇合成催化剂。"]
 			id: "4CD99C62E50A160D"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E762C5E154E432F"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "03276446647B789D"
 				item: "gtceu:copper_dust"
@@ -2046,10 +1868,20 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["4CD99C62E50A160D"]
+			dependencies: [
+				"4CD99C62E50A160D"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["锡，具良好延展性、抗腐蚀性和低熔点，工业上常用来制取焊料、镀锡板及巴氏合金，亦用于生产锡化工产品与ITO靶材。"]
 			id: "33D34164F48E5654"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30F24AF95D595C21"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "009C13E4BC639B3A"
 				item: "gtceu:tin_dust"
@@ -2059,10 +1891,20 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["33D34164F48E5654"]
+			dependencies: [
+				"33D34164F48E5654"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["铅，具高密度、柔软性和耐蚀性，工业上常用来制取铅酸蓄电池、辐射屏蔽材料及电缆护套，亦用于合金添加和弹药生产。"]
 			id: "5A3300015C343812"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EADBB7E30BBAA37"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0CFF302476CC2BEB"
 				item: "gtceu:lead_dust"
@@ -2072,10 +1914,20 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["5A3300015C343812"]
+			dependencies: [
+				"5A3300015C343812"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["锌，具良好抗腐蚀性和两性化学活性，工业上常用来制取镀锌板、压铸合金及电池负极材料，亦用于生产氧化锌和锌盐。"]
 			id: "584E176ACF331A60"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F52231D006D2D48"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "18CE10F1B0A373F0"
 				item: "gtceu:zinc_dust"
@@ -2085,10 +1937,20 @@
 			y: 9.5d
 		}
 		{
-			dependencies: ["584E176ACF331A60"]
+			dependencies: [
+				"584E176ACF331A60"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["镍，具良好耐蚀性、韧性和可磁化性，工业上常用来制取不锈钢、镍基高温合金及电镀防护层，亦用于三元电池正极前驱体和加氢催化剂的制备。"]
 			id: "46E71370743D1B30"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1DAAF9DF1DBE146C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2671EF8CFBA774FC"
 				item: "gtceu:nickel_dust"
@@ -2098,10 +1960,20 @@
 			y: 11.0d
 		}
 		{
-			dependencies: ["46E71370743D1B30"]
+			dependencies: [
+				"46E71370743D1B30"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			description: ["石英岩，具高硬度、耐酸碱及高温稳定性，工业上常用来制取高纯石英砂、玻璃原料及冶金熔剂，亦用于耐火材料、硅砖和耐磨板材的生产。"]
 			id: "2D33115F397E2142"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "681997F5A4A277E2"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "52CD5BA3616C5FD5"
 				item: "gtceu:quartzite_dust"
@@ -2111,9 +1983,19 @@
 			y: 12.5d
 		}
 		{
-			dependencies: ["2D33115F397E2142"]
+			dependencies: [
+				"2D33115F397E2142"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			id: "4BAE1CC894D68AD3"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7BF6ACDD410CE7B5"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1FF1A9598022007A"
 				item: "gtceu:stone_dust"
@@ -2123,9 +2005,19 @@
 			y: 14.0d
 		}
 		{
-			dependencies: ["4BAE1CC894D68AD3"]
+			dependencies: [
+				"4BAE1CC894D68AD3"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			id: "38F7D47532C410B5"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67C3CCE5004F4185"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5CAE6E7ED9CABF01"
 				item: "mekanism:sawdust"
@@ -2138,6 +2030,12 @@
 			dependencies: ["4C1ABDA76D9BB434"]
 			id: "2165593F0142B150"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "322BF29450464183"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3C69E1B821ADCC44"
 				item: "gtceu:lazurite_gem"
@@ -2147,9 +2045,19 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["2165593F0142B150"]
+			dependencies: [
+				"2165593F0142B150"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			id: "7CA46AA30826D8E2"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7719A22EB903E11C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "163444A241708969"
 				item: "gtceu:cinnabar_gem"
@@ -2162,11 +2070,18 @@
 			dependencies: [
 				"0BDF7CAFA30C8625"
 				"7CA46AA30826D8E2"
+				"5ED754B9534DF786"
 			]
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成金锭来进行这一条线路的转化"]
 			id: "41DB3559E16C803B"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55DF33E644681DB4"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "01C171E76F608032"
 				item: "minecraft:gold_ingot"
@@ -2179,11 +2094,18 @@
 			dependencies: [
 				"624A3DE4951878DC"
 				"41DB3559E16C803B"
+				"5ED754B9534DF786"
 			]
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成银锭来进行这一条线路的转化"]
 			id: "7B974AF4BBD29C1A"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02D3DB469F4B7E30"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3BBCAF21BF5B0032"
 				item: "gtceu:silver_ingot"
@@ -2196,11 +2118,18 @@
 			dependencies: [
 				"11136A5854BC375D"
 				"7B974AF4BBD29C1A"
+				"5ED754B9534DF786"
 			]
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成铁锭来进行这一条线路的转化"]
 			id: "044120EFE92736C4"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E2195BC4B1E5F90"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2999286123D10D54"
 				item: "minecraft:iron_ingot"
@@ -2213,11 +2142,18 @@
 			dependencies: [
 				"4CD99C62E50A160D"
 				"044120EFE92736C4"
+				"5ED754B9534DF786"
 			]
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成铜锭来进行这一条线路的转化"]
 			id: "65A1D327C480C448"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1AE59E3F7185963E"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "20C20D7AA496C499"
 				item: "minecraft:copper_ingot"
@@ -2230,11 +2166,18 @@
 			dependencies: [
 				"33D34164F48E5654"
 				"65A1D327C480C448"
+				"5ED754B9534DF786"
 			]
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成锡锭来进行这一条线路的转化"]
 			id: "462DB71BD135AEAE"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00ABBE47868FB103"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6803BB5D5E792CDE"
 				item: "gtceu:tin_ingot"
@@ -2247,11 +2190,18 @@
 			dependencies: [
 				"5A3300015C343812"
 				"462DB71BD135AEAE"
+				"5ED754B9534DF786"
 			]
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成铅锭来进行这一条线路的转化"]
 			id: "7ED39B32CFB9F219"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33193274E7AA7E57"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "73BABF1C16A2CCCF"
 				item: "gtceu:lead_ingot"
@@ -2264,11 +2214,18 @@
 			dependencies: [
 				"584E176ACF331A60"
 				"7ED39B32CFB9F219"
+				"5ED754B9534DF786"
 			]
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成锌锭来进行这一条线路的转化"]
 			id: "65EE00CC9FD7D7D9"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14CB9ECF5D56767A"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1B78E7ABF6AFAE90"
 				item: "gtceu:zinc_ingot"
@@ -2281,11 +2238,18 @@
 			dependencies: [
 				"46E71370743D1B30"
 				"65EE00CC9FD7D7D9"
+				"5ED754B9534DF786"
 			]
 			dependency_requirement: "one_completed"
 			description: ["是的，你可以用熔炉烧成镍锭来进行这一条线路的转化"]
 			id: "7AD58A693BD554CA"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B32AAF15D22D8CF"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1AF16702877F83E4"
 				item: "gtceu:nickel_ingot"
@@ -2295,9 +2259,19 @@
 			y: 11.0d
 		}
 		{
-			dependencies: ["7AD58A693BD554CA"]
+			dependencies: [
+				"7AD58A693BD554CA"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			id: "7EF708BDFB69E67B"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39EBACFEBCD32F0E"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3579C81DB3068B67"
 				item: "gtceu:quartzite_gem"
@@ -2307,9 +2281,19 @@
 			y: 12.5d
 		}
 		{
-			dependencies: ["1A888FE9D2FD317C"]
+			dependencies: [
+				"1A888FE9D2FD317C"
+				"5ED754B9534DF786"
+			]
+			dependency_requirement: "one_completed"
 			id: "421D25DAFA6AB153"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6FBDE8AD2DC2BB89"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0C823D4279B1153F"
 				item: "kubejs:wood_ingot"
@@ -2328,6 +2312,12 @@
 			]
 			id: "40758DC488854E69"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50A6413418C7FA24"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0A038AA7F4DDF58D"
 				item: "minecraft:cobblestone"
@@ -2343,6 +2333,12 @@
 			]
 			id: "2517A690E04828D0"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E5BC175D137C1CB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2B7F0506A8B54671"
 				item: "minecraft:gravel"
@@ -2358,6 +2354,12 @@
 			]
 			id: "5F208AC5569891FA"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F80C5A7A2DE0894"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "22971B7289FE34A3"
 				item: "minecraft:sand"
@@ -2370,6 +2372,12 @@
 			dependencies: ["044120EFE92736C4"]
 			id: "118BB97FE9ED1992"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B50A5A28959D5F6"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "26C674A595DB88ED"
 				item: "minecraft:anvil"
@@ -2382,11 +2390,18 @@
 			dependencies: ["118BB97FE9ED1992"]
 			description: [
 				"将石英岩块掉落物用铁砧落下，就可以得到石英岩板了"
+				"当然，你一次最好多压几个……"
 				"{image:quest_enhance:textures/ftb/clipboard_1787924624342.png width:100 height:133 align:center}"
 				"{@pagebreak}"
 			]
 			id: "6D214B135D559FAE"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3082F5C133EB0EB4"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6C46EB9B20E95E99"
 				item: "gtceu:quartzite_plate"
@@ -2402,6 +2417,12 @@
 			]
 			id: "160CB0C1D3CE7053"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B33AD9D68E5348C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5009C6155287AB66"
 				item: "tconstruct:seared_ingot_gauge"
@@ -2414,6 +2435,12 @@
 			dependencies: ["17A077B2FB083A02"]
 			id: "45FE9E31F64400EC"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "661F9346C1FF0A87"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "16CC0C93FF84BBFA"
 				item: "gtceu:glass_dust"
@@ -2429,6 +2456,12 @@
 			]
 			id: "627C284467C75F1C"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "461FE1EDA276296A"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2F15C5657BD69540"
 				item: {
@@ -2458,6 +2491,12 @@
 			dependencies: ["334CAC6BB54ABE14"]
 			id: "6DB9F76FF9A75F0E"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09EF7975CE61AE74"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2B26325BF58DB0E8"
 				item: "minecraft:diamond_block"
@@ -2475,6 +2514,12 @@
 			]
 			id: "763B0D1E26284360"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2491FC3B83942BA4"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "03320A12DA3650A9"
 				item: "gtceu:diamond_plate"
@@ -2487,6 +2532,12 @@
 			dependencies: ["01552BF7F242DB97"]
 			id: "0032BBD61B7A2397"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3DF4AE813BCF59AB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "64E0C08A4A6EF0B8"
 				item: "farmersdelight:cutting_board"
@@ -2503,6 +2554,12 @@
 			]
 			id: "1E626387A015A944"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5FB2606AE98FE307"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1453C01731521782"
 				item: "minecraft:amethyst_block"
@@ -2518,37 +2575,55 @@
 			]
 			id: "58B9C653543260AF"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "183932E32030A0B9"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6712E153807AE613"
 				item: "gtceu:stone_plate"
 				type: "item"
 			}]
 			x: 8.0d
-			y: 8.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["7BCD24837AFD3835"]
 			id: "7D83EFAAC499A29E"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "16F7F7D41177AB97"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
-				id: "1AA62998F2DF76A1"
-				item: "gtceu:lv_electric_motor"
+				id: "29DA02585D15BDE1"
+				item: "ulvcovm:ulv_electric_motor"
 				type: "item"
 			}]
 			x: 8.0d
-			y: 9.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["40B3CE611BA52CAC"]
 			id: "7BCD24837AFD3835"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70017E8393482914"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "13A59B55FD777F50"
 				item: "gtceu:magnetic_iron_rod"
 				type: "item"
 			}]
 			x: 6.5d
-			y: 9.5d
+			y: 11.0d
 		}
 		{
 			can_repeat: true
@@ -2582,19 +2657,31 @@
 			dependencies: ["4453F5B69B50FD31"]
 			id: "520EFCE7BC9653FE"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4AB3BB1A836D0533"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "44B3FB24A7CB07B7"
 				item: "tconstruct:plate_cast"
 				type: "item"
 			}]
 			x: 8.0d
-			y: 6.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["7321740B2099A890"]
 			description: ["你需要用匠魂浇筑液态铁，而不是机械动力的注液器……"]
 			id: "0CD9FB717DAEFFB2"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "78ACD76F3E3568F1"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "75C9804A20FF2797"
 				item: "create:whisk"
@@ -2607,6 +2694,12 @@
 			dependencies: ["5AA848F6A060E5B5"]
 			id: "7321740B2099A890"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B3F014D1FE3C5F3"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0E551CCF658DEF90"
 				item: "tgears:whisk_cast"
@@ -2619,13 +2712,19 @@
 			dependencies: ["58B9C653543260AF"]
 			id: "27133F2D50837FED"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0AB4AA777F204324"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3902884718B6E20D"
 				item: "gtceu:stone_gear"
 				type: "item"
 			}]
 			x: 6.5d
-			y: 8.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2634,6 +2733,12 @@
 			]
 			id: "21B11DC27061D7F1"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "654D06CEADB9A05E"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5CBFDA25A516BC6A"
 				item: "ars_nouveau:source_jar"
@@ -2642,6 +2747,171 @@
 			x: 5.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["1CFE8FD7D2DBCEC8"]
+			description: [
+				"手持或是戴上它，视角对准余烬的机器"
+				"你可以看见它的IO"
+				"{image:quest_enhance:textures/ftb/clipboard_1793179149630.png width:199 height:144 align:center fit:true}"
+				"例如这是开采机"
+				"这里显示："
+				"输入燃料物品（例如你手里那个最多燃烧时间最长的燃料）"
+				"输出余烬能量产能物（这里指机器挖出的矿）"
+				"可以加装：机械核心、升级"
+			]
+			id: "42B9A7DDA19AB5D5"
+			min_width: 250
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "54EE9A0BB16BAAEB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "哼，战力值只有5的渣渣……"
+			tasks: [{
+				id: "0EFF318E538A9117"
+				item: "embers:tinker_lens"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"52F137AA64E26C0B"
+				"4EA7D9FAAE4EDAAA"
+			]
+			id: "54F53677D45D52B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C6D76FBA79E979C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4983285302AE3808"
+				item: "gtceu:andesite_alloy_dust"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"738778006C4E1AED"
+				"45FE9E31F64400EC"
+			]
+			id: "5ECEE7574E367C9E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2A91FF37C260929C"
+				item: "gtceu:glass_tube"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["4453F5B69B50FD31"]
+			id: "738778006C4E1AED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "52E84F97EA2DAC8A"
+				item: "tconstruct:gem_cast"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["5251907332B31BA3"]
+			description: [
+				"可以将1个锭车成1根杆和2个小堆粉"
+				"说实在的，这真的有必要吗"
+				"或是你打算把螺栓直接车成螺丝？"
+			]
+			id: "7ABDACA1395A4631"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7169F2665EF29634"
+				item: "create:mechanical_saw"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5251907332B31BA3"]
+			description: ["它一次可以将1个锭轧制成2根导线，或是将1根导线轧制成4卷细导线"]
+			id: "45E6E68DB2A81A01"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "70F3A6E4BDCEE469"
+				item: "createaddition:rolling_mill"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["25FD150829B37B1C"]
+			id: "62ADCDFBE0312446"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [{
+				id: "46E78495CA237524"
+				item: "ironfurnaces:augment_blasting"
+				type: "item"
+			}]
+			x: 11.625d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7ECD6FA66CD6DC49"]
+			id: "702FD68E8C291EA3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [{
+				id: "1981D99940AFEF7F"
+				item: "ironfurnaces:augment_fuel"
+				type: "item"
+			}]
+			x: 10.875d
+			y: -4.5d
+		}
+		{
+			dependencies: ["382132AB2D2E8A1D"]
+			id: "25FD150829B37B1C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [{
+				id: "35D2B53C7BF9B9D2"
+				item: "ironfurnaces:augment_speed"
+				type: "item"
+			}]
+			x: 10.875d
+			y: -3.75d
+		}
+		{
+			dependencies: ["0A801BE87DDB3EF5"]
+			id: "56675698F17ABC45"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [{
+				id: "28B9A2394938EBA6"
+				item: "ironfurnaces:augment_factory"
+				type: "item"
+			}]
+			x: 11.625d
+			y: -3.75d
+		}
 	]
-	title: "第一章 钻石级别生存指南"
+	title: "&8ULV&r 从天外到来的不速之客"
 }

@@ -30,7 +30,7 @@ ServerEvents.recipes(e => {
             "1x gtceu:raw_cassiterite",
             "3x gtceu:raw_realgar"], "6"],
 
-        [["12x gtceu:raw_coal",
+        [["6x gtceu:raw_graphite",
             "64x gtceu:raw_diamond"], "7"],
 
         [["2x gtceu:raw_chalcopyrite",
@@ -93,14 +93,10 @@ ServerEvents.recipes(e => {
 
         [["12x gtceu:raw_oilsands"], "20"],
 
-        [["6x gtceu:raw_graphite",
-            "64x gtceu:raw_diamond",
-            "2x gtceu:raw_coal"], "21"],
-
         [["6x gtceu:raw_garnierite",
             "4x gtceu:raw_nickel",
             "4x gtceu:raw_cobaltite",
-            "2x gtceu:raw_pentlandite"], "22"]]
+            "2x gtceu:raw_pentlandite"], "21"]]
 
     overworld_raw_ores.forEach((overworld_ore) => {
         let recipe = e.recipes.gtceu.directional_void_miner("overworld_void_ore_" + overworld_ore[1])

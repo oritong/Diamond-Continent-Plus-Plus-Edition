@@ -22,6 +22,9 @@
 	#Control the text outline offset for vanilla text rendering, in GUI scaled pixels.
 	#Range: 0.20000000298023224 ~ 2.0
 	outlineOffset = 0.5
+	#Control the horizontal offset for bitmap fonts, in GUI scaled pixels.
+	#Range: 0.0 ~ 1.0
+	bitmapOffset = 0.5
 	#Set the recycle time of layout cache in seconds, using least recently used algorithm.
 	#Range: 2 ~ 15
 	cacheLifespan = 6
@@ -43,7 +46,7 @@
 	#Only Include: Only include providers that specified by defaultFontRuleSet.
 	#Only Exclude: Only exclude providers that specified by defaultFontRuleSet.
 	#Allowed Values: IGNORE_ALL, KEEP_ASCII, KEEP_OTHER, KEEP_ALL, ONLY_INCLUDE, ONLY_EXCLUDE
-	defaultFontBehavior = "IGNORE_ALL"
+	defaultFontBehavior = "ONLY_EXCLUDE"
 	#Used when defaultFontBehavior is either ONLY_INCLUDE or ONLY_EXCLUDE.
 	#This specifies a set of regular expressions to match the glyph provider name.
 	#For bitmap providers, this is the texture path without 'textures/'.
@@ -85,7 +88,7 @@
 	#When enabled, text layout uses fractional metrics with no font hinting.
 	#When disabled, text layout uses integer metrics with full font hinting.
 	#Disable if on low-res monitor; enable for linear text.
-	linearMetrics = true
+	linearMetrics = false
 	#Control the minimum pixel density for SDF text and text in 3D world rendering.
 	#This value will be no less than current GUI scale.
 	#Recommend setting a higher value on high-res monitor and powerful PC hardware.
@@ -96,7 +99,4 @@
 	#false can improve performance. If either of the above two is false or Shaders are active,
 	#then setting this to true can improve readability.
 	linearSamplingA8Atlas = false
-	#Control the horizontal offset for bitmap fonts, in GUI scaled pixels.
-	#Range: 0.0 ~ 1.0
-	bitmapOffset = 0.5
 

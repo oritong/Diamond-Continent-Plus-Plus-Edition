@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "9uvr"
+	group: "1118A4C838238AC3"
+	icon: "kubejs:general_circuit_uv"
+	id: "573AC6DBC68AA95A"
+	order_index: 8
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [ ]
+	title: "&2UV&r 祝您旅途愉快"
+}

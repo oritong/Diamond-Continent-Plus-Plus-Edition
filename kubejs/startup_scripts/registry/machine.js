@@ -1076,6 +1076,8 @@ GTCEuStartupEvents.registry('gtceu:machine', e => {
             .build()
         )
         .workableCasingModel('gtceu:block/casings/solid/machine_casing_frost_proof', 'gtceu:block/multiblock/implosion_compressor')
+
+
 })
 
 

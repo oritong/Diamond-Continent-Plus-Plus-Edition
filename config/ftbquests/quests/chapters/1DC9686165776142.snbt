@@ -1,4 +1,5 @@
 {
+	always_invisible: true
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "1DC9686165776142"
@@ -9,6 +10,75 @@
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
-	quests: [ ]
-	title: "明明非常强大但作用十分有限的复制（未完成）"
+	quests: [
+		{
+			dependencies: ["0A801BE87DDB3EF5"]
+			hide_dependency_lines: true
+			id: "4F25D34FF63FFC82"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [{
+				id: "1844567E171C5108"
+				item: "replication:matter_blueprint"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5072F20A545AD750"]
+			description: ["前期轮椅来了，但是有些复杂"]
+			icon: "replication:replication_terminal"
+			id: "2544DC04C1565A3B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [
+				{
+					id: "61C38E5872E9D151"
+					item: "replication:matter_network_pipe"
+					type: "item"
+				}
+				{
+					id: "639EEF140C95AEAE"
+					item: "replication:replicator"
+					type: "item"
+				}
+				{
+					id: "21D7071B3F9783DB"
+					item: "replication:identification_chamber"
+					type: "item"
+				}
+				{
+					id: "4DD84FBA151634CD"
+					item: "replication:disintegrator"
+					type: "item"
+				}
+				{
+					id: "3CEBDC9BEB77E35C"
+					item: "replication:matter_tank"
+					type: "item"
+				}
+				{
+					id: "29922D1366DBA987"
+					item: "replication:replication_terminal"
+					type: "item"
+				}
+				{
+					id: "2534D020E429E092"
+					item: "replication:chip_storage"
+					type: "item"
+				}
+				{
+					id: "4C458DBBE5D6306B"
+					item: "replication:memory_chip"
+					type: "item"
+				}
+			]
+			title: "复 制"
+			x: -2.0d
+			y: 2.5d
+		}
+	]
+	title: "明明非常强大但作用十分有限的复制（重制中）"
 }

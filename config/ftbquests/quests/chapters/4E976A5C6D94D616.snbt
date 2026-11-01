@@ -255,6 +255,66 @@
 			x: 4.5d
 			y: 3.0d
 		}
+		{
+			description: [
+				"主线任务中的任务形状代表着任务属性："
+				"六边形：章节开始"
+				"圆形：正常任务"
+				"菱形：支线任务"
+				"齿轮形：章节结束"
+			]
+			id: "4C5C94E907ECF37F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "其实意义不大"
+			tasks: [{
+				id: "2E8B50DA03451AD1"
+				type: "checkmark"
+			}]
+			title: "关于任务形状……"
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"在EMI里对着格雷的多方块主机查看用途，你可以看到它的多方块界面"
+				"左键旋转方向，右键平移"
+				"点击方块可以在左侧查看这里能放置什么东西"
+				"点击右侧的ALL按钮可以按层查看多方块结构"
+				"{image:quest_enhance:textures/ftb/clipboard_1793192588922.png width:199 height:210 align:center fit:true}"
+			]
+			icon: "gtnn:circuit_assembly_line"
+			id: "65C4641F909A8BAF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "格雷专属"
+			tasks: [{
+				id: "3E3DD94CB05BAA24"
+				type: "checkmark"
+			}]
+			title: "关于多方块结构"
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			icon: "create_connected:copycat_block"
+			id: "25500CD807038B35"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "13EB2109DB835C9F"
+					item: "cable_facades:facade"
+					type: "item"
+				}
+				{
+					id: "1B382CDFB6AEE7B8"
+					item: "create_connected:copycat_block"
+					type: "item"
+				}
+			]
+			title: "伪装你的工厂"
+			x: 2.5d
+			y: 5.0d
+		}
 	]
 	title: "小贴士"
 }

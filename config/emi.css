@@ -19,7 +19,7 @@
 	/**
 	 * Where EMI should pull stacks from to populate the index.
 	 */
-	index-source: creative;
+	index-source: registered;
 
 	/**
 	 * Which sidebar should be searched using the search bar.
@@ -187,7 +187,7 @@
 	/**
 	 * Where to position the left sidebar
 	 */
-	left-sidebar-align: left, top;
+	left-sidebar-align: left, center;
 
 	/**
 	 * Whether to render the header buttons and page count for the left sidebar

@@ -7,8 +7,26 @@
 	id: "699D6278D78F08D8"
 	order_index: 5
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
-	quest_links: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:58ed0aec383ccb5b"
+			reveal_on_hover: 0b
+			source: "q:5d499b67fe07477a"
+		}
+		{
+			dependency: "q:58ed0aec383ccb5b"
+			reveal_on_hover: 0b
+			source: "q:4ea9bffeb616b74d"
+		}
+	]
+	quest_links: [{
+		id: "0F4F6B420B5C5CE3"
+		linked_quest: "7035DF7FC06FD874"
+		shape: "hexagon"
+		size: 2.0d
+		x: -15.0d
+		y: 0.5d
+	}]
 	quests: [
 		{
 			dependencies: ["7035DF7FC06FD874"]
@@ -22,8 +40,8 @@
 				item: "gtceu:digester"
 				type: "item"
 			}]
-			x: -8.5d
-			y: -2.0d
+			x: -15.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["5D89CF1D29BBBAA7"]
@@ -34,7 +52,7 @@
 				item: "gtceu:iv_field_generator"
 				type: "item"
 			}]
-			x: -8.5d
+			x: -13.0d
 			y: -3.5d
 		}
 		{
@@ -43,7 +61,7 @@
 				"58ED0AEC383CCB5B"
 			]
 			description: [
-				"你需要一台双仓升压到LuV的高速钢-G线圈的电力高炉来制作赤炎机械方块"
+				"你需要一台双仓升压到LuV的高速钢-G线圈的电力高炉来制作炽炎机械方块"
 				"这是速度很快的大炉子，建议做一台"
 			]
 			id: "77540352064F20E5"
@@ -54,8 +72,8 @@
 				item: "gtceu:blaze_blast_furnace"
 				type: "item"
 			}]
-			x: -5.5d
-			y: -3.5d
+			x: -11.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["53238F786AD99BC7"]
@@ -68,7 +86,7 @@
 				item: "gtceu:cold_ice_freezer"
 				type: "item"
 			}]
-			x: -7.0d
+			x: -11.0d
 			y: -3.5d
 		}
 		{
@@ -80,8 +98,8 @@
 				item: "gtceu:iv_scanner"
 				type: "item"
 			}]
-			x: -7.0d
-			y: -2.0d
+			x: -13.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["3EF5619FAF1639C7"]
@@ -93,8 +111,8 @@
 				item: "gtceu:data_access_hatch"
 				type: "item"
 			}]
-			x: -5.5d
-			y: -0.5d
+			x: -11.0d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -113,8 +131,8 @@
 				item: "gtceu:assembly_line"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -0.5d
+			x: -13.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7035DF7FC06FD874"]
@@ -126,8 +144,8 @@
 				item: "gtceu:pcb_factory"
 				type: "item"
 			}]
-			x: -7.0d
-			y: -0.5d
+			x: -15.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["434BC97D94CA0EE5"]
@@ -139,8 +157,8 @@
 				type: "checkmark"
 			}]
 			title: "II·微光涤尘之澈(2级净化水)"
-			x: -7.0d
-			y: 1.0d
+			x: -17.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -155,8 +173,8 @@
 				item: "gtceu:quantum_processor_mainframe"
 				type: "item"
 			}]
-			x: -5.5d
-			y: 1.0d
+			x: -15.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -171,8 +189,8 @@
 				type: "item"
 			}]
 			title: "石化工厂"
-			x: -4.0d
-			y: -3.5d
+			x: -11.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7035DF7FC06FD874"]
@@ -183,8 +201,8 @@
 				item: "gtceu:iv_energy_input_hatch"
 				type: "item"
 			}]
-			x: -5.5d
-			y: -2.0d
+			x: -13.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["0BBBED9DD5C8E974"]
@@ -201,8 +219,8 @@
 				item: "superflatcore:configurable_auto_maintenance_hatch"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 1.0d
+			x: -11.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -216,8 +234,8 @@
 				item: "gtceu:large_chemical_plant"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -2.0d
+			x: -13.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7035DF7FC06FD874"]
@@ -228,159 +246,22 @@
 				item: "gtceu:clarifier_purification_unit"
 				type: "item"
 			}]
-			x: -8.5d
-			y: 1.0d
-		}
-		{
-			can_repeat: true
-			description: ["这是测试使用的任务，如果您是在编辑模式下游玩的话麻烦忽略一下不忽略也行）"]
-			id: "7FD1C07D4AE2EEA4"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					auto: "enabled"
-					id: "636062615C0D6243"
-					item: {
-						Count: 1
-						id: "constructionwand:infinity_wand"
-						tag: {
-							wand_options: { }
-						}
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					id: "6963A1A4B8E2D7E8"
-					item: {
-						Count: 1
-						id: "create:extendo_grip"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					id: "10878DAED3DB509F"
-					item: {
-						Count: 1
-						id: "gtceu:neutronium_wrench"
-						tag: {
-							Damage: 0
-							DisallowContainerItem: 0b
-							GT.Behaviours: {
-								Mode: 2b
-								RelocateMinedBlocks: 1b
-								RelocateMobDrops: 1b
-							}
-							GT.Tool: {
-								AttackDamage: 101.0f
-								AttackSpeed: -2.3f
-								DefaultEnchantments: [ ]
-								Enchantability: 33
-								HarvestLevel: 6
-								MaxDamage: 65534
-								ToolSpeed: 184.0f
-							}
-							HideFlags: 2
-							Unbreakable: 1b
-						}
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					id: "13F7C525EEE5E600"
-					item: {
-						Count: 1
-						id: "minecraft:wooden_axe"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					id: "544143E999A5206B"
-					item: {
-						Count: 1
-						id: "gtnn:debug_structure_writer"
-						tag: {
-							structure_writer: {
-								maxX: -66
-								maxY: 77
-								maxZ: -200
-								minX: -74
-								minY: 64
-								minZ: -208
-							}
-						}
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					id: "7505F436FE3AF1F4"
-					item: {
-						Count: 1
-						id: "gtmthings:advanced_terminal"
-						tag: {
-							CoilTier: 8
-							IsUseAE: 0
-							NoHatchMode: 1
-							RepeatCount: 0
-							ReplaceCoilMode: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			secret: true
-			tasks: [{
-				id: "657453B165A5D482"
-				type: "checkmark"
-			}]
-			x: -10.5d
-			y: 4.0d
-		}
-		{
-			description: [
-				"下界合金线"
-				"硅岩处理"
-				"盖亚"
-				"龙"
-				"幽匿"
-				"晶体线"
-				"六耀晶石"
-				"扭"
-				"超越维度"
-				"聚变"
-			]
-			id: "0616EA12A0567844"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "01681D1365E11118"
-				type: "checkmark"
-			}]
-			title: "LuV内容"
-			x: 0.5d
-			y: -5.5d
+			x: -17.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["5D89CF1D29BBBAA7"]
 			id: "5D70E3E281EF05DD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
 			tasks: [{
 				id: "7A26128B6AE1C84B"
 				item: "gtceu:luv_machine_hull"
 				type: "item"
 			}]
-			x: 0.5d
-			y: -0.5d
+			x: -15.0d
+			y: -3.5d
 		}
 	]
-	title: "&9IV&r 你已有取死之道"
+	title: "&9IV&r 格雷神九考第六考：挂机"
 }

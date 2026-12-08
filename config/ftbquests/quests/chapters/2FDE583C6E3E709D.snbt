@@ -32,10 +32,10 @@
 				team_reward: true
 				type: "item"
 			}]
-			subtitle: "价格：$8"
+			subtitle: "价格：$16"
 			tasks: [{
 				consume_items: true
-				count: 8L
+				count: 16L
 				id: "5CC58421FB43EA9B"
 				item: "rainrot:data_pearl"
 				type: "item"
@@ -46,10 +46,7 @@
 		}
 		{
 			can_repeat: true
-			description: [
-				""
-				"给你前期的抽屉增大可存储数量"
-			]
+			description: ["给你前期的抽屉增大可存储数量"]
 			icon: "kubejs:aluminium_upgrade"
 			id: "3C519C7CBFF2963F"
 			quest_enhance_disable_scroll_paging: false
@@ -74,10 +71,7 @@
 		}
 		{
 			can_repeat: true
-			description: [
-				""
-				"给你前期慢到极点还没有过滤的管道加点料"
-			]
+			description: ["给你前期慢到极点还没有过滤的管道加点料"]
 			icon: "pipez:advanced_upgrade"
 			id: "7C61DD6184C9C930"
 			quest_enhance_disable_scroll_paging: false
@@ -232,6 +226,56 @@
 			title: "神器：时间之瓶（不可重复兑换）"
 			x: -5.5d
 			y: -2.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3DBDFDF6FA0F3754"]
+			description: ["直接兑换8个铝锭，减少你的挂机时间"]
+			icon: "gtceu:aluminium_ingot"
+			id: "1AE045699D3D6903"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "2526DFE40781869E"
+				item: "gtceu:aluminium_ingot"
+				type: "item"
+			}]
+			subtitle: "价格：$12"
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "3637C6706B3EBFB6"
+				item: "rainrot:data_pearl"
+				type: "item"
+			}]
+			title: "铝锭"
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0AB658BB37CE8852"]
+			description: ["直接兑换8个不锈钢锭，减少你的挂机时间"]
+			icon: "gtceu:stainless_steel_ingot"
+			id: "67B539FECB4EF4B1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "7E0FC0EC73C10B83"
+				item: "gtceu:stainless_steel_ingot"
+				type: "item"
+			}]
+			subtitle: "价格：$20"
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "76174F689E3D1C43"
+				item: "rainrot:data_pearl"
+				type: "item"
+			}]
+			title: "不锈钢锭"
+			x: -3.5d
+			y: 3.5d
 		}
 	]
 	title: "商店"

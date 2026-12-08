@@ -58,6 +58,7 @@ ServerEvents.recipes(e => {
     e.remove({ id: 'occultism:ritual/craft_stabilizer_tier1' })
     e.remove({ id: 'occultism:ritual/craft_miner_foliot_unspecialized' })
     e.remove({ id: 'ars_nouveau:imbuement_manipulation_essence' })
+    e.remove({ input: 'tconstruct:debris_nugget' })
 })
 let tconstruct_melting_whitelist = [
     "rose_gold"
@@ -466,9 +467,14 @@ let banthings = [
     "buildinggadgets2:gadget_copy_paste",
     "buildinggadgets2:gadget_cut_paste",
     "buildinggadgets2:gadget_destruction",
-    'create_hypertube:hypertube_funnel'
+    'create_hypertube:hypertube_funnel',
+    'minecraft:netherite_scrap',
+    'gtceu:hot_dragon_ingot'
 ]
 let banlists = [
+    'gtmthings:assembler/lv_digital_miner',
+    'gtmthings:assembler/mv_digital_miner',
+    'gtmthings:assembler/hv_digital_miner',
     'minecraft:crafting_table',
     'gtceu:assembler/crafting_table',
     'tconstruct:smeltery/seared/seared_brick_kiln',
@@ -781,7 +787,71 @@ let banlists = [
     'toolbelt:belt',
     'toolbelt:pouch',
     'ulvcovm:shaped/ulv_electric_conveyor',
-    'ulvcovm:shaped/ulv_electric_motor'
+    'ulvcovm:shaped/ulv_electric_motor',
+    'mekanism:electrolytic_core',
+    'minecraft:ender_eye',
+    'tconstruct:smeltery/casting/ender/eye',
+    'tgears:mixing/slime/ichor',
+    'gtceu:mixer/fire_charge',
+    'minecraft:netherite_ingot',
+    'mekanism:processing/netherite/ingot_from_dust_smelting',
+    'mekanism:processing/netherite/ingot_from_dust_blasting',
+    'gtceu:electric_blast_furnace/blast_netherite',
+    'gtceu:vacuum_freezer/cool_hot_netherite_ingot',
+    'tconstruct:common/materials/debris_nugget_from_ingot',
+    'gtceu:assembler/neutron_accelerator_iv',
+    'gtceu:assembly_line/neutron_accelerator_luv',
+    'gtceu:assembly_line/neutron_accelerator_zpm',
+    'gtceu:assembly_line/neutron_accelerator_uv',
+    'minecraft:nether_brick',
+    'tconstruct:smeltery/casting/diamond/smithing_template',
+    'minecraft:netherite_upgrade_smithing_template',
+    'beyonddimensions:net_creater',
+    'gtceu:extractor/extract_echo_shard_dust',
+    'gtceu:wiremill/mill_magic_atomic_alloy_wire',
+    'gtceu:wiremill/mill_magic_atomic_alloy_wire_2',
+    'gtceu:wiremill/mill_magic_atomic_alloy_wire_4',
+    'gtceu:wiremill/mill_magic_atomic_alloy_wire_8',
+    'gtceu:wiremill/mill_magic_atomic_alloy_wire_16',
+    'gtceu:extruder/extrude_magic_atomic_alloy_wire',
+    'gtceu:wiremill/mill_magic_reinforced_alloy_wire',
+    'gtceu:wiremill/mill_magic_reinforced_alloy_wire_2',
+    'gtceu:wiremill/mill_magic_reinforced_alloy_wire_4',
+    'gtceu:wiremill/mill_magic_reinforced_alloy_wire_8',
+    'gtceu:wiremill/mill_magic_reinforced_alloy_wire_16',
+    'gtceu:extruder/extrude_reinforced_alloy_wire',
+    'gtceu:wiremill/mill_magic_infused_alloy_wire',
+    'gtceu:wiremill/mill_magic_infused_alloy_wire_2',
+    'gtceu:wiremill/mill_magic_infused_alloy_wire_4',
+    'gtceu:wiremill/mill_magic_infused_alloy_wire_8',
+    'gtceu:wiremill/mill_magic_infused_alloy_wire_16',
+    'gtceu:extruder/extrude_magic_infused_alloy_wire',
+    'tconstruct:smeltery/alloys/molten_constantan',
+    'botania:light_relay',
+    'create_hypertube:hyper_accelerator_small_cogwheel',
+    'tconstruct:smeltery/casting/obsidian/pane',
+    'tconstruct:smeltery/melting/obsidian/pane',
+    'gtceu:shaped/conveyor_module_iv_silicone_rubber',
+    'gtceu:shaped/conveyor_module_iv_styrene_butadiene_rubber',
+    'gtceu:lathe/lathe_nether_star_plate_to_lens',
+    'industrial_platform:fill_adjuster',
+    'industrial_platform:platform_builder',
+    'create:crafting/appliances/copper_backtank',
+    'gtceu:assembler/dual_import_bus_mv_polyethylene',
+    'gtceu:assembler/dual_import_bus_mv_polytetrafluoroethylene',
+    'gtceu:assembler/dual_import_bus_mv_polybenzimidazole',
+    'gtceu:assembler/dual_export_bus_mv_polyethylene',
+    'gtceu:assembler/dual_export_bus_mv_polytetrafluoroethylene',
+    'gtceu:assembler/dual_export_bus_mv_polybenzimidazole',
+    'ae2:network/crafting/cpu_crafting_unit',
+    'gtceu:mixer/sapphire_slurry_from_crushed_sapphire',
+    'gtceu:mixer/sapphire_slurry_from_washed_sapphire',
+    'gtceu:mixer/green_sapphire_slurry_from_crushed_green_sapphire',
+    'gtceu:mixer/green_sapphire_slurry_from_washed_green_sapphire',
+    'gtceu:mixer/ruby_slurry_from_crushed_ruby',
+    'gtceu:mixer/ruby_slurry_from_washed_ruby',
+    'gtceu:mixer/rocket_fuel_from_dinitrogen_tetroxide',
+    'gtceu:rock_breaker/deepslate'
 ]
 /*
 // 物品过滤器例子 + 配方移除例子

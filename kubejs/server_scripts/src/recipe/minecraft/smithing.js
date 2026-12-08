@@ -54,6 +54,8 @@ ServerEvents.recipes(e => {
     e.recipes.minecraft.smithing_transform('angelring:angel_ring', 'tconstruct:silky_cloth', 'gtceu:electrum_ring', 'botania:tornado_rod')
     e.recipes.minecraft.smithing_transform('occultism:divination_rod', 'occultism:otherstone_frame', 'gtceu:copper_rod', 'tconstruct:amethyst_bronze_ingot')
     e.recipes.minecraft.smithing_transform('gtceu:wrought_iron_crowbar', 'gtceu:wrought_iron_rod', 'gtceu:long_wrought_iron_rod', 'gtceu:stone_rod')
+    e.recipes.minecraft.smithing_transform('occultism:golden_sacrificial_bowl', 'minecraft:netherite_upgrade_smithing_template', 'occultism:sacrificial_bowl', 'minecraft:netherite_ingot')
+    e.recipes.minecraft.smithing_transform('create_hypertube:hypertube_accelerator', 'create_hypertube:hypertube_funnel', 'gtceu:lv_electric_pump', 'create:cogwheel')
 })
 
 ServerEvents.recipes(e => {

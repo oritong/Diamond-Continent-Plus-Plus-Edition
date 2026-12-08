@@ -1,0 +1,83 @@
+{
+	"developerId": "",
+	"defaultLanguage": "en_us",
+	"pages": [
+		{
+			"nameKey": "page.basics",
+			"hints": [
+				{
+					"binding": "key.forward",
+					"descriptionKey": "move.forward"
+				},
+				{
+					"binding": "key.left",
+					"descriptionKey": "move.left"
+				},
+				{
+					"binding": "key.back",
+					"descriptionKey": "move.back"
+				},
+				{
+					"binding": "key.right",
+					"descriptionKey": "move.right"
+				},
+				{
+					"binding": "key.jump",
+					"descriptionKey": "jump",
+					"preview": "xplus_keyhints:media/jump.gif"
+				},
+				{
+					"binding": "key.sprint",
+					"descriptionKey": "sprint",
+					"preview": "xplus_keyhints:media/sprint.gif"
+				},
+				{
+					"binding": "key.sneak",
+					"descriptionKey": "sneak"
+				},
+				{
+					"binding": "key.inventory",
+					"descriptionKey": "inventory",
+					"preview": "xplus_keyhints:media/inventory.png"
+				}
+			]
+		},
+		{
+			"nameKey": "page.interface",
+			"hints": [
+				{
+					"binding": "key.swapOffhand",
+					"descriptionKey": "offhand"
+				},
+				{
+					"binding": "key.pickItem",
+					"descriptionKey": "pick"
+				},
+				{
+					"binding": "key.togglePerspective",
+					"descriptionKey": "perspective"
+				},
+				{
+					"binding": "key.chat",
+					"descriptionKey": "chat",
+					"preview": "xplus_keyhints:media/chat.gif"
+				},
+				{
+					"keys": [
+						"ESC"
+					],
+					"nameKey": "pause.name",
+					"descriptionKey": "pause"
+				},
+				{
+					"keys": [
+						"F3",
+						"H"
+					],
+					"nameKey": "tooltips.name",
+					"descriptionKey": "tooltips"
+				}
+			]
+		}
+	]
+}

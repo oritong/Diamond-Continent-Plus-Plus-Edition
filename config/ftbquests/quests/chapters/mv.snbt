@@ -5,93 +5,184 @@
 	group: "1118A4C838238AC3"
 	icon: "kubejs:general_circuit_mv"
 	id: "61D4B971AB409DB1"
+	images: [
+		{
+			height: 3.0d
+			image: "gtceu:block/casings/cleanroom/plascrete"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: 6.5d
+			y: -19.0d
+		}
+		{
+			height: 3.0d
+			image: "gtceu:block/casings/cleanroom/plascrete"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: 6.5d
+			y: -17.0d
+		}
+	]
 	order_index: 2
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
-	quest_links: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "l:4fde6dd8b217e35"
+			reveal_on_hover: 0b
+			source: "q:628f9aea4bc1bba9"
+		}
+		{
+			dependency: "l:4fde6dd8b217e35"
+			reveal_on_hover: 0b
+			source: "q:1dd02faa0fe60e2e"
+		}
+		{
+			dependency: "l:4fde6dd8b217e35"
+			reveal_on_hover: 0b
+			source: "q:5c2e66d757d1e68f"
+		}
+	]
+	quest_links: [
+		{
+			id: "04FDE6DD8B217E35"
+			linked_quest: "3DBDFDF6FA0F3754"
+			shape: "hexagon"
+			size: 2.0d
+			x: 0.5d
+			y: -16.0d
+		}
+		{
+			id: "3A42FF18FD0A37E4"
+			linked_quest: "4086670D8C26484C"
+			x: 6.5d
+			y: -12.0d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["3DBDFDF6FA0F3754"]
-			hide_dependent_lines: true
+			description: [
+				"在本整合包……"
+				"啊？超净间？"
+				"……总之你需要按照多方块结构一样制作它，然后把有超净间需求的机器放入其中才能运行超净间配方"
+			]
 			id: "628F9AEA4BC1BBA9"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "205D0E299E744E43"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			size: 2.0d
 			tasks: [{
 				id: "710156813CD9E165"
 				item: "gtceu:cleanroom"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -1.5d
+			x: 6.5d
+			y: -23.0d
 		}
 		{
-			dependencies: ["3DBDFDF6FA0F3754"]
+			dependencies: ["4086670D8C26484C"]
 			description: [
 				"通过钻石浸出液，你可以获得钒、磷、锰等其他元素"
-				"你问钻石浸出液的矿从哪来？"
-				"请去看粗钻石块的配方"
+				""
+				"你可以使用锻造锤来快速处理粗钻石成粉碎钻石矿石……"
+				"具体产线请在章节“产线”中观看钻石矿石浸出液产线"
 			]
 			id: "4991F65AE3B05137"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C86149BA738B84A"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2068D47564249526"
 				item: "gtceu:mv_cutter"
 				type: "item"
 			}]
-			x: 0.5d
-			y: -3.0d
+			x: 8.5d
+			y: -14.0d
 		}
 		{
 			dependencies: [
 				"17D8F5C49FD1F716"
 				"4991F65AE3B05137"
 			]
-			hide_dependent_lines: true
 			id: "716C059B55D6CC86"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "46468CBDD6C248FC"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "35C3EEDA776F6D2B"
 				item: "gtceu:silicon_wafer"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -3.0d
+			x: 6.5d
+			y: -14.0d
 		}
 		{
 			dependencies: ["3DBDFDF6FA0F3754"]
-			hide_dependency_lines: true
 			id: "5F50163EE5184245"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C1928A49E7E2654"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "127AB0B8BCA92A1F"
 				item: "gtceu:mv_lathe"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -4.5d
+			x: 2.5d
+			y: -18.0d
 		}
 		{
 			dependencies: ["4730981E347672EC"]
 			id: "635DF0E3D4D53F46"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39B5012A7F7C68DB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2C8503D658448AF7"
 				item: "gtceu:mv_laser_engraver"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -7.5d
+			x: 6.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["4CB53324615C5A43"]
 			id: "4730981E347672EC"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "43080D345A1B47B8"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "723A41B842D6124B"
 				item: "gtceu:mv_emitter"
 				type: "item"
 			}]
-			x: 3.5d
-			y: -7.5d
+			x: 4.5d
+			y: -21.0d
 		}
 		{
 			dependencies: [
@@ -100,39 +191,61 @@
 				"716C059B55D6CC86"
 				"628F9AEA4BC1BBA9"
 			]
+			hide_dependency_lines: false
 			id: "26B96B08F23D6879"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F9881B9D1E36A8A"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5FEB5E116662D193"
 				item: "gtceu:ulpic_wafer"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -3.0d
+			x: 6.5d
+			y: -16.5d
 		}
 		{
-			dependencies: ["26B96B08F23D6879"]
+			dependencies: [
+				"26B96B08F23D6879"
+				"4991F65AE3B05137"
+			]
 			id: "1569BBAFD4FE4560"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "448540CA1313BCBB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "02A8F7137B7636A0"
 				item: "gtceu:ulpic_chip"
 				type: "item"
 			}]
-			x: 6.5d
-			y: -3.0d
+			x: 8.5d
+			y: -16.5d
 		}
 		{
 			dependencies: ["5F50163EE5184245"]
 			id: "6A826C7DF898C487"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "332B9067D4D09A73"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1D6C16BD05DDC8CC"
 				item: "gtceu:sapphire_lens"
 				type: "item"
 			}]
-			x: 3.5d
-			y: -3.0d
+			x: 4.5d
+			y: -16.5d
 		}
 		{
 			dependencies: [
@@ -141,13 +254,19 @@
 			]
 			id: "31C6A78070C42C1F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "356316A2196B633C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "10F859144BCC5A08"
 				item: "gtceu:mv_energy_input_hatch"
 				type: "item"
 			}]
-			x: 6.5d
-			y: -1.5d
+			x: 10.5d
+			y: -16.0d
 		}
 		{
 			dependencies: [
@@ -156,107 +275,148 @@
 			]
 			id: "114040F075845B2A"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48E02C9552B5E96F"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "79BEC01CA0A1A106"
 				item: "gtceu:alumina_ceramic_block"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 10.5d
+			y: -14.0d
 		}
 		{
-			dependencies: ["5C2E66D757D1E68F"]
+			dependencies: ["20B3BAF75BD1BD87"]
 			id: "03AC8E2375D7EBBC"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1ED646E2786CD385"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "78DC3A952321CD04"
 				item: "gtceu:kanthal_coil_block"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 0.0d
+			x: 10.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["3DBDFDF6FA0F3754"]
 			id: "5C2E66D757D1E68F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5EB9019DDEFCC94A"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "43EA364C2AE5AE9C"
 				item: "gtceu:mv_chemical_bath"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: 14.5d
+			y: -12.0d
 		}
 		{
-			dependencies: [
-				"5AACF159669755B3"
-				"03AC8E2375D7EBBC"
-				"3473E60E02BE60C8"
-			]
-			description: [
-				"一直筛选你的石英粉就有概率获得赛特斯石英粉"
-				"哦对了，你最好从一开始就开始筛"
-			]
+			dependencies: ["0B3D3A847BF0799F"]
 			id: "3B6B305584EE346F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "384549EE2E7E06C8"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "70B7D7A4AB72B13F"
 				item: "ae2:quartz_fiber"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 1.5d
+			x: 12.5d
+			y: -8.0d
 		}
 		{
-			dependencies: ["3B6B305584EE346F"]
+			dependencies: [
+				"3B6B305584EE346F"
+				"62A9117427DCC78A"
+			]
 			id: "5C73633BF1891BC6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B25B16438DE9C6D"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2F36071CD70DE488"
 				item: "ae2:fluix_glass_cable"
 				type: "item"
 			}]
-			x: 6.5d
-			y: 1.5d
+			x: 12.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["5C73633BF1891BC6"]
 			id: "7B7308D10C02709D"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B5DD9F0D0EC8213"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7B0AA6F266D11E4F"
 				item: "ae2:energy_acceptor"
 				type: "item"
 			}]
-			x: 8.0d
-			y: 1.5d
+			x: 14.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["5C73633BF1891BC6"]
-			description: [""]
 			id: "134C9323847EE0ED"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B08FDD8B2E6519D"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5F2D706B4ACA1CEA"
 				item: "ae2:annihilation_plane"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 2.5d
+			x: 14.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["5C73633BF1891BC6"]
-			description: ["如果你没有做LV的魔法线，你只能先做HV搅拌机和土制虚空矿机以制作LV力场发生器了"]
 			id: "617BD1B231291FC5"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3917A6BE45802829"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6C964819832D8D54"
 				item: "ae2:storage_bus"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 0.5d
+			x: 14.5d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -271,62 +431,114 @@
 			]
 			id: "776033E7A78A3217"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 12
+					id: "32F1B675CBAB5D70"
+					item: "ae2:sky_dust"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "181E1C8BCD45A49D"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
 			subtitle: "天空粉"
 			tasks: [{
 				id: "65C253F6104B70EB"
 				item: "ae2:sky_dust"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 1.5d
+			x: 17.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["1DD02FAA0FE60E2E"]
 			id: "5AACF159669755B3"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58FF20FE51800AD7"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "31A88AFA6F81E1B5"
 				item: "mekanism:dust_quartz"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 1.5d
+			x: 8.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["3DBDFDF6FA0F3754"]
 			id: "1DD02FAA0FE60E2E"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3484DCF13E61FEDE"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "57B638EA5656A72C"
 				item: "gtceu:mv_centrifuge"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 1.5d
+			x: 6.5d
+			y: -8.0d
 		}
 		{
 			dependencies: ["31C6A78070C42C1F"]
 			id: "6CC1902CC17749CC"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61BA1FF07CDEFAAD"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "086CCEFCD7615C8E"
 				item: "gtceu:stainless_steel_ingot"
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 14.5d
+			y: -16.0d
 		}
 		{
 			dependencies: ["6CC1902CC17749CC"]
 			id: "0AB658BB37CE8852"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 18
+					id: "3350DDC424D9D8A4"
+					item: "gtceu:stainless_steel_ingot"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4500BD29DFD02984"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
 			tasks: [{
 				id: "07C22B706D43DF63"
 				item: "gtceu:hv_machine_hull"
 				type: "item"
 			}]
-			x: 14.5d
-			y: -3.0d
+			x: 16.5d
+			y: -16.0d
 		}
 		{
 			dependencies: ["222DE3F2DA123486"]
@@ -343,39 +555,76 @@
 			id: "3473E60E02BE60C8"
 			min_width: 400
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6FE9308A89B5EBC5"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "hexagon"
 			tasks: [{
 				id: "10117932EADABEF2"
 				type: "checkmark"
 			}]
 			title: "胶水"
-			x: 5.0d
-			y: -1.5d
+			x: 8.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["5ED94F26402E7983"]
 			description: ["既然现在没有激光蚀刻机，你也只能做魔力钻石获取MV的发射器了……"]
 			id: "4CB53324615C5A43"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0594ED971DCFF4E1"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2D7436B67747E1F8"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
 			tasks: [{
 				id: "149611BF1391FC20"
 				item: "botania:mana_diamond"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -7.5d
+			x: 2.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["094FE4A5EB340B2F"]
 			hide_dependency_lines: true
 			id: "17D8F5C49FD1F716"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 36
+					id: "23030FD117A3862B"
+					item: "gtceu:silicon_dust"
+					random_bonus: 13
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1DCB5E1A1C48F136"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "5549FAF42C132CA6"
 				item: "gtceu:silicon_boule"
 				type: "item"
 			}]
-			x: 0.5d
-			y: -1.5d
+			x: 4.5d
+			y: -14.0d
 		}
 		{
 			dependencies: [
@@ -384,15 +633,22 @@
 				"635DF0E3D4D53F46"
 				"628F9AEA4BC1BBA9"
 			]
+			hide_dependency_lines: false
 			id: "111D96A7D3EFD813"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6BB930154609C389"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4A1853DC911C594E"
 				item: "gtceu:cpu_wafer"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -6.0d
+			x: 6.5d
+			y: -19.5d
 		}
 		{
 			dependencies: [
@@ -401,15 +657,22 @@
 				"635DF0E3D4D53F46"
 				"628F9AEA4BC1BBA9"
 			]
+			hide_dependency_lines: false
 			id: "15352D358B718BEB"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75784318592B173C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "24DBE73DEC8EF275"
 				item: "gtceu:ram_wafer"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -5.0d
+			x: 6.5d
+			y: -18.5d
 		}
 		{
 			dependencies: [
@@ -418,87 +681,139 @@
 				"635DF0E3D4D53F46"
 				"628F9AEA4BC1BBA9"
 			]
+			hide_dependency_lines: false
 			id: "48E35D44FCC79D11"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74F7145FF752A7EE"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4DF1F78D4F6901C8"
 				item: "gtceu:ilc_wafer"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -4.0d
+			x: 6.5d
+			y: -17.5d
 		}
 		{
 			dependencies: ["5F50163EE5184245"]
 			id: "5478D91050E32859"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F01960F215E29CB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7708F493C4248C41"
 				item: "gtceu:diamond_lens"
 				type: "item"
 			}]
-			x: 3.5d
-			y: -6.0d
+			x: 4.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["5F50163EE5184245"]
 			id: "3CC2B3F7F6DD7E34"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4437BE388515B0D9"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "452D22FD7E428CB9"
 				item: "gtceu:emerald_lens"
 				type: "item"
 			}]
-			x: 3.5d
-			y: -5.0d
+			x: 4.5d
+			y: -18.5d
 		}
 		{
 			dependencies: ["5F50163EE5184245"]
 			id: "4F841AADE1A00093"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07E0129DD293D3EF"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1D704FA7621CE175"
 				item: "gtceu:ruby_lens"
 				type: "item"
 			}]
-			x: 3.5d
-			y: -4.0d
+			x: 4.5d
+			y: -17.5d
 		}
 		{
-			dependencies: ["111D96A7D3EFD813"]
+			dependencies: [
+				"111D96A7D3EFD813"
+				"4991F65AE3B05137"
+			]
 			id: "644375CED9EE5555"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BA1953C6553C0BA"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6007892316D9A9A8"
 				item: "gtceu:cpu_chip"
 				type: "item"
 			}]
-			x: 6.5d
-			y: -6.0d
+			x: 8.5d
+			y: -19.5d
 		}
 		{
-			dependencies: ["15352D358B718BEB"]
+			dependencies: [
+				"15352D358B718BEB"
+				"4991F65AE3B05137"
+			]
 			id: "1C0774522CEC2E56"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65185BA0B761419C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0766B2B83F919A29"
 				item: "gtceu:ram_chip"
 				type: "item"
 			}]
-			x: 6.5d
-			y: -5.0d
+			x: 8.5d
+			y: -18.5d
 		}
 		{
-			dependencies: ["48E35D44FCC79D11"]
+			dependencies: [
+				"48E35D44FCC79D11"
+				"4991F65AE3B05137"
+			]
 			id: "07716153A03B7022"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08914DF4BFDB0D54"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "74FD290DA00A9699"
 				item: "gtceu:ilc_chip"
 				type: "item"
 			}]
-			x: 6.5d
-			y: -4.0d
+			x: 8.5d
+			y: -17.5d
 		}
 		{
 			dependencies: [
@@ -508,49 +823,83 @@
 			]
 			id: "67DFF2295F70A596"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "19E0870F417F77B9"
+					item: "gtceu:advanced_integrated_circuit"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A38D9744019B425"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "5C82F21EB0153FAE"
 				item: "gtceu:advanced_integrated_circuit"
 				type: "item"
 			}]
-			x: 8.0d
-			y: -4.5d
+			x: 12.5d
+			y: -18.0d
 		}
 		{
 			dependencies: ["1C949F143B38B9CB"]
 			id: "5307043E55C8536F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5190D20F1B635029"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3D7142F61DFD2FED"
 				item: "gtceu:transistor"
 				type: "item"
 			}]
-			x: 8.0d
-			y: -1.5d
+			x: 12.5d
+			y: -14.0d
 		}
 		{
 			dependencies: ["03AC8E2375D7EBBC"]
 			id: "1C949F143B38B9CB"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1FA87A02DAD10B3C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4707CA5CD601CF33"
 				item: "gtceu:silicon_ingot"
 				type: "item"
 			}]
-			x: 6.5d
-			y: 0.0d
+			x: 12.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["67DFF2295F70A596"]
 			id: "4EAC3EB0280AB24F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14AFA4FAA36E1A29"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 2.0d
 			tasks: [{
 				id: "02B76E6A66FA57A3"
 				item: "gtceu:mv_circuit_assembler"
 				type: "item"
 			}]
-			x: 9.5d
-			y: -4.5d
+			x: 12.5d
+			y: -20.0d
 		}
 		{
 			dependencies: [
@@ -559,49 +908,369 @@
 			]
 			id: "3A9BD475630ADA02"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "46F490DE9A67D7A9"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "17D4789DD5677223"
 				item: "mekanism:elite_control_circuit"
 				type: "item"
 			}]
-			x: 8.0d
-			y: -6.0d
+			x: 10.5d
+			y: -20.0d
 		}
 		{
 			dependencies: ["67DFF2295F70A596"]
 			id: "4B7A99E57F5F5621"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07FBB35A4D8D773F"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "132A5D3077875953"
 				item: "superflatcore:basic_air_intake_cover"
 				type: "item"
 			}]
-			x: 9.5d
-			y: -3.0d
+			x: 14.5d
+			y: -20.0d
 		}
 		{
 			dependencies: ["3473E60E02BE60C8"]
 			id: "273F0D0F9FBF6DC6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C339CEFB1F85214"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "0ADFBDC52067E98B"
 				item: "gtceu:lv_dual_input_hatch"
 				type: "item"
 			}]
-			x: 3.5d
-			y: -1.5d
+			x: 6.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["7B7308D10C02709D"]
 			id: "2AEC86DE3F47F93E"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "046ADC1819A73E70"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "7D0379AA46FB178A"
 				item: "ae2:crystal_resonance_generator"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 1.5d
+			x: 15.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			id: "479E83BF3BC098BD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5188FAF498964AFC"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6209563C51CC9B06"
+				item: "gtceu:mv_compressor"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["479E83BF3BC098BD"]
+			description: ["你需要在开采机下方紧贴着放置九个压缩钻石块来让它开采粗钻石"]
+			id: "71E8DBC6961D1F76"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59003032E28B4373"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			tasks: [{
+				id: "23A89FD65052658F"
+				item: "kubejs:compress_diamond_block"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"1DD02FAA0FE60E2E"
+				"5AACF159669755B3"
+			]
+			description: [
+				"一直筛选你的石英粉就有概率获得赛特斯石英粉"
+				"哦对了，你最好从一开始就开始筛"
+			]
+			id: "44A077448459695B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "43EDBA7D16A1F010"
+					item: "ae2:certus_quartz_dust"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "172EA92377378BD5"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3218A8B471C557F9"
+				item: "ae2:certus_quartz_dust"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["03AC8E2375D7EBBC"]
+			description: [
+				"当然，你可以选择两种方法制作它，一种材料较为原始，但是产量少"
+				"另一种材料比较“现代”，但是产量高"
+				"&m虽然说是“现代”实际上还是MV必须做的东西&r"
+			]
+			id: "0B3D3A847BF0799F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "679D6B8EDA627B49"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			tasks: [{
+				id: "33998354F42CB4B5"
+				item: "gtceu:mixed_quartz_fiber_dust"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["5C2E66D757D1E68F"]
+			id: "20B3BAF75BD1BD87"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "155795A4842F5565"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			tasks: [{
+				id: "71D1477E291ECDDD"
+				item: "gtceu:kanthal_ingot"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["012BAB48DF58C558"]
+			description: [
+				"老大你怎么在魔法线里"
+				"不过后面IV出了镧处理也是能完成的"
+			]
+			id: "2FE5EBFC1A6F6522"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70316D5AC1C177ED"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "070684942A2A4B0C"
+				item: {
+					Count: 1
+					id: "expatternprovider:infinity_cell"
+					tag: {
+						record: {
+							"#c": "ae2:f"
+							id: "minecraft:water"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["4080056FD16F9920"]
+			id: "012BAB48DF58C558"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "538CAC81CEFCF2E9"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "628891973F022D31"
+				item: "superflatcore:super_infinite_water_cover"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			description: ["在本整合包，它被降级到MV电压即可制作"]
+			id: "4080056FD16F9920"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7920EB173000C7CE"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4E709194E669EB77"
+				item: "gtceu:infinite_water_cover"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["3DBDFDF6FA0F3754"]
+			description: [
+				"以及再次提醒一次"
+				"&l&c千万不要&r破坏掉初始小屋下方的强化深板岩，否则你会死档"
+				"至少用纸箱保留几个强化深板岩并保证你不会丢失"
+			]
+			id: "6A92400822DC8608"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "18E0782A05F35862"
+					item: "industrial_platform:industrial_platform"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A365DE8FADC6CF9"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "00B53908935DBC61"
+				item: "industrial_platform:industrial_platform"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["44A077448459695B"]
+			description: ["如果你没有做LV的魔法线，你只能先做HV搅拌机和土制虚空矿机以制作LV力场发生器了"]
+			id: "62A9117427DCC78A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "130B21B1F628504C"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			tasks: [{
+				id: "75BDB3242A9B65FA"
+				item: "gtceu:lv_ae_assembler"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["31C6A78070C42C1F"]
+			id: "4C0DA2BCAB652F10"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4227D4914636F353"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "15BF4637C84B7614"
+				item: "superflatcore:mv_energy_input_hatch_4a"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["4C0DA2BCAB652F10"]
+			id: "10CDE61D82A67134"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1EE4237FC47BA47D"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "06FE0F5C2F947FA1"
+				item: "superflatcore:mv_energy_input_hatch_16a"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["67DFF2295F70A596"]
+			description: ["其实它很有用……"]
+			id: "6CD9112A5314D2A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7CC9FE10A51D9C2B"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "09E177E2F873FB07"
+				item: "gtceu:implosion_compressor"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -18.0d
 		}
 	]
 	title: "&bMV&r 蓝色妖姬和他的切尔西"

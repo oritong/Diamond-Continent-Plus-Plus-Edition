@@ -166,5 +166,59 @@
       "gtceu:magical_gold_ingot"
     ],
     "resultItems": "kubejs:magical_gold_ingot"
+  },
+  {
+    "matchItems": [
+      "atomicembers:ingot_uranium"
+    ],
+    "resultItems": "gtceu:uranium_235_ingot"
+  },
+  {
+    "matchItems": [
+      "atomicembers:plate_uranium_238"
+    ],
+    "resultItems": "gtceu:uranium_plate"
+  },
+  {
+    "matchItems": [
+      "atomicembers:ingot_uranium_238"
+    ],
+    "resultItems": "gtceu:uranium_ingot"
+  },
+  {
+    "matchItems": [
+      "atomicembers:plate_uranium"
+    ],
+    "resultItems": "gtceu:uranium_235_plate"
+  },
+  {
+    "matchItems": [
+      "atomicembers:nugget_uranium"
+    ],
+    "resultItems": "gtceu:uranium_235_nugget"
+  },
+  {
+    "matchItems": [
+      "atomicembers:nugget_uranium_238"
+    ],
+    "resultItems": "gtceu:uranium_nugget"
+  },
+  {
+    "matchItems": [
+      "atomicembers:block_uranium"
+    ],
+    "resultItems": "gtceu:uranium_235_block"
+  },
+  {
+    "matchItems": [
+      "atomicembers:block_uranium_238"
+    ],
+    "resultItems": "gtceu:uranium_block"
+  },
+  {
+    "matchItems": [
+      "gtceu:refined_radiance_ingot"
+    ],
+    "resultItems": "create:refined_radiance"
   }
 ]

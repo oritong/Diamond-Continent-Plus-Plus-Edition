@@ -28,7 +28,7 @@ ServerEvents.recipes(e => {
     let circuits = ['ulv', 'lv', 'mv', 'hv', 'ev', 'iv', 'luv', 'zpm', 'uv', 'uhv', 'uev', 'uiv', 'uxv', 'opv', 'max']
     circuits.forEach((a, n) => {
         let tier = n + 1
-        e.recipes.gtceu.packer().itemInputs(`#gtceu:circuits/${a}`).itemOutputs(`kubejs:general_circuit_${a}`).circuit(13).duration(tier * 2 * 20).EUt(tier * 4)
+        e.recipes.gtceu.packer().itemInputs(`#gtceu:circuits/${a}`).itemOutputs(`kubejs:general_circuit_${a}`).circuit(13).duration(tier * 2).EUt(tier * 4)
     })
     let packet_round = [
         ['sfm:manager', 'sfm:tunnelled_manager'],
@@ -58,4 +58,5 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.packer().itemInputs('sfm:fancy_cable').itemOutputs('sfm:cable').duration(20).EUt(12).circuit(3)
     e.recipes.gtceu.packer().itemInputs('sfm:tough_fancy_cable').itemOutputs('sfm:tough_cable').duration(20).EUt(12).circuit(3)
     e.recipes.gtceu.packer().itemInputs('sfm:tunnelled_fancy_cable').itemOutputs('sfm:tunnelled_cable').duration(20).EUt(12).circuit(3)
+    e.recipes.gtceu.packer().itemInputs('gtceu:trinium_ingot', 'minecraft:netherite_ingot', 'gtceu:enriched_naquadah_ingot').itemOutputs('gtnn:heavy_ingot_t1').duration(60*20).EUt(GTValues.VA[GTValues.IV])
 })

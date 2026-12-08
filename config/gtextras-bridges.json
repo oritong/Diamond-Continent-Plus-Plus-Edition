@@ -1,0 +1,31 @@
+{
+  "einstein_rosen": {
+    "displayName": "Einstein-Rosen Bridge",
+    "color": "000000",
+    "returnColor": "FFFFFF",
+    "resonanceCap": 10000,
+    "resonanceDecayPerSecond": 1,
+    "range": 24,
+    "tiers": ["uv"],
+    "hatchItem": "#gtceu:circuits/uxv",
+    "energy": { "enabled": false }
+  },
+  "wireless_energy": {
+    "displayName": "Wireless Energy",
+    "color": "FFC94A",
+    "returnColor": "3A2A08",
+    "range": 64,
+    "tiers": ["uv"],
+    "hatchItem": "#gtceu:circuits/opv",
+    "energy": {
+      "enabled": true,
+      "range": 64,
+      "lossPercent": 0,
+      "maxAmperage": 0,
+      "bufferTicks": 20,
+      "bufferSize": 0,
+      "allowTierMismatch": false,
+      "amperages": [1, 2, 4, 8, 16]
+    }
+  }
+}

@@ -74,6 +74,11 @@ ServerEvents.recipes(e => {
             recipe.EUt(Math.max(1, Math.ceil(eu * 0.95))).duration(duration)
         } catch (err) { }
     })
+    e.recipes.gtceu.assembler('kubejs:assembler/neutron_accelerator_iv')
+        .itemInputs('gtnn:inverter', 'gtceu:iv_machine_hull', '2x gtceu:tungsten_single_cable', '#forge:plates/silicone_rubber', '4x #forge:plates/magnetic_steel', '2x #forge:double_plates/tungsten_carbide', '2x gtceu:iv_electric_motor', 'mekanism:pellet_plutonium', 'mekanism:pellet_polonium')
+        .inputFluids(Fluid.of('gtceu:mar_m_200_steel', 288))
+        .itemOutputs('gtnn:iv_neutron_accelerator')
+        .EUt(7680).duration(300)
     let sfm_cable = ['hv', 'ev', 'iv', 'luv', 'zpm', 'uv']
     sfm_cable.forEach((a, n) => {
         e.recipes.gtceu.assembler().duration(600 / (n + 1)).EUt(120 * (4 ** (n + 1))).itemInputs(`${4 ** (n + 1)}x gtceu:inert_machine_casing`, `${4 ** (n + 1)}x minecraft:ender_eye`, `${Math.round(2 ** ((n * 1.5) + 1))}x gtceu:${a}_conveyor_module`, `${Math.round(2 ** ((n * 1.5) + 1))}x gtceu:${a}_electric_pump`).itemOutputs(`${16 ** ((n / 2) + 1)}x sfm:cable`).circuit(3)
@@ -123,8 +128,11 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.assembler().itemInputs('ae2:advanced_card', '2x mekanism:dust_refined_obsidian', '#gtceu:circuits/mv').inputFluids(Fluid.of('gtceu:vanadium_steel', 288)).itemOutputs('pipez:advanced_upgrade').EUt(24 * 4).duration(20 * 8 * 2)
     e.recipes.gtceu.assembler().itemInputs('tconstruct:seared_bricks', '16x gtceu:stone_plate', '8x gtceu:copper_plate', Item.of('tconstruct:large_plate', '{Material:"tgears:andesite_alloy"}').strongNBT(), '6x gtceu:bronze_large_fluid_pipe', '4x gtceu:treated_wood_frame', '#forge:glass_panes/colorless', '4x #gtceu:circuits/lv').inputFluids(Fluid.of('gtceu:steel', 576)).circuit(2).itemOutputs('tconstruct:smeltery_controller').EUt(12).duration(20 * 24)
     e.recipes.gtceu.assembler().itemInputs('16x gtceu:damascus_steel_ingot', '16x gtceu:treated_wood_plate', '8x mekanism:ingot_steel', '2x create:shaft').inputFluids(Fluid.of('gtceu:soldering_alloy', 576)).circuit(2).itemOutputs('2x create:crushing_wheel').EUt(60).duration(18 * 20)
-    e.recipes.gtceu.assembler().itemInputs('16x gtceu:red_steel_plate', '4x #gtceu:circuits/hv', '4x kubejs:machine_core_2', '4x gtceu:stainless_steel_frame', '4x gtceu:aluminium_gear', '4x gtceu:polytetrafluoroethylene_large_fluid_pipe').circuit(19).inputFluids(Fluid.of('gtceu:andesite_alloy', 14112)).itemOutputs('gtnn:exxonmobil_chemical_plant').EUt(240).duration(150 * 20)
+    e.recipes.gtceu.assembler().itemInputs('16x gtceu:red_steel_plate', '4x #gtceu:circuits/hv', '4x kubejs:machine_core_2', '2x gtceu:large_chemical_reactor', '4x gtceu:stainless_steel_frame', '4x gtceu:aluminium_gear', '4x gtceu:polytetrafluoroethylene_large_fluid_pipe').circuit(19).inputFluids(Fluid.of('gtceu:andesite_alloy', 14112)).itemOutputs('gtnn:exxonmobil_chemical_plant').EUt(240).duration(150 * 20)
     e.recipes.gtceu.assembler().itemInputs('gtceu:clean_machine_casing', '2x gtceu:maintenance_hatch', '2x gtceu:hv_robot_arm', '4x #gtceu:circuits/hv', '2x gtceu:lv_field_generator').itemOutputs('gtceu:auto_maintenance_hatch').inputFluids(Fluid.of('gtceu:ethyl_cyanoacrylate', 250)).EUt(GTValues.VA[GTValues.HV]).duration(6 * 20)
+    e.recipes.gtceu.assembler('kubejs:lv_digital_miner').itemInputs('kubejs:machine_core_1', '2x gtceu:lv_conveyor_module', '2x gtceu:lv_robot_arm', 'gtceu:lv_emitter', 'gtceu:lv_sensor', '2x #gtceu:circuits/mv').inputFluids(Fluid.of('gtceu:soldering_alloy', 144)).itemOutputs('gtmthings:lv_digital_miner').duration(10 * 20).EUt(GTValues.VA[GTValues.LV])
+    e.recipes.gtceu.assembler('kubejs:mv_digital_miner').itemInputs('kubejs:machine_core_2', '2x gtceu:mv_conveyor_module', '2x gtceu:mv_robot_arm', 'gtceu:mv_emitter', 'gtceu:mv_sensor', '2x #gtceu:circuits/hv').inputFluids(Fluid.of('gtceu:soldering_alloy', 144)).itemOutputs('gtmthings:mv_digital_miner').duration(10 * 20).EUt(GTValues.VA[GTValues.MV])
+    e.recipes.gtceu.assembler('kubejs:hv_digital_miner').itemInputs('kubejs:machine_core_2', '2x gtceu:hv_conveyor_module', '2x gtceu:hv_robot_arm', 'gtceu:hv_emitter', 'gtceu:hv_sensor', '2x #gtceu:circuits/ev').inputFluids(Fluid.of('gtceu:soldering_alloy', 144)).itemOutputs('gtmthings:hv_digital_miner').duration(10 * 20).EUt(GTValues.VA[GTValues.HV])
     e.recipes.gtceu.assembler().itemInputs('gtceu:hv_machine_hull', '4x gtceu:stainless_steel_frame', '8x gtceu:damascus_steel_drill_head', '4x gtceu:mv_fluid_drilling_rig', '4x gtmthings:lv_digital_miner', '4x gtmthings:mv_digital_miner', '4x gtmthings:hv_digital_miner', '4x gtceu:red_steel_gear').circuit(2).itemOutputs('gtceu:directional_void_miner').EUt(GTValues.VA[GTValues.HV]).duration(10 * 20)
     e.recipes.gtceu.assembler().itemInputs('gtceu:lv_machine_hull', 'sfm:cable', '4x #gtceu:circuits/hv', 'gtceu:computer_monitor_cover').inputFluids(Fluid.of('gtceu:polytetrafluoroethylene', 1296)).itemOutputs('sfm:manager').EUt(GTValues.VA[GTValues.HV] * 0.75).duration(8 * 20)
     e.recipes.gtceu.assembler().itemInputs('4x minecraft:redstone', '4x gtceu:clay_dust').itemOutputs('16x curvy_pipes:redstone_cable').inputFluids(Fluid.of('minecraft:water', 1000)).EUt(8).duration(14 * 20)
@@ -169,5 +177,53 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.assembler().itemInputs('kubejs:machine_core_1', '3x gtceu:caminite_brick_plate', '3x gtceu:tin_small_item_pipe', '2x gtceu:lead_ingot').circuit(2).itemOutputs('embers:mechanical_core').duration(4 * 20).EUt(8)
     e.recipes.gtceu.assembler().itemInputs('4x botania:livingrock_bricks', 'ars_nouveau:arcane_core', '2x kubejs:machine_core_2', '3x gtceu:lv_field_generator', '8x gtceu:magical_gold_ingot', '2x gtceu:mv_electric_pump', '16x embers:ember_crystal', '7x botania:rune_mana').inputFluids(Fluid.of('tconstruct:molten_pig_iron', 360)).itemOutputs('superflatcore:mana_oppressor').EUt(33).duration(38 * 20)
     e.recipes.gtceu.assembler().itemInputs('botania:chiseled_livingrock_bricks', '4x ars_nouveau:source_jar', '7x gtceu:magical_gold_nugget', '2x gtceu:lv_field_generator').inputFluids(Fluid.of('gtceu:glue', 450)).itemOutputs('superflatcore:mana_fluid_input_hatch').EUt(17).duration(4 * 20)
-    e.recipes.gtceu.assembler().itemInputs('gtceu:polyvinyl_chloride_foil', '3x minecraft:paper').itemOutputs('minecraft:book').inputFluids(Fluid.of('oritong:latex')).EUt(16).duration(2*20)
+    e.recipes.gtceu.assembler().itemInputs('gtceu:polyvinyl_chloride_foil', '3x minecraft:paper').itemOutputs('minecraft:book').inputFluids(Fluid.of('oritong:latex')).EUt(16).duration(2 * 20)
+    e.recipes.gtceu.assembler().itemInputs('2x gtceu:double_steel_plate', '2x gtceu:glass_tube', '2x gtceu:graphite_dust', '2x gtceu:fine_copper_wire', 'gtceu:red_alloy_rod').itemOutputs('mekanism:electrolytic_core').EUt(GTValues.VA[GTValues.LV]).duration(6 * 20)
+    e.recipes.gtceu.assembler('kubejs:drill_head_aluminium').itemInputs('4x #forge:plates/aluminium', '4x #forge:plates/steel').itemOutputs('gtceu:aluminium_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_blue_steel').itemInputs('4x #forge:plates/blue_steel', '4x #forge:plates/steel').itemOutputs('gtceu:blue_steel_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_bronze').itemInputs('4x #forge:plates/bronze', '4x #forge:plates/steel').itemOutputs('gtceu:bronze_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_cobalt_brass').itemInputs('4x #forge:plates/cobalt_brass', '4x #forge:plates/steel').itemOutputs('gtceu:cobalt_brass_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_damascus_steel').itemInputs('4x #forge:plates/damascus_steel', '4x #forge:plates/steel').itemOutputs('gtceu:damascus_steel_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_diamond').itemInputs('4x #forge:plates/diamond', '4x #forge:plates/steel').itemOutputs('gtceu:diamond_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_duranium').itemInputs('4x #forge:plates/duranium', '4x #forge:plates/steel').itemOutputs('gtceu:duranium_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_hsse').itemInputs('4x #forge:plates/hsse', '4x #forge:plates/steel').itemOutputs('gtceu:hsse_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_invar').itemInputs('4x #forge:plates/invar', '4x #forge:plates/steel').itemOutputs('gtceu:invar_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_iron').itemInputs('4x #forge:plates/iron', '4x #forge:plates/steel').itemOutputs('gtceu:iron_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_naquadah_alloy').itemInputs('4x #forge:plates/naquadah_alloy', '4x #forge:plates/steel').itemOutputs('gtceu:naquadah_alloy_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_netherite').itemInputs('4x #forge:plates/netherite', '4x #forge:plates/steel').itemOutputs('gtceu:netherite_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_neutronium').itemInputs('4x #forge:plates/neutronium', '4x #forge:plates/steel').itemOutputs('gtceu:neutronium_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_red_steel').itemInputs('4x #forge:plates/red_steel', '4x #forge:plates/steel').itemOutputs('gtceu:red_steel_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_rose_gold').itemInputs('4x #forge:plates/rose_gold', '4x #forge:plates/steel').itemOutputs('gtceu:rose_gold_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_stainless_steel').itemInputs('4x #forge:plates/stainless_steel', '4x #forge:plates/steel').itemOutputs('gtceu:stainless_steel_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_steel').itemInputs('8x #forge:plates/steel').itemOutputs('gtceu:steel_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_sterling_silver').itemInputs('4x #forge:plates/sterling_silver', '4x #forge:plates/steel').itemOutputs('gtceu:sterling_silver_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_titanium').itemInputs('4x #forge:plates/titanium', '4x #forge:plates/steel').itemOutputs('gtceu:titanium_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_tungsten_carbide').itemInputs('4x #forge:plates/tungsten_carbide', '4x #forge:plates/steel').itemOutputs('gtceu:tungsten_carbide_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_tungsten_steel').itemInputs('4x #forge:plates/tungsten_steel', '4x #forge:plates/steel').itemOutputs('gtceu:tungsten_steel_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_ultimet').itemInputs('4x #forge:plates/ultimet', '4x #forge:plates/steel').itemOutputs('gtceu:ultimet_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_vanadium_steel').itemInputs('4x #forge:plates/vanadium_steel', '4x #forge:plates/steel').itemOutputs('gtceu:vanadium_steel_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler('kubejs:drill_head_wrought_iron').itemInputs('4x gtceu:wrought_iron_plate', '4x gtceu:diamond_plate').itemOutputs('gtceu:wrought_iron_drill_head').circuit(6).EUt(20).duration(160)
+    e.recipes.gtceu.assembler().notConsumable('tgears:hand_cast').itemInputs('create:andesite_alloy').inputFluids(Fluid.of('gtceu:brass', 1296)).itemOutputs('create:brass_hand').EUt(30).duration(8 * 20)
+    e.recipes.gtceu.assembler().notConsumable('tgears:whisk_cast').itemInputs('create:andesite_alloy').inputFluids(Fluid.of('gtceu:iron', 1296)).itemOutputs('create:whisk').EUt(30).duration(8 * 20)
+    e.recipes.gtceu.assembler('kubejs:assembler/wood_drum').itemInputs('#minecraft:planks', '2x gtceu:long_steel_rod').itemOutputs('gtceu:wood_drum').circuit(2).EUt(GTValues.VA[GTValues.ULV]).duration(4 * 20)
+    let mv_dual_hatch_polymers = [
+        ['polyethylene', 864],
+        ['polytetrafluoroethylene', 432],
+        ['polybenzimidazole', 216]
+    ]
+    let mv_dual_hatches = [
+        ['import', 'gtceu:mv_dual_input_hatch', 1],
+        ['export', 'gtceu:mv_dual_output_hatch', 2]
+    ]
+    mv_dual_hatches.forEach(([dir, output, circuit]) => {
+        mv_dual_hatch_polymers.forEach(([polymer, amount]) => {
+            e.recipes.gtceu.assembler(`kubejs:assembler/dual_${dir}_bus_mv_${polymer}`)
+                .itemInputs('gtceu:mv_input_bus', 'gtceu:mv_input_hatch', 'gtceu:stainless_steel_nonuple_fluid_pipe', '3x #forge:frames/aluminium')
+                .circuit(circuit)
+                .inputFluids(Fluid.of(`gtceu:${polymer}`, amount))
+                .itemOutputs(output)
+                .EUt(GTValues.VA[GTValues.MV])
+                .duration(300)
+        })
+    })
 })

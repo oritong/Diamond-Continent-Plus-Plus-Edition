@@ -1,0 +1,20 @@
+{
+	"page.basics": "基础控制",
+	"page.interface": "其他操作",
+	"move.forward": "朝视线方向移动。",
+	"move.left": "向左侧移。",
+	"move.back": "保持朝向并后退。",
+	"move.right": "向右侧移。",
+	"jump": "跳上高一格的方块。",
+	"sprint": "向前移动时加速奔跑。",
+	"sneak": "放轻脚步，靠近边缘时减速。",
+	"inventory": "打开物品栏管理物品。",
+	"offhand": "交换主手与副手的物品。",
+	"pick": "选取视线中的方块。",
+	"perspective": "在不同相机视角间切换。",
+	"chat": "打开聊天窗口。",
+	"pause.name": "游戏菜单",
+	"pause": "打开游戏菜单。",
+	"tooltips.name": "高级物品提示",
+	"tooltips": "切换物品 ID 和耐久等详细信息。"
+}

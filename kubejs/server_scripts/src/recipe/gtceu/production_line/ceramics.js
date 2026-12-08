@@ -17,6 +17,10 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.electric_blast_furnace().itemInputs('gtceu:tungsten_tetraboride_mixture_dust').itemOutputs('gtceu:tungsten_tetraboride_ceramic_dust').EUt(480).duration(5 * 20).blastFurnaceTemp(3475)
     e.recipes.gtceu.chemical_bath().itemInputs('9x gtceu:tungsten_tetraboride_ceramic_dust').inputFluids(Fluid.of('gtceu:nickel', 1000)).itemOutputs('gtceu:raw_tungsten_tetraboride_ceramic_block').EUt(500).duration(200)
     e.recipes.gtceu.electric_blast_furnace().itemInputs('gtceu:raw_tungsten_tetraboride_ceramic_block').inputFluids(Fluid.of('gtceu:helium', 500)).itemOutputs('gtceu:tungsten_tetraboride_ceramic_block').EUt(120).duration(600).blastFurnaceTemp(2700)
+    //氧化硅岩陶瓷
+    e.recipes.gtceu.chemical_reactor().itemInputs('gtceu:naquadah_dust', 'gtceu:tiny_enriched_naquadah_dust').inputFluids(Fluid.of('gtceu:hydrogen_peroxide', 2000)).itemOutputs('gtceu:naquadah_oxide_ceramic_dust').outputFluids(Fluid.of('minecraft:water', 2000)).EUt(120).duration(13 * 20)
+    e.recipes.gtceu.chemical_bath().itemInputs('9x gtceu:naquadah_oxide_ceramic_dust').inputFluids(Fluid.of('gtceu:reinforced_epoxy_resin', 1000)).itemOutputs('gtceu:raw_naquadah_oxide_ceramic_block').EUt(7680).duration(200)
+    e.recipes.gtceu.electric_blast_furnace().itemInputs('gtceu:raw_naquadah_oxide_ceramic_block').inputFluids(Fluid.of('gtceu:helium', 500)).itemOutputs('gtceu:naquadah_oxide_ceramic_block').EUt(7680).duration(600).blastFurnaceTemp(5400)
 })
 //氮化铝陶瓷
 /*
@@ -42,12 +46,10 @@ ServerEvents.recipes(e => {
 9四硼化钨陶瓷粉+1B液态镍=四硼化钨陶瓷粗坯 200t 500eu 化浸
 四硼化钨陶瓷粗坯+500气态氦=四硼化钨陶瓷块 600t 2700k 120eu 电高
 */
-//氧化锆陶瓷
+//氧化硅岩陶瓷
 /*
-
-*/
-//氧化硅岩
-/*
-
+硅岩粉+小撮富集硅岩粉+2000过氧化氢=氧化硅岩陶瓷粉+2000水 化反 13*20t 120eu
+9氧化硅岩陶瓷粉+1000液态强化环氧树脂=氧化硅岩陶瓷粗坯 化浸 200t 7680eu
+氧化硅岩陶瓷粗坯+500气态氦=氧化硅岩陶瓷块 600t 5400k 7680eu 电高
 */
 //

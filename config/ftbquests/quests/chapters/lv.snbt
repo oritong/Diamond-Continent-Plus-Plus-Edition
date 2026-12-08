@@ -68,6 +68,26 @@
 			reveal_on_hover: 0b
 			source: "q:5d831998676a86b6"
 		}
+		{
+			dependency: "q:6e3bec42edf00b3"
+			reveal_on_hover: 0b
+			source: "q:1c8b64503202ff69"
+		}
+		{
+			dependency: "q:753e6963a939c10c"
+			reveal_on_hover: 0b
+			source: "q:267573ce52c3d840"
+		}
+		{
+			dependency: "q:64bbf484e99da208"
+			reveal_on_hover: 0b
+			source: "q:267573ce52c3d840"
+		}
+		{
+			dependency: "q:6271d4962a877bd5"
+			reveal_on_hover: 0b
+			source: "q:2ce2c5d570aa6b39"
+		}
 	]
 	quest_links: [
 		{
@@ -108,6 +128,21 @@
 			]
 			id: "267573CE52C3D840"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "3B1C476E3A8BC6A3"
+					item: "gtceu:basic_electronic_circuit"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59469A20FC315F9D"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "4D5CE56AB53B6AC0"
@@ -126,6 +161,12 @@
 			hide_dependency_lines: true
 			id: "0A801BE87DDB3EF5"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2604B8B3A8996E53"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "657128B8FF91D180"
 				item: "gtceu:lv_assembler"
@@ -143,6 +184,12 @@
 			hide_dependency_lines: true
 			id: "31542A56C5EB426A"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "154039610C2BF2F7"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "28957112BC071F58"
 				item: "gtceu:lv_extractor"
@@ -163,6 +210,12 @@
 			]
 			id: "75D53910955076F4"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F9440F9F37C1715"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "20E65C9F001DFBC2"
 				item: "gtceu:cupronickel_coil_block"
@@ -175,6 +228,12 @@
 			dependencies: ["01552BF7F242DB97"]
 			id: "520AA8FCA3262F01"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F33FABBC40288D1"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "67D09165290AD3CE"
 				item: "gtceu:heatproof_machine_casing"
@@ -191,11 +250,17 @@
 				"0141E67F25664E83"
 			]
 			description: [
-				""
+				"等你烧出了第一个铝就可以助力你制作更多的电力高炉"
 				"{image:quest_enhance:textures/ftb/clipboard_1785983381625.png width:199 height:213 align:center fit:true}"
 			]
 			id: "094FE4A5EB340B2F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D67406FA531E967"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "526363F5BD823565"
 				item: "gtceu:electric_blast_furnace"
@@ -208,6 +273,12 @@
 			dependencies: ["06E3BEC42EDF00B3"]
 			id: "76EE097DFAF0A738"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C4DBB1D796AEB84"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "51CD4640309BD8D4"
 				item: "gtceu:lv_electrolyzer"
@@ -221,6 +292,21 @@
 			description: ["电解蓝宝石获得铝粉"]
 			id: "140E6453D0046FA6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "29323C6F03EEF151"
+					item: "gtceu:aluminium_dust"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "062D07B8CE075AFC"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "5139CBC8D21E0960"
 				item: "gtceu:aluminium_dust"
@@ -234,8 +320,37 @@
 				"094FE4A5EB340B2F"
 				"140E6453D0046FA6"
 			]
+			description: [
+				"格雷特有的机制：双仓升压"
+				"你可以在支持的机器中通过同时放置两个相同电压的能源仓来让机器达到下个电压"
+				"例如通过在电力高炉结构上放置两个LV能源仓，你就可以让它运行MV等级的配方！"
+				""
+				"如果你想加快烧铝锭的进度，你应该去通过离心机和集气室制作出氮气"
+			]
 			id: "5F7F2159EB60A4BE"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 20
+					id: "06657A9D8964D7C3"
+					item: "gtceu:heatproof_machine_casing"
+					random_bonus: 10
+					type: "item"
+				}
+				{
+					count: 12
+					id: "69EB3D9C2040AE5E"
+					item: "gtceu:cupronickel_coil_block"
+					random_bonus: 6
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78A080AE0B2DDC7D"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "7E87D2675767883E"
 				item: "gtceu:aluminium_ingot"
@@ -249,8 +364,30 @@
 				"5F7F2159EB60A4BE"
 				"4CBC5A84BE4BC7BA"
 			]
+			description: [
+				"我猜到现在你的工业区应该很大了"
+				"现在你可以用一些（并不）廉价的方式快速移动"
+				"比如……微光！"
+				"用支配之杖潜行右键点击第一个微光，然后在不超过20格的地方再点击另一个，就能实现单向移动了！"
+				"————————————"
+				"当然，如果你不是很喜欢魔法的话，你还可以选择机械动力的超级管道来移动"
+			]
 			id: "7502FCD6A0550797"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "4001803BBCB48AB8"
+					item: "botania:light_relay"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27E26F1CEE3E8870"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "5170ABAEA0C3084F"
 				item: "kubejs:machine_core_2"
@@ -267,6 +404,12 @@
 			]
 			id: "4A8E8D823DF637E7"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A3339A2EAD9C6CB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "机魂愉悦"
 			tasks: [
 				{
@@ -292,6 +435,20 @@
 			]
 			id: "4B2A497349B37FF0"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "176A4F13CC139435"
+					item: "kubejs:originium"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10B1F75C986DF90F"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "37EFA3E9F88C64E2"
 				item: "kubejs:grizzly_chute"
@@ -304,6 +461,12 @@
 			dependencies: ["4B2A497349B37FF0"]
 			id: "2CA320A187DEF513"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "51CC537430D448F6"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "13E118E58531D0F5"
 				item: "gtceu:oilsands_dust"
@@ -315,14 +478,18 @@
 		{
 			dependencies: ["75D53910955076F4"]
 			description: [
-				""
-				""
-				""
+				"如图搭建余烬能量供能链路即可为工作盆加热（注意用软锤连接发射器与接收器）"
 				"{image:quest_enhance:textures/ftb/clipboard_1790475123888.png width:445 height:153 align:center fit:true}"
 			]
 			id: "7C50239915877387"
 			min_width: 450
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "72AB1613BED7CA3D"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0CBF0A9A81560A58"
 				item: "moreburners:ember_burner"
@@ -335,11 +502,28 @@
 			dependencies: [
 				"7C50239915877387"
 				"2CA320A187DEF513"
+				"6271D4962A877BD5"
 			]
-			description: ["请注意，油砂离心出来的重油在MV才可以使用，所以你现在只能使用机械动力获得次一些的原油和轻油"]
+			description: [
+				"请注意，油砂离心出来的重油在MV才可以使用，所以你现在只能使用机械动力获得次一些的原油和轻油"
+				"你需要用蒸馏室来完成原始人石化，送你一个"
+			]
 			icon: "gtceu:oil_medium_bucket"
 			id: "222DE3F2DA123486"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "08DF7F0BEEEF82DC"
+					item: "gtceu:lv_distillery"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4102D2DBE24F6497"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "510890B3A95E4301"
 				type: "checkmark"
@@ -349,7 +533,10 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["222DE3F2DA123486"]
+			dependencies: [
+				"222DE3F2DA123486"
+				"6271D4962A877BD5"
+			]
 			description: [
 				"注意到在这个路线，你可能需要蒸汽，如果你蒸汽不用来发电这里推荐直接制作高压太阳能蒸汽，够用了"
 				"当然，用余烬的微型锅炉也是可以的"
@@ -361,6 +548,12 @@
 			id: "4CBC5A84BE4BC7BA"
 			min_width: 300
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A5C7DA81587C9C3"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6885A54B6AE2E634"
 				type: "checkmark"
@@ -381,6 +574,21 @@
 			icon_scale: 1.2d
 			id: "3DBDFDF6FA0F3754"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "737B1CB6959D6D5B"
+					item: "gtceu:mv_machine_hull"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C454267518623C7"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
@@ -393,10 +601,17 @@
 		}
 		{
 			dependencies: ["19DB31004C991895"]
-			description: ["通过制作富集仓，富集提取机，冶金灌注机，你可以用黑曜石板和红石快速制作ULV级电路"]
+			dependency_requirement: "one_completed"
+			description: ["通过制作冶金富集器，富集提取机，冶金灌注机，你可以用黑曜石板和红石快速制作ULV级电路"]
 			id: "64BBF484E99DA208"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C68C531BFDC4E38"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "06BBFD814E0BBB0E"
 				item: "mekanism:basic_control_circuit"
@@ -407,10 +622,17 @@
 		}
 		{
 			dependencies: ["19DB31004C991895"]
+			dependency_requirement: "one_completed"
 			description: ["而且，你还可以获得灌注合金，它可以制作LV等级的超导体"]
 			id: "753E6963A939C10C"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73B9A4E1426B9255"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "circle"
 			tasks: [{
 				id: "2F0B8464C8E18609"
 				item: "mekanism:alloy_infused"
@@ -421,10 +643,19 @@
 		}
 		{
 			dependencies: ["350734D299BC4544"]
-			description: ["你还可以制作焊锡了"]
+			description: [
+				"你可以制作焊锡了（如果不清楚锑从哪里来，可以查看雄黄粉的离心配方）"
+				"同时，你需要石墨来制作电解核心"
+			]
 			hide_dependency_lines: true
 			id: "06E3BEC42EDF00B3"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D3CC054D79F3DD0"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "496952A1AF5C1BC3"
 				item: "gtceu:lv_centrifuge"
@@ -443,6 +674,12 @@
 			]
 			id: "1EECEBB179CBDAE3"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B99D1D5E8B11078"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3F76B40DA3309C4C"
 				item: "gtceu:gallium_arsenide_dust"
@@ -454,12 +691,26 @@
 		{
 			dependencies: ["1EECEBB179CBDAE3"]
 			description: [
-				"你得先搓几个来制作电路装配机已获得更简单的LV级电路"
+				"你得先搓几个来制作电路装配机以获得更简单的LV级电路"
 				"想要直接跳到这里？"
 				"先把组装机和提取机做了"
 			]
 			id: "30BD2D2DCD362761"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5C945905836AB6BA"
+					item: "gtceu:good_electronic_circuit"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "029E69105E13C2E6"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			shape: "circle"
 			tasks: [{
 				id: "7FC5A50533995C07"
@@ -471,10 +722,16 @@
 		}
 		{
 			dependencies: ["30BD2D2DCD362761"]
-			description: [""]
+			description: ["我不是组装机！"]
 			icon_scale: 1.2d
 			id: "33C204440D09B2A0"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48B30E6B8F82B523"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
@@ -491,9 +748,24 @@
 				"4973A4076DD6F8E6"
 				"64BBF484E99DA208"
 			]
-			description: ["更便宜的LV级电路，但是吃魔法"]
+			description: ["更便宜的LV级电路，但是需要一点小小的魔法"]
 			id: "15B08CC0E3BAB61C"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "44AC9F6008604131"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 32
+					id: "0555DE32E1347123"
+					item: "kubejs:general_circuit_lv"
+					random_bonus: 8
+					type: "item"
+				}
+			]
 			shape: "diamond"
 			tasks: [{
 				id: "11148073E3B4CD4A"
@@ -505,9 +777,18 @@
 		}
 		{
 			dependencies: ["06E3BEC42EDF00B3"]
-			description: ["钴粉需要从离心机离心蓝金石粉中获得"]
+			description: [
+				"钴粉需要从离心机离心蓝金石粉中获得"
+				"灌注室可以通过管道IO输入输出，但是需要进行过滤！"
+			]
 			id: "0915454B214E367B"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CBDCEC0BCC41F23"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4F8F6719EEA460C3"
 				item: "ars_nouveau:imbuement_chamber"
@@ -520,6 +801,12 @@
 			dependencies: ["0915454B214E367B"]
 			id: "5A0D1CCAC594BCD9"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A3B1B1C24EA5789"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "67F5DD1401D55D32"
 				item: "botania:livingrock"
@@ -530,8 +817,15 @@
 		}
 		{
 			dependencies: ["5A0D1CCAC594BCD9"]
+			description: ["将物品投入魔力池，就能得到对应的物品"]
 			id: "5ED94F26402E7983"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "640CD3948B940E76"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "64B8241AC6CCBF10"
 				item: "botania:mana_pool"
@@ -544,6 +838,12 @@
 			dependencies: ["5ED94F26402E7983"]
 			id: "4973A4076DD6F8E6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42E40A44AD2F1558"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "diamond"
 			tasks: [{
 				id: "0C69192116411E58"
@@ -562,6 +862,12 @@
 			hide_dependency_lines: true
 			id: "19DB31004C991895"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "067A9A02C5DEEAB5"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [
 				{
 					id: "53BE7DE5299B43F3"
@@ -588,6 +894,12 @@
 			hide_dependency_lines: true
 			id: "59128394620BEA27"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "306261E45662A0F1"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1C554B3ED2FF7D9A"
 				item: "gtceu:lv_mixer"
@@ -600,6 +912,12 @@
 			dependencies: ["4CB53324615C5A43"]
 			id: "5072F20A545AD750"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EAD7D3183491BF3"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "diamond"
 			tasks: [{
 				id: "7FCA4255C07B03DF"
@@ -613,6 +931,12 @@
 			dependencies: ["5072F20A545AD750"]
 			id: "16F434E40CEE4119"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D2BF36A334472E0"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "diamond"
 			tasks: [
 				{
@@ -636,6 +960,12 @@
 			icon: "embers:alchemy_tablet"
 			id: "4F719BA8877E171A"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6814D79E5AEDCFCB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "diamond"
 			tasks: [
 				{
@@ -661,6 +991,12 @@
 			]
 			id: "7CA7A07372909787"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39502715B9299B5A"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "diamond"
 			tasks: [{
 				id: "4C5C7D928AAA2E2F"
@@ -680,6 +1016,12 @@
 			description: ["你可以把它放进熔化炉熔成熔融末影珍珠，然后再倒进铸造盆，得到末影珍珠块，当你到了HV，解锁了聚爆压缩机，你就可以以4:3的转化率快速得到末影珍珠了"]
 			id: "1E2721FDD3080AED"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6541F6C7CDD6F9DC"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "00798492E580D35D"
 				item: "gtceu:ender_pearl_dust"
@@ -690,12 +1032,23 @@
 		}
 		{
 			dependencies: ["1E2721FDD3080AED"]
-			description: [
-				"如果你找不到焊锡的锑从哪里来，你可以看看雄黄粉的离心"
-				"不过你只能做单方块的覆盖版，距离多方块无线电还有那么一段距离"
-			]
+			description: ["你现在可以制作单方块的无线能量覆盖板了，距离多方块无线电还有那么一段距离"]
 			id: "011B940C0130D153"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "2738E7CFD93DAF73"
+					item: "gtceu:ender_pearl_block"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F6624A584C1750C"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			shape: "diamond"
 			tasks: [{
 				id: "59D8197E9C4DC384"
@@ -713,7 +1066,13 @@
 			description: ["事实上，你可能用不到这个了"]
 			id: "431BEAE85A182D7D"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C39A9E40B42F029"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "13343E6C4094C473"
 				item: "oritong:diamond_upgrade_smithing_template"
@@ -725,29 +1084,45 @@
 		{
 			dependencies: ["7D9E599F858957B1"]
 			description: [
-				"前期也是非常牛逼的管道了，要不是复制这模组管道连不上gt，我都不想给你这个"
 				"不过，它需要一点点的魔法前置"
+				"很不巧，后面要用上这个管道给别的模组供电"
 			]
 			id: "5C83119D6F756527"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3641DC4CB8E4B027"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "gear"
 			tasks: [{
 				id: "592D713C12F33ECC"
 				item: "pipez:energy_pipe"
 				type: "item"
 			}]
-			x: -17.5d
-			y: -4.0d
+			x: -16.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["4CBC5A84BE4BC7BA"]
-			description: [
-				"快速维护你的维护仓……"
-				""
-				"{image:quest_enhance:textures/ftb/clipboard_1785983638743.png width:199 height:200 align:center fit:true}"
-			]
+			description: ["拿着它直接右键你的维护仓，就可以直接维护它……"]
 			id: "20B77F91BF3407C7"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6461C8BC6C46F2FB"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "7DD3F81C37F914B7"
+					item: "gtceu:duct_tape"
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "3416F6D82F2A19A2"
 				item: "gtceu:duct_tape"
@@ -760,6 +1135,12 @@
 			dependencies: ["011B940C0130D153"]
 			id: "489ACC477C6C1483"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D02DFE679D6D3BB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "diamond"
 			tasks: [
 				{
@@ -788,6 +1169,12 @@
 			id: "505150E5B114A8F5"
 			invisible: true
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50D77465B219BB2E"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			size: 1.0d
 			subtitle: "别碰我"
 			tasks: [{
@@ -802,19 +1189,31 @@
 			dependencies: ["79A4B99D85F13A01"]
 			id: "58A983D3D58A5A9F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E6EE6EF853A3B02"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1C7C6B73C72AC4EE"
 				item: "gtmthings:advanced_terminal"
 				match_nbt: false
 				type: "item"
 			}]
-			x: -10.5d
+			x: -12.5d
 			y: -4.0d
 		}
 		{
 			dependencies: ["267573CE52C3D840"]
 			id: "2FEF6F6ED36D45E0"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56F131D7B4A945F8"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "hexagon"
 			tasks: [{
 				id: "12B55BFE2825B969"
@@ -832,9 +1231,17 @@
 				"4BF849A3456D7A9D"
 			]
 			dependency_requirement: "one_completed"
+			description: ["说实在的，做钻石装备的话，你不如看看旁边的工具焊接器"]
 			id: "2B6D408BB68533A3"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "679B735D8AD1A97E"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "真的有必要吗"
 			tasks: [{
 				id: "11A0EB1FED208690"
 				item: "gtceu:dense_steel_plate"
@@ -847,35 +1254,68 @@
 			dependencies: ["58A983D3D58A5A9F"]
 			id: "0A0CF57A06573878"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27D3D8D02937BFBB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "54078985CCB3D8EA"
 				item: "superflatcore:structure_detect"
 				match_nbt: false
 				type: "item"
 			}]
-			x: -8.5d
-			y: -4.0d
+			x: -10.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["222DE3F2DA123486"]
 			description: [
-				"现在，你终于可以获得聚氯乙烯了，什么你问氯怎么来？"
+				"现在，你终于可以获得聚氯乙烯了——什么，你问氯怎么来？"
 				"看看方镁矾粉能干些什么？"
+				"在本整合包中，书本必须使用聚氯乙烯箔片在组装机中合成"
 			]
 			id: "79A4B99D85F13A01"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52CB45169ED66B2E"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "18A7D0734F0C3FCF"
 				item: "minecraft:book"
 				type: "item"
 			}]
-			x: -12.5d
+			x: -14.5d
 			y: -4.0d
 		}
 		{
 			dependencies: ["4CBC5A84BE4BC7BA"]
+			description: ["直接资助你完成它的输入舱室"]
 			id: "7E89293E1876D94A"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 9
+					id: "4363DF1EF79CC3F2"
+					item: "gtceu:ulv_input_bus"
+					type: "item"
+				}
+				{
+					id: "51F2281D80C2560A"
+					item: "gtceu:ulv_input_hatch"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "366B56892A8A0668"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "58953134A562E10B"
 				item: "superflatcore:steel_component_assembly_line"
@@ -897,8 +1337,14 @@
 			hide_dependency_lines: true
 			id: "724281AE384D7AF7"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			subtitle: "制作电动工具"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "752E3A97B1F07F58"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "升级你的工具"
 			tasks: [{
 				id: "68E22FEA878695D0"
 				item: "superflatcore:lv_tool_welding_assembler"
@@ -913,7 +1359,13 @@
 			hide_dependency_lines: true
 			id: "7D0C3A2CAA7A8F56"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68CCF95A1748BE5E"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			subtitle: "想要做电动工具就跑不掉的"
 			tasks: [{
 				id: "051F7D61AE800BD4"
@@ -927,7 +1379,13 @@
 			dependencies: ["7D0C3A2CAA7A8F56"]
 			id: "4FB0095A633BA406"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41F17C456BC6F9D8"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "3166313B993474F1"
 				item: {
@@ -949,6 +1407,12 @@
 			icon: "gtceu:tin_alloy_bucket"
 			id: "5E3B4A7209F2BA97"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09411F7F177D5EC0"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "69834ACE8693CBDB"
 				type: "checkmark"
@@ -965,6 +1429,12 @@
 			description: ["为了烧铝锭，你需要将两个能源仓放在舱室位置，并且都输入电"]
 			id: "0141E67F25664E83"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "51005A586A8F05E1"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7B4B89ABFA69C89D"
 				item: "gtceu:lv_energy_input_hatch"
@@ -977,6 +1447,12 @@
 			dependencies: ["0A801BE87DDB3EF5"]
 			id: "199E198297619C93"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CCD9DE15CBF16F9"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "148636AE015644D7"
 				item: "gtceu:lv_voltage_coil"
@@ -989,6 +1465,21 @@
 			dependencies: ["03D51B6CABCA5B0C"]
 			id: "7EEEB164DB7D79CB"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "2D7ADE6637DA00BB"
+					item: "gtceu:magnetic_steel_rod"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A3BBC7FA6B8D77B"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "2E13C36B41769193"
 				item: "gtceu:magnetic_steel_rod"
@@ -1002,6 +1493,12 @@
 			description: ["但是你现在没法使用格雷的发电机，还是只能使用低端火力发电机或者是热力发电机贴着这个机器来发电"]
 			id: "03D51B6CABCA5B0C"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7105855CCD9A2AC3"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			subtitle: "第一个LV机器"
 			tasks: [{
 				id: "536278796295CAD6"
@@ -1020,6 +1517,21 @@
 			]
 			id: "350734D299BC4544"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 12
+					id: "5548ECE9C599EB3D"
+					item: "gtceu:lv_electric_motor"
+					random_bonus: 8
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1435AAEED3C0F674"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			subtitle: "傻孩子们，快跑啊"
 			tasks: [{
 				id: "4C64D846D14EC1CF"
@@ -1033,6 +1545,21 @@
 			dependencies: ["350734D299BC4544"]
 			id: "043964DC75565077"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5B386FFB1AB41589"
+					item: "gtceu:lv_electric_piston"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "516716A84CE7A6B2"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "01C30C5FFB295674"
 				item: "gtceu:lv_electric_piston"
@@ -1043,8 +1570,24 @@
 		}
 		{
 			dependencies: ["350734D299BC4544"]
+			description: ["它可以覆盖在小机器的面上，作为小机器物品的输入输出"]
 			id: "0EB4BA01EABCB0BC"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "4A5E0FBB4EC358BC"
+					item: "gtceu:lv_conveyor_module"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3419A4067932CDD3"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "2B60C2E6BAFEE7D0"
 				item: "gtceu:lv_conveyor_module"
@@ -1055,8 +1598,24 @@
 		}
 		{
 			dependencies: ["350734D299BC4544"]
+			description: ["它可以覆盖在小机器的面上，作为小机器流体的输入输出"]
 			id: "32ADA6F723E32F62"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "7EA24B6AD9C1C5CE"
+					item: "gtceu:lv_electric_pump"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4DAD257C0D5707A7"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "2DDFD360C19BBB07"
 				item: "gtceu:lv_electric_pump"
@@ -1070,8 +1629,24 @@
 				"043964DC75565077"
 				"267573CE52C3D840"
 			]
+			description: ["它可以覆盖在小机器的面上，作为小机器物品的输入输出，同时还能限制输入存量"]
 			id: "19718E05B30672AA"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "4AE888F65B144F99"
+					item: "gtceu:lv_robot_arm"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40120FB2127582B3"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "257765189FDFA2A0"
 				item: "gtceu:lv_robot_arm"
@@ -1084,6 +1659,12 @@
 			dependencies: ["4CAA84E1223C06FD"]
 			id: "500F997D4487528B"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2ED8E332D1A654B6"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "hexagon"
 			subtitle: "并不在RLC里"
 			tasks: [{
@@ -1098,6 +1679,12 @@
 			dependencies: ["4CAA84E1223C06FD"]
 			id: "1638A9B2BA537A47"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27AF1C68475D272F"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			shape: "hexagon"
 			subtitle: "RLC里的R"
 			tasks: [{
@@ -1110,8 +1697,24 @@
 		}
 		{
 			dependencies: ["0CAE620D8CFD2817"]
+			description: ["推荐你有条件了之后就去制作化学反应釜和组装机，这能节省很多的材料！"]
 			id: "2E658CB34B08C7C8"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "7C95B1952DCC669B"
+					item: "gtceu:lv_machine_hull"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "651D553B758BEC07"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "2B6C7B535B5018AB"
 				item: "gtceu:lv_machine_hull"
@@ -1124,7 +1727,13 @@
 			dependencies: ["7D0C3A2CAA7A8F56"]
 			id: "48BB83D20A4CE6C2"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B26DD12128CC2C1"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "70337D5B55B26E2C"
 				item: "gtceu:lv_item_magnet"
@@ -1135,10 +1744,15 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["267573CE52C3D840"]
-			hide_dependency_lines: true
+			dependencies: ["06E3BEC42EDF00B3"]
 			id: "1C8B64503202FF69"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CB39D969C14E5FD"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "37BB32B6A02985DF"
 				item: "gtceu:lv_arc_furnace"
@@ -1151,6 +1765,12 @@
 			dependencies: ["1C8B64503202FF69"]
 			id: "495052A88C32E31B"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22325A19211CC6E7"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1DCAA9D00A765C85"
 				item: "gtceu:annealed_copper_ingot"
@@ -1163,6 +1783,12 @@
 			dependencies: ["1C8B64503202FF69"]
 			id: "558F50763BE06F44"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01FDD3F67DA7F33D"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2D05415F0F0B4B74"
 				item: "gtceu:tempered_glass"
@@ -1176,6 +1802,12 @@
 			hide_dependency_lines: true
 			id: "05C459E74B543916"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39A488624CC72230"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "14DFE54CDA5CE357"
 				item: "gtceu:lv_gas_collector"
@@ -1192,6 +1824,12 @@
 			icon: "gtceu:oxygen_bucket"
 			id: "0E2406C1B0618E8F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2821D31B15F30B2E"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2FEF7F722259F512"
 				type: "checkmark"
@@ -1208,6 +1846,12 @@
 			icon: "gtceu:nitrogen_bucket"
 			id: "7DAD450A9C3820E3"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A0A34ACDFD91013"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "42E45DB4DB96C3B8"
 				type: "checkmark"
@@ -1220,6 +1864,21 @@
 			dependencies: ["267573CE52C3D840"]
 			id: "32C0930A8237D0E8"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "3346B4D97D2FBC0E"
+					item: "gtceu:lv_sensor"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "128DB88A77A11066"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "1EC73A21E916CADF"
 				item: "gtceu:lv_sensor"
@@ -1232,6 +1891,21 @@
 			dependencies: ["267573CE52C3D840"]
 			id: "1A54CEBA72ECED91"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "1B3CEAD67A421E59"
+					item: "gtceu:lv_emitter"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "477C7C040848E932"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "4E0B73D1436BF4F0"
 				item: "gtceu:lv_emitter"
@@ -1244,7 +1918,13 @@
 			dependencies: ["267573CE52C3D840"]
 			id: "7823D7733F071994"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27475C6682B41A02"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "4C0FAED0CD2BD672"
 				item: "gtceu:lv_buffer"
@@ -1257,7 +1937,13 @@
 			dependencies: ["267573CE52C3D840"]
 			id: "3E19CAE3BEA1769D"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "264F7F9DE353A956"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "5EAB7723FF885FE6"
 				item: "gtceu:lv_super_tank"
@@ -1270,7 +1956,13 @@
 			dependencies: ["267573CE52C3D840"]
 			id: "746B1C53CBC7F8B0"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D1BA9318A024436"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "74A12E78313A024B"
 				item: "gtceu:lv_super_chest"
@@ -1283,13 +1975,19 @@
 			dependencies: ["753E6963A939C10C"]
 			id: "7D9E599F858957B1"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4076BE0A388E32D7"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "circle"
 			tasks: [{
 				id: "40111B7237CA7701"
 				item: "gtceu:magic_infused_alloy_octal_wire"
 				type: "item"
 			}]
-			x: -15.5d
+			x: -16.5d
 			y: -4.0d
 		}
 		{
@@ -1299,7 +1997,21 @@
 			]
 			id: "0ADC8B74F21BC52D"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [
+				{
+					count: 2
+					id: "196898946984B5BF"
+					item: "toolbelt:pouch"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "00275AFDB4F8AA88"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
+			shape: "diamond"
 			tasks: [{
 				id: "261BB43F344E1DA8"
 				item: {
@@ -1317,7 +2029,13 @@
 			dependencies: ["5AA848F6A060E5B5"]
 			id: "061F42C9BADF3580"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33894307E7BD0EC4"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
 			tasks: [{
 				id: "57B3BEA01E4775FC"
 				item: "toolbelt:pouch"
@@ -1330,6 +2048,21 @@
 			dependencies: ["1E2721FDD3080AED"]
 			id: "75D458A25BEFC570"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "6A21ABDB9173500A"
+					item: "gtceu:lv_field_generator"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E6872E75B2536B4"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "68E08F83045346C0"
 				item: "gtceu:lv_field_generator"
@@ -1343,6 +2076,12 @@
 			description: ["通过提取机+流体固化器或者合金炉都可以得到它！"]
 			id: "5D831998676A86B6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "056F909AFE5C8047"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
 				id: "466D2B7EE438B077"
 				item: "gtceu:glass_plate"
@@ -1350,6 +2089,283 @@
 			}]
 			x: -18.5d
 			y: -14.0d
+		}
+		{
+			dependencies: ["4FB0095A633BA406"]
+			id: "789968CE52EE349A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10422BEE49CA14AE"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7F05A8BF9D7C42A9"
+				item: "buildinggadgets2:gadget_building"
+				type: "item"
+			}]
+			x: -21.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["4FB0095A633BA406"]
+			id: "371CCD59F60E08D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DC46DC988E0B607"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "50505F273F6792AE"
+				item: "buildinggadgets2:gadget_exchanging"
+				type: "item"
+			}]
+			x: -21.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4FB0095A633BA406"]
+			id: "2AA3B0F61D72CB7A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "608A84A0947F5E38"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1BA65BEE69DF7237"
+				item: {
+					Count: 1
+					id: "buildinggadgets2:gadget_copy_paste"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -21.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4FB0095A633BA406"]
+			id: "01526F4B7EC9F1C2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6524251948B569DB"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "2C81CA2D4A87B848"
+				item: "buildinggadgets2:gadget_destruction"
+				type: "item"
+			}]
+			x: -20.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2AA3B0F61D72CB7A"]
+			id: "179F19288485D7B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32931A5554738B54"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "03460F52560FE2FB"
+				item: {
+					Count: 1
+					id: "buildinggadgets2:gadget_cut_paste"
+					tag: {
+						pastereplace: 1b
+					}
+				}
+				type: "item"
+			}]
+			x: -22.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["06E3BEC42EDF00B3"]
+			id: "3A30969D76F6A021"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21A7B11305BA38BF"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2DAFE483EF848FB0"
+				item: "gtceu:sulfur_dust"
+				type: "item"
+			}]
+			x: -11.5d
+			y: -13.0d
+		}
+		{
+			dependencies: [
+				"3A30969D76F6A021"
+				"6271D4962A877BD5"
+			]
+			description: ["通过化学反应釜，你可以大量制作液态橡胶"]
+			icon: "gtceu:rubber_bucket"
+			id: "2CE2C5D570AA6B39"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6FE2451D77C0C0EF"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					id: "1BE1229F8ED6A2EE"
+					item: {
+						Count: 1
+						id: "gtceu:steel_fluid_cell"
+						tag: {
+							Fluid: {
+								Amount: 8000
+								FluidName: "gtceu:rubber"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "75A55EA6F8F8E6D5"
+				type: "checkmark"
+			}]
+			title: "液态橡胶"
+			x: -13.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["350734D299BC4544"]
+			description: ["化学反应釜很重要！多送你一个"]
+			hide_dependency_lines: true
+			id: "6271D4962A877BD5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "54A8ADFC70D1142A"
+					item: "gtceu:lv_chemical_reactor"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "054F32C4808FE0FB"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4989A75F5589EE42"
+				item: "gtceu:lv_chemical_reactor"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["32ADA6F723E32F62"]
+			description: ["它可以覆盖在小机器的面上，作为小机器流体的输入输出，同时还能限制输入存量"]
+			id: "70F2FEEDD93862C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E30F1E9BA03CD73"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "0DB5580B0E9A9813"
+				item: "gtceu:lv_fluid_regulator"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["5ED94F26402E7983"]
+			description: ["你可以制作更多的“微光”收集器来补充你的微光！"]
+			id: "6FE9BDCCB5202819"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D0EE9BBA3B7F6FD"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					id: "0C04167088FFBB0D"
+					item: {
+						Count: 1
+						id: "gtceu:aluminium_fluid_cell"
+						tag: {
+							Fluid: {
+								Amount: 32000
+								FluidName: "oritong:glimmer"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4020E9148144A4E3"
+				item: "gtceu:lv_glimmer_collector"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["4CB53324615C5A43"]
+			description: ["你可以用白雏菊转化魔力钻石块来得到绿宝石块……"]
+			id: "4490C2CD27AF6911"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4981BA7329FDA408"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5E97730D078080D0"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["0141E67F25664E83"]
+			description: ["它可以以4倍耗电的代价带来两倍的速度……！"]
+			id: "17B09E5811ABF3E9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [{
+				id: "64EA88E6279FE848"
+				item: "superflatcore:lv_energy_input_hatch_4a"
+				type: "item"
+			}]
+			x: -15.5d
+			y: -12.0d
 		}
 	]
 	title: "&7LV&r 电光石火，有触即发！"

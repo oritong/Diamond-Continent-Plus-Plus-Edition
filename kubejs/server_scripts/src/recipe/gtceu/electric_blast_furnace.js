@@ -12,4 +12,5 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.electric_blast_furnace().itemInputs('4x gtceu:heatproof_machine_casing', '16x gtceu:long_platinum_rod', '96x gtceu:hssg_foil').itemOutputs('4x kubejs:blaze_casing').inputFluids(Fluid.of('gtceu:blaze', 1225)).duration(60 * 20).EUt(GTValues.VA[GTValues.IV] * 0.35).blastFurnaceTemp(5798)
     e.recipes.gtceu.electric_blast_furnace().itemInputs('minecraft:cobblestone').itemOutputs('2x gtceu:dark_ash_dust').outputFluids(Fluid.of('lava', 50)).duration(4.8 * 20).EUt(GTValues.VA[GTValues.LV] * 0.325).blastFurnaceTemp(1301)
     e.recipes.gtceu.electric_blast_furnace().itemInputs('gtceu:diamond_plate').itemOutputs('embers:dawnstone_ingot').inputFluids(Fluid.of('gtceu:rose_gold', 144)).duration(13 * 20).EUt(GTValues.VA[GTValues.MV]).blastFurnaceTemp(900)
+    e.recipes.gtceu.electric_blast_furnace().itemInputs('gtceu:dragon_dust').itemOutputs('gtceu:hot_dragon_ingot').inputFluids(Fluid.of('gtceu:cetane_boosted_diesel', 1000)).duration(325 * 20).EUt(GTValues.VA[GTValues.EV]).blastFurnaceTemp(7201)
 })

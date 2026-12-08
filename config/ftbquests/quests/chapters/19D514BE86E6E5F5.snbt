@@ -829,7 +829,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["4CBC5A84BE4BC7BA"]
+			dependencies: ["2E658CB34B08C7C8"]
 			id: "0805B4DDCEB4D3D2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -906,7 +906,6 @@
 		}
 		{
 			dependencies: ["3DBDFDF6FA0F3754"]
-			description: [""]
 			id: "79F9A232A112BC13"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

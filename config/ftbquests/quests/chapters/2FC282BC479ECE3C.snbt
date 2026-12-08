@@ -66,6 +66,33 @@
 			x: -3.0d
 			y: -0.25d
 		}
+		{
+			height: 1.0d
+			image: "kubejs:item/circuit/general/general_circuit_iv"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			height: 1.0d
+			image: "kubejs:item/circuit/general/general_circuit_luv"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "kubejs:item/circuit/general/general_circuit_zpm"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 6.5d
+		}
 	]
 	order_index: 2
 	quest_enhance_decorative_lines: [ ]
@@ -136,7 +163,10 @@
 			y: -2.5d
 		}
 		{
-			description: ["是的我更推荐这个，在前期，你可以通过直接大量的轻燃油来发电"]
+			description: [
+				"是的我更推荐这个，在前期，你可以直接通过大量的轻燃油来发电"
+				"不过在你石化之前，你仍然可以通过烧矮人粗制燃油来进行前期发电"
+			]
 			id: "7ACF897D892975B0"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -212,17 +242,6 @@
 			}]
 			x: 4.5d
 			y: 0.5d
-		}
-		{
-			id: "6A043B52CF8A42DE"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "023D2F5D9A2611A1"
-				item: "gtceu:gas_large_turbine"
-				type: "item"
-			}]
-			x: -4.5d
-			y: 2.0d
 		}
 		{
 			id: "0266CAD23E4596D0"
@@ -302,7 +321,11 @@
 			y: 6.5d
 		}
 		{
-			description: ["你需要制作风力转子并且放在机器GUI右下角的物品槽内才能发电"]
+			description: [
+				"你需要制作风力转子并放入机器GUI右下角的物品槽内才能发电"
+				"注意发电功率受放置高度影响：低于Y=0无法发电，Y=0时为35%，Y=128时才达到100%"
+				"发电期间风力转子会持续损耗耐久（能量缓存满时损耗会降低）"
+			]
 			icon: "superflatcore:wind_generator"
 			id: "59E1BD1CDB23ACE0"
 			quest_enhance_disable_scroll_paging: false
@@ -328,6 +351,83 @@
 			]
 			x: -1.5d
 			y: -2.5d
+		}
+		{
+			id: "4D9354AEC4A5133F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "78EDFBFEA5D0B09F"
+				item: "gtnn:iv_naquadah_reactor"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			id: "59610CB0D2B4A205"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7230469325015CAF"
+				item: "gtnn:luv_naquadah_reactor"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			id: "2EA9E96335D6B1E3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "144B60EF48AE03D7"
+				item: "gtnn:zpm_naquadah_reactor"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.5d
+		}
+		{
+			id: "2A90F6833268FC64"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C0E5549FF74B703"
+				item: "gtnn:uv_naquadah_reactor"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 8.0d
+		}
+		{
+			id: "739736DB0B9BE5D2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3878CB6FF8445533"
+				item: "gtnn:iv_rocket_engine"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			id: "0763530B45282BBC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2C4220378FBCF379"
+				item: "gtnn:luv_rocket_engine"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			id: "24567B6933091FA4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3DFF037B66BBD3BE"
+				item: "superflatcore:large_rocket_engine"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.0d
 		}
 	]
 	title: "发电"

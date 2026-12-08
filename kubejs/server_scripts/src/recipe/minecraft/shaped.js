@@ -223,14 +223,6 @@ ServerEvents.recipes(e => {
         A: 'minecraft:iron_block',
         B: 'minecraft:iron_ingot'
     })
-    e.shaped('farmersdelight:cutting_board', [
-        'AAB',
-        'AAB',
-        '   '
-    ], {
-        A: 'kubejs:wood_ingot',
-        B: 'gtceu:stone_rod'
-    })
     e.shaped('ars_nouveau:volcanic_sourcelink', [
         ' A ',
         'BCB',
@@ -272,7 +264,7 @@ ServerEvents.recipes(e => {
         C: 'minecraft:furnace',
         D: 'kubejs:machine_core_1',
         E: 'gtceu:steel_plate',
-        F: 'gtceu:pump_deck'
+        F: 'gtceu:treated_wood_planks'
     })
     e.shaped('industrialforegoing:latex_processing_unit', [
         'ABA',
@@ -745,7 +737,7 @@ ServerEvents.recipes(e => {
         'EFE'
     ], {
         A: 'gtceu:ulv_solar_panel',
-        B: 'gtceu:polytetrafluoroethylene_frame',
+        B: 'gtceu:stainless_steel_frame',
         C: '#gtceu:circuits/hv',
         D: 'gtceu:hv_machine_hull',
         E: 'gtceu:red_steel_plate',
@@ -984,11 +976,11 @@ ServerEvents.recipes(e => {
     e.shaped('sophisticatedbackpacks:backpack', [
         'ABA',
         'ACA',
-        'BBB'
+        'CCC'
     ], {
-        A: 'gtceu:steel_rod',
-        B: 'gtceu:carbon_fiber_plate',
-        C: '#forge:chests/wooden'
+        A: 'gtceu:magnetic_steel_rod',
+        B: 'create:andesite_alloy',
+        C: 'gtceu:double_bronze_plate'
     })
     e.shaped('gtceu:mv_conveyor_module', [
         'A A',
@@ -1704,7 +1696,7 @@ ServerEvents.recipes(e => {
         C: 'gtceu:lv_electric_motor',
         D: 'gtceu:lv_machine_hull',
         E: '#gtceu:circuits/mv',
-        F: 'gtceu:lv_field_generator'
+        F: 'mekanism:ingot_refined_glowstone'
     })
     e.shaped('gtceu:mv_glimmer_collector', [
         'ABA',
@@ -1716,7 +1708,7 @@ ServerEvents.recipes(e => {
         C: 'gtceu:mv_electric_motor',
         D: 'gtceu:mv_machine_hull',
         E: '#gtceu:circuits/hv',
-        F: 'gtceu:mv_field_generator'
+        F: 'mekanism:ingot_refined_glowstone'
     })
     e.shaped('gtceu:hv_glimmer_collector', [
         'ABA',
@@ -1728,7 +1720,7 @@ ServerEvents.recipes(e => {
         C: 'gtceu:hv_electric_motor',
         D: 'gtceu:hv_machine_hull',
         E: '#gtceu:circuits/ev',
-        F: 'gtceu:hv_field_generator'
+        F: 'mekanism:ingot_refined_glowstone'
     })
     e.shaped('gtceu:ev_glimmer_collector', [
         'ABA',
@@ -2637,5 +2629,157 @@ ServerEvents.recipes(e => {
         C: 'gtceu:graphite_dust',
         D: 'gtceu:fine_copper_wire',
         E: 'gtceu:red_alloy_rod'
+    })
+    e.shaped('occultism:sacrificial_bowl', [
+        'ABA',
+        'AAA',
+        '   '
+    ], {
+        A: 'minecraft:stone',
+        B: 'minecraft:echo_shard'
+    })
+    e.shaped('superflatcore:angel_block', [
+        'ABA',
+        'BCB',
+        'ABA'
+    ], {
+        A: 'botania:mana_diamond',
+        B: 'gtceu:tempered_glass',
+        C: 'gtceu:lv_field_generator'
+    })
+    e.shaped('gtceu:mv_ae_assembler', [
+        'ABC',
+        'DED',
+        'FBC'
+    ], {
+        A: 'gtceu:mv_robot_arm',
+        B: 'gtceu:mv_field_generator',
+        C: 'gtceu:mv_emitter',
+        D: 'gtceu:certus_quartz_plate',
+        E: 'gtceu:mv_machine_hull',
+        F: 'gtceu:mv_conveyor_module'
+    })
+    e.shaped('gtceu:lv_ae_assembler', [
+        'ABC',
+        'DED',
+        'FBC'
+    ], {
+        A: 'gtceu:lv_robot_arm',
+        B: 'gtceu:lv_field_generator',
+        C: 'gtceu:lv_emitter',
+        D: 'gtceu:certus_quartz_plate',
+        E: 'gtceu:lv_machine_hull',
+        F: 'gtceu:lv_conveyor_module'
+    })
+    e.shaped('gtceu:hv_ae_assembler', [
+        'ABC',
+        'DED',
+        'FBC'
+    ], {
+        A: 'gtceu:hv_robot_arm',
+        B: 'gtceu:hv_field_generator',
+        C: 'gtceu:hv_emitter',
+        D: 'gtceu:certus_quartz_plate',
+        E: 'gtceu:hv_machine_hull',
+        F: 'gtceu:hv_conveyor_module'
+    })
+    e.shaped('gtceu:ev_ae_assembler', [
+        'ABC',
+        'DED',
+        'FBC'
+    ], {
+        A: 'gtceu:ev_robot_arm',
+        B: 'gtceu:ev_field_generator',
+        C: 'gtceu:ev_emitter',
+        D: 'gtceu:certus_quartz_plate',
+        E: 'gtceu:ev_machine_hull',
+        F: 'gtceu:ev_conveyor_module'
+    })
+    e.shaped('industrial_platform:fill_adjuster', [
+        ' AB',
+        ' BA',
+        'C  '
+    ], {
+        A: 'gtceu:iron_bolt',
+        B: 'gtceu:stone_rod',
+        C: 'gtceu:sapphire_rod'
+    })
+    e.shaped('create:copper_backtank', [
+        'ABA',
+        'CDC',
+        'EFE'
+    ], {
+        A: 'create:andesite_alloy',
+        B: 'create:shaft',
+        C: 'gtceu:double_annealed_copper_plate',
+        D: 'gtceu:bronze_drum',
+        E: 'gtceu:steel_screw',
+        F: 'gtceu:annealed_copper_plate'
+    })
+    e.shaped('superflatcore:large_rocket_engine', [
+        'ABA',
+        'CDC',
+        'EFE'
+    ], {
+        A: 'gtceu:iv_electric_piston',
+        B: '#gtceu:circuits/luv',
+        C: 'gtceu:ev_field_generator',
+        D: 'gtceu:large_combustion_engine',
+        E: 'gtceu:maraging_steel_350_gear',
+        F: 'gtceu:platinum_octal_cable'
+    })
+    e.shaped('2x superflatcore:inconel_reinforced_casing', [
+        'ABA',
+        'CDC',
+        'BEB'
+    ], {
+        A: 'gtceu:double_niobium_titanium_plate',
+        B: 'gtceu:inconel_792_gear',
+        C: 'gtceu:nichrome_rod',
+        D: 'gtceu:robust_machine_casing',
+        E: 'gtceu:long_tungsten_steel_rod'
+    })
+    e.shaped('superflatcore:air_intake_hatch', [
+        'ABA',
+        'ACA',
+        'DED'
+    ], {
+        A: 'gtceu:redstone_plate',
+        B: 'superflatcore:advanced_air_intake_cover',
+        C: 'gtceu:ev_input_hatch',
+        D: '#gtceu:circuits/ev',
+        E: 'gtceu:assembly_line_grating'
+    })
+    e.shaped('superflatcore:extreme_air_intake_hatch', [
+        'ABA',
+        'ACA',
+        'DED'
+    ], {
+        A: 'gtceu:dragon_plate',
+        B: 'superflatcore:elite_air_intake_cover',
+        C: 'gtceu:luv_input_hatch',
+        D: '#gtceu:circuits/luv',
+        E: 'gtceu:assembly_line_grating'
+    })
+    e.shaped('2x superflatcore:turbodyne_casing', [
+        'ABA',
+        'CDC',
+        'ABA'
+    ], {
+        A: 'gtceu:uranium_rod',
+        B: 'gtceu:titanium_gear',
+        C: 'gtceu:stainless_steel_normal_fluid_pipe',
+        D: 'gtceu:stable_machine_casing'
+    })
+    e.shaped('gtmthings:ulv_huge_item_import_bus', [
+        'ABA',
+        'CDC',
+        'AEA'
+    ], {
+        A: 'gtceu:wrought_iron_plate',
+        B: '#gtceu:circuits/ulv',
+        C: 'ulvcovm:ulv_conveyor_module',
+        D: 'gtceu:ulv_input_bus',
+        E: 'gtceu:bronze_crate'
     })
 })

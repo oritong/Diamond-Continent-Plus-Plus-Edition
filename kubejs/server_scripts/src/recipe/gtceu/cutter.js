@@ -32,4 +32,5 @@ ServerEvents.recipes(e => {
                 .cleanroom(CleanroomType.CLEANROOM)
         }
     })
+    e.recipes.gtceu.cutter().itemInputs('gtceu:nether_star_plate').inputFluids(Fluid.of('beyonddimensions:xp_fluid', 100000)).itemOutputs('gtceu:nether_star_lens').EUt(GTValues.VA[GTValues.ZPM]).duration(8 * 20).cleanroom(CleanroomType.CLEANROOM)
 })

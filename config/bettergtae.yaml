@@ -1,0 +1,6 @@
+largeMolecularAssemblerDurationBase: 20
+
+largeMolecularAssemblerDurationPerItems: 2048
+
+largeMolecularAssemblerParallelMultiplier: 1
+

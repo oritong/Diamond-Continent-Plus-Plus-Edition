@@ -35,7 +35,15 @@ ServerEvents.tags('item', e => {
     e.add('forge:ingots/infused_alloy', 'mekanism:alloy_infused')
     e.add('forge:ingots/atomic_alloy', 'mekanism:alloy_atomic')
     e.add('forge:ingots/reinforced_alloy', 'mekanism:alloy_reinforced')
+    e.add('forge:ingots/refined_radiance', 'create:refined_radiance')
+    e.add('forge:ingots', 'create:refined_radiance')
     e.remove('gtceu:tools/crafting_wrenches', 'cable_facades:facade_wrench')
+    e.remove('forge:ingots/uranium', 'atomicembers:ingot_uranium')
+    e.remove('forge:nuggets/uranium', 'atomicembers:nugget_uranium')
+    e.remove('forge:plates/uranium', 'atomicembers:plate_uranium')
+    e.remove('forge:storage_blocks/uranium', 'atomicembers:block_uranium')
+    e.add('forge:tools/wrenches', 'mekanism:atomic_disassembler')
+    e.add('forge:tools/wire_cutters', 'mekanism:atomic_disassembler')
 })
 ServerEvents.tags('block', e => {
     wrench_pickup.forEach(a => {

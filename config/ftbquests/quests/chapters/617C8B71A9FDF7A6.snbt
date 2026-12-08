@@ -5,6 +5,16 @@
 	group: "10942F8D5FAA0C0E"
 	icon: "ars_nouveau:source_gem"
 	id: "617C8B71A9FDF7A6"
+	images: [{
+		click: "quest_enhance:text_v3:1.0:17:minecraft:default不建议游玩，未进行测试且配方极其离谱"
+		height: 1.0d
+		image: ""
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 20.0d
+		x: 6.0d
+		y: 7.0d
+	}]
 	order_index: 3
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [
@@ -290,7 +300,6 @@
 		}
 		{
 			dependencies: ["68EC627C228DA84D"]
-			description: [""]
 			id: "39473947F19B6093"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -467,7 +476,11 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["65B4FDE0F2077ED1"]
+			dependencies: [
+				"65B4FDE0F2077ED1"
+				"4112FD64D1EFF336"
+			]
+			dependency_requirement: "one_completed"
 			id: "02A291E49F8D3672"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -482,6 +495,12 @@
 			dependencies: [
 				"02A291E49F8D3672"
 				"0915454B214E367B"
+				"24193A868C6BB890"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"你有两种方式合成它"
+				"不过肯定缺不了锻造模板的事情"
 			]
 			id: "4A9C763185E33BCD"
 			quest_enhance_disable_scroll_paging: false
@@ -836,7 +855,10 @@
 		}
 		{
 			dependencies: ["43D29728CEA867B7"]
-			description: ["它可以分离出粘性树脂，于是，你可以直接获得胶水"]
+			description: [
+				"它可以分离出粘性树脂，于是，你可以直接获得胶水"
+				"你可以用机械动力树场自动化获取原木，或者开启仁慈模式后直接在高压釜种植"
+			]
 			id: "7D22BA9F52AD6CDC"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

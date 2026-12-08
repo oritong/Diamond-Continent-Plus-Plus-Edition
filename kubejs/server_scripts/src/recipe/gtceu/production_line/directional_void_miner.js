@@ -31,7 +31,8 @@ ServerEvents.recipes(e => {
             "3x gtceu:raw_realgar"], "6"],
 
         [["6x gtceu:raw_graphite",
-            "64x gtceu:raw_diamond"], "7"],
+            "64x gtceu:raw_diamond",
+            '4x gtceu:raw_certus_quartz'], "7"],
 
         [["2x gtceu:raw_chalcopyrite",
             "8x minecraft:raw_iron",
@@ -41,7 +42,7 @@ ServerEvents.recipes(e => {
         [["12x gtceu:raw_magnetite",
             "8x gtceu:raw_vanadium_magnetite",
             "4x minecraft:raw_gold",
-            "64x gtceu:raw_diamond"], "9"],
+            "6x gtceu:raw_diamond"], "9"],
 
         [["6x gtceu:raw_lazurite",
             "4x gtceu:raw_sodalite",
@@ -51,16 +52,17 @@ ServerEvents.recipes(e => {
         [["6x gtceu:raw_galena",
             "4x gtceu:raw_silver",
             "2x gtceu:raw_lead",
-            "64x gtceu:raw_diamond"], "11"],
+            "6x gtceu:raw_diamond"], "11"],
 
         [["3x gtceu:raw_kyanite",
             "2x gtceu:raw_mica",
             "1x gtceu:raw_pollucite",
-            "64x gtceu:raw_diamond"], "12"],
+            "6x gtceu:raw_diamond"], "12"],
 
         [["16x gtceu:raw_tin",
             "8x gtceu:raw_cassiterite",
-            "64x gtceu:raw_diamond"], "13"],
+            "6x gtceu:raw_diamond",
+            '4x gtceu:raw_certus_quartz'], "13"],
 
         [["6x gtceu:raw_red_garnet",
             "4x gtceu:raw_yellow_garnet",
@@ -80,11 +82,11 @@ ServerEvents.recipes(e => {
         [["9x gtceu:raw_redstone",
             "6x gtceu:raw_ruby",
             "3x gtceu:raw_cinnabar",
-            "64x gtceu:raw_diamond"], "17"],
+            "6x gtceu:raw_diamond"], "17"],
 
         [["6x gtceu:raw_apatite",
             "4x gtceu:raw_tricalcium_phosphate",
-            "64x gtceu:raw_diamond"], "18"],
+            "6x gtceu:raw_diamond"], "18"],
 
         [["12x gtceu:raw_cassiterite_sand",
             "8x gtceu:raw_garnet_sand",
@@ -96,15 +98,22 @@ ServerEvents.recipes(e => {
         [["6x gtceu:raw_garnierite",
             "4x gtceu:raw_nickel",
             "4x gtceu:raw_cobaltite",
-            "2x gtceu:raw_pentlandite"], "21"]]
+            "2x gtceu:raw_pentlandite"], "21"],
+
+        [["6x gtceu:raw_colemanite",
+            "4x gtceu:raw_ulexite",
+            "2x gtceu:raw_szaibelyite"], "22"],
+
+        [["5x gtceu:raw_beryllium",
+            "6x gtceu:raw_emerald"], "23"]]
 
     overworld_raw_ores.forEach((overworld_ore) => {
         let recipe = e.recipes.gtceu.directional_void_miner("overworld_void_ore_" + overworld_ore[1])
-            .inputFluids(Fluid.of('gtceu:drilling_fluid', 1000), Fluid.of('gtceu:sapphire_slurry', 20))
+            .inputFluids(Fluid.of('gtceu:drilling_fluid', 600), Fluid.of('gtceu:sapphire_slurry', 10))
             .notConsumable('kubejs:overworld_data')
             .circuit(parseInt(overworld_ore[1]))
             .EUt(GTValues.VA[GTValues.MV])
-            .duration(20)
+            .duration(15)
         let output = overworld_ore[0]
         output.forEach(item => {
             recipe.chancedOutput(item, 2000, 0)
@@ -131,11 +140,6 @@ ServerEvents.recipes(e => {
             "4x gtceu:raw_diatomite",
             "4x gtceu:raw_electrotine",
             "2x gtceu:raw_alunite"], "4"],
-
-        [["5x gtceu:raw_beryllium",
-            "6x gtceu:raw_emerald",
-            'minecraft:ancient_debris',
-            '3x embers:ember_crystal'], "5"],
 
         [["3x gtceu:raw_grossular",
             "2x gtceu:raw_pyrolusite",
@@ -189,11 +193,11 @@ ServerEvents.recipes(e => {
 
     nether_raw_ores.forEach((nether_ore) => {
         let recipe = e.recipes.gtceu.directional_void_miner("nether_void_ore_" + nether_ore[1])
-            .inputFluids(Fluid.of('gtceu:drilling_fluid', 1000), Fluid.of('gtceu:green_sapphire_slurry', 20))
+            .inputFluids(Fluid.of('gtceu:drilling_fluid', 600), Fluid.of('gtceu:green_sapphire_slurry', 10))
             .notConsumable('kubejs:nether_data')
             .circuit(parseInt(nether_ore[1]))
             .EUt(2 * GTValues.VA[GTValues.HV])
-            .duration(20)
+            .duration(15)
         let output = nether_ore[0]
         output.forEach(item => {
             recipe.chancedOutput(item, 2000, 0)
@@ -222,11 +226,11 @@ ServerEvents.recipes(e => {
 
     end_raw_ores.forEach((end_ore) => {
         let recipe = e.recipes.gtceu.directional_void_miner("end_void_ore_" + end_ore[1])
-            .inputFluids(Fluid.of('gtceu:drilling_fluid', 1000), Fluid.of('gtceu:ruby_slurry', 20))
+            .inputFluids(Fluid.of('gtceu:drilling_fluid', 600), Fluid.of('gtceu:ruby_slurry', 10))
             .notConsumable('kubejs:end_data')
             .circuit(parseInt(end_ore[1]))
             .EUt(GTValues.VA[GTValues.EV])
-            .duration(20)
+            .duration(15)
         let output = end_ore[0]
         output.forEach(item => {
             recipe.chancedOutput(item, 2000, 0)
@@ -244,9 +248,9 @@ ServerEvents.recipes(e => {
         ['gtceu:salt_water', 1.5, 'sapphire']
     ]
     fluid_void_miner.forEach(([a, b, c], i) => {
-        e.recipes.gtceu.directional_void_miner().inputFluids(Fluid.of('gtceu:drilling_fluid', 1000), Fluid.of(`gtceu:${c}_slurry`, 20)).outputFluids(Fluid.of(a, b * 2000)).EUt(120).duration(2 * 20).circuit(32 - i).notConsumable('8x gtceu:hv_electric_pump')
-        e.recipes.gtceu.directional_void_miner().inputFluids(Fluid.of('gtceu:drilling_fluid', 1000), Fluid.of(`gtceu:${c}_slurry`, 20)).outputFluids(Fluid.of(a, b * 3000)).EUt(200).duration(1 * 20).circuit(32 - i).notConsumable('8x gtceu:ev_electric_pump')
-        e.recipes.gtceu.directional_void_miner().inputFluids(Fluid.of('gtceu:drilling_fluid', 1000), Fluid.of(`gtceu:${c}_slurry`, 20)).outputFluids(Fluid.of(a, b * 6000)).EUt(360).duration(1 * 20).circuit(32 - i).notConsumable('8x gtceu:iv_electric_pump')
+        e.recipes.gtceu.directional_void_miner().inputFluids(Fluid.of('gtceu:drilling_fluid', 600), Fluid.of(`gtceu:${c}_slurry`, 10)).outputFluids(Fluid.of(a, b * 2000)).EUt(120).duration(2 * 20).circuit(32 - i).notConsumable('8x gtceu:hv_electric_pump')
+        e.recipes.gtceu.directional_void_miner().inputFluids(Fluid.of('gtceu:drilling_fluid', 600), Fluid.of(`gtceu:${c}_slurry`, 10)).outputFluids(Fluid.of(a, b * 3000)).EUt(200).duration(1 * 20).circuit(32 - i).notConsumable('8x gtceu:ev_electric_pump')
+        e.recipes.gtceu.directional_void_miner().inputFluids(Fluid.of('gtceu:drilling_fluid', 600), Fluid.of(`gtceu:${c}_slurry`, 10)).outputFluids(Fluid.of(a, b * 6000)).EUt(360).duration(1 * 20).circuit(32 - i).notConsumable('8x gtceu:iv_electric_pump')
     })
 
 })

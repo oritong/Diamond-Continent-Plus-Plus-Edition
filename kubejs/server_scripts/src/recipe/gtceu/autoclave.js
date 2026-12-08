@@ -10,4 +10,5 @@ ServerEvents.recipes(e=>{
     })
     e.recipes.gtceu.autoclave().itemInputs('gtceu:steel_plate').notConsumable('oritong:diamond_upgrade_smithing_template').inputFluids(Fluid.of('gtceu:enriched_diamond', 40)).itemOutputs('oritong:diamond_upgrade_smithing_template').EUt(20).duration(8*20)
     e.recipes.gtceu.autoclave().itemInputs('tconstruct:obsidian_pane').notConsumable('oritong:steel_upgrade_smithing_template').inputFluids(Fluid.of('gtceu:steel', 144)).itemOutputs('oritong:steel_upgrade_smithing_template').EUt(20).duration(8*20)
+    e.recipes.gtceu.autoclave('kubejs:autoclave/soul_sand').itemInputs('minecraft:sand').notConsumable('minecraft:soul_sand').itemOutputs('minecraft:soul_sand').EUt(GTValues.VA[GTValues.LV]).duration(4 * 20)
 })

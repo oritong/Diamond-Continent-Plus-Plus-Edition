@@ -26,42 +26,6 @@ ServerEvents.recipes(e => {
     e.custom({
         "type": "tconstruct:melting",
         "ingredient": {
-            "tag": "forge:storage_blocks/wrought_iron"
-        },
-        "result": {
-            "amount": 1296,
-            "fluid": "gtceu:wrought_iron"
-        },
-        "temperature": 800,
-        "time": 216
-    })
-    e.custom({
-        "type": "tconstruct:melting",
-        "ingredient": {
-            "tag": "forge:ingots/wrought_iron"
-        },
-        "result": {
-            "amount": 144,
-            "fluid": "gtceu:wrought_iron"
-        },
-        "temperature": 800,
-        "time": 72
-    })
-    e.custom({
-        "type": "tconstruct:melting",
-        "ingredient": {
-            "tag": "forge:nuggets/wrought_iron"
-        },
-        "result": {
-            "amount": 16,
-            "fluid": "gtceu:wrought_iron"
-        },
-        "temperature": 800,
-        "time": 24
-    })
-    e.custom({
-        "type": "tconstruct:melting",
-        "ingredient": {
             "item": 'create:whisk'
         },
         "result": {
@@ -142,5 +106,29 @@ ServerEvents.recipes(e => {
         },
         "temperature": 200,
         "time": 60
+    })
+    e.custom({
+        "type": "tconstruct:melting",
+        "ingredient": {
+            "item": 'tconstruct:obsidian_pane'
+        },
+        "result": {
+            "amount": 1000,
+            "fluid": "tconstruct:molten_obsidian"
+        },
+        "temperature": 1000,
+        "time": 200
+    })
+    e.custom({
+        "type": "tconstruct:melting",
+        "ingredient": {
+            "item": 'gtceu:clay_dust'
+        },
+        "result": {
+            "amount": 250,
+            "fluid": "tconstruct:molten_clay"
+        },
+        "temperature": 450,
+        "time": 24
     })
 })

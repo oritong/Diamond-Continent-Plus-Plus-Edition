@@ -41,18 +41,26 @@ let tooltip_zh_cn = [
     ['gtceu:blaze_blast_smelter', '耗时倍数x0.7\n耗能倍数x0.85\n运行时需每秒提供36x(功率/120)^0.5mB的液态烈焰\n最大并行数固定为256\n无损超频\n超过MV之后的每一级电压，都会将温度提高100K\n可用配方类型：合金冶炼炉\n机器贴图来源：GTOCore'],
     ['gtceu:platdur_s_gate', '通过并行控制仓让机器同时处理多个相同配方。\n仅支持激光仓\n白铜线圈会使效率降低25%，坎塔尔合金后的每个线圈都会增加50%的速度。\n可用配方类型：铂得之门'],
     ['gtceu:cold_ice_freezer', '耗时倍数x0.7\n耗能倍数x0.85\n运行时需每秒提供72x(功率/120)^0.5mB的液态冰\n最大并行数固定为256\n无损超频\n可用配方类型：真空冷冻机\n机器贴图来源：GTOCore'],
+    ['gtceu:cultivation_chamber', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：生物培养室'],
     ['gtceu:clarifier_purification_unit', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：澄清净化单元'],
     ['gtceu:flocculation_purification_unit', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：絮凝净化单元'],
     ['gtceu:petrochemical_factory', '通过并行控制仓让机器同时处理多个相同配方。\n白铜线圈会使效率降低25%，坎塔尔合金后的每个线圈都会增加50%的速度。\n可用配方类型：石化工厂'],
     ['superflatcore:radioactive_fluid_tank', '只能存储核废料等部分放射性流体'],
     ['superflatcore:supercritical_steam_turbine', '机器贴图来源：GTOCore'],
     ['gtceu:isa_mill', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：湿法碾磨\n机器贴图来源：GTOCore'],
-    ['gtceu:flotation_cell_regulator', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：浮选选矿\n机器贴图来源：GTOCore'],
+    ['gtceu:flotation_cell_regulator', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：浮选选矿\n机器贴图/结构来源：GTOCore'],
     ['superflatcore:mana_oppressor', '当此机器处于魔力灌注模式时\n机器正中央最底部的方块决定灌注配方\n具体使用方块可以在EMI的输入物品下方催化剂槽查看\n \n此模式下，机器无法使用并行仓\n并行上限固定为2147483647\n————————————————\n当此机器处于魔力压迫模式时\n机器正中央最底部的方块固定为魔力销毁器\n \n此模式下，机器可以通过并行控制仓让机器同时处理多个相同配方\n————————————————\n该机器使用魔力输入仓输入魔力\n可用配方类型：魔力灌注，魔力压迫'],
     ['superflatcore:structure_detect', '对着空气潜行右键，可以切换线缆伪装板的开启关闭状态'],
     ['minecart:diamond_ore', '这是一个虚假的钻石矿石，但是，为什么？'],
     ['superflatcore:large_coke_oven', '最大并行数固定为32\n可用配方类型：焦炉'],
-    ['superflatcore:steel_component_assembly_line', '§7很抱歉，它并不能节省你的材料……§r\n耗时倍数：2\n可组装的最大部件等级取决于消声仓等级\n消声仓为满时机器停机\n仅允许有且仅有§6一个§r能源仓\n最大并行数固定为32\n可用配方类型：原始部件装配线']
+    ['superflatcore:steel_component_assembly_line', '§7很抱歉，它并不能节省你的材料……§r\n耗时倍数x2\n耗能倍数x0.9\n可组装的最大部件等级取决于消声仓等级\n消声仓为满时机器停机\n仅允许有且仅有§6一个§r能源仓\n最大并行数固定为32\n可用配方类型：原始部件装配线'],
+    ['gtceu:electric_implosion_compressor', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：电力聚爆压缩机、引力震爆\n结构来源：GTNH'],
+    ['gtceu:ozonation_purification_unit', '通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型：臭氧净化单元\n当输入和配方不成比例时，该机器将吞入所有输入并在运行完成后不输出任何产出。'],
+    ['gtceu:eternal_star_forge_tower', '通过并行控制仓让机器同时处理多个相同配方。\n仅支持激光仓\n可用配方类型：锻星塔\n部分贴图来源：GTOCore\n机器结构来源：GTNH'],
+    ['gtceu:large_assembler', '额外可用配方类型：应用能源组装机'],
+    ['superflatcore:large_rocket_engine', '输出功率上限：∞\n该机器输出功率仅受动力仓限制\n未增压时在49000EU/t及94000EU/t处存在降低效率的软上限\n§c动力仓输出功率若低于机器输出功率，产出的多余能源会被浪费§r\n————————————————\n§c未启动时请勿放入火箭燃料——启动时燃料自动销毁！§r\n燃烧过程需额外输入：\n每60min消耗 §a1000B§r 二氧化碳（增压时x3）\n每tick消耗当前EU/t §a1%§r 的空气（仅可通过进气仓输入）\n每tick消耗当前EU/t §a0.3%§r 的液氢进行增压（可选）\n————————————————\n空气耗尽时，它将停机并需要手动重启\n增压会将软上限提升至147000EU/t及282000EU/t\n预热时间取决于当前输出功率，为 60-180 秒\n使用转子仓以自动装填转子支架\n允许使用激光仓\n可用配方类型：火箭燃料发电\n机器结构来源：VOYAGER'],
+    ['superflatcore:planetary_orbital_collector', '§c机器中心不在Z坐标±8内时无法运行\n通过并行控制仓让机器同时处理多个相同配方。\n可用配方类型："微光"收集器、轨道气体采集\n机器结构来源：GTNH'],
+    ['superflatcore:mechanical_mixing_tank', '耗时倍数x0.9\n耗能倍数x0.7\n最大并行数固定为16\n§a该机器拥有特殊机制：运行时长§r\n§c运行时间越长，机器耗时倍数越大(最大运行时长为原配方2.7x)§r\n§a机器未运行时，运行时长将快速下降§r\n可用配方类型：搅拌机\n机器结构来源：VOYAGER']
 ]
 let color_tooltip_zh_cn = [
     ['avaritia:infinity_elytra', '"圣城！请带着无翼的我们乘风而起吧！"'],
@@ -60,9 +68,18 @@ let color_tooltip_zh_cn = [
     ['angelring:angel_ring', '以凡铁与欲望铸成的人造伪翼。飞行并非恩赐，而是对重力的叛逃；每升一尺，便向虚空抵押一分灵魂。你以为是征服，实则天空早已为每个僭越者预留了坠落的坐标。'],
     ['kubejs:vivid_stasis_ingot', '你拿着它。那感觉就像——你经历了数不清的循环。'],
     ['kubejs:periodicium_ingot', '一即为全，全即为一。'],
-    ['kubejs:abyssal_alloy_ingot', '从那片猩红的世界归来！']
+    ['kubejs:abyssal_alloy_ingot', '从那片猩红的世界归来！'],
+    ['superflatcore:black_hole', '请不要在你的工业区里释放！']
 ]
 let color_tooltip_added = [
+    'superflatcore:mechanical_mixing_tank',
+    'superflatcore:planetary_orbital_collector',
+    'superflatcore:large_rocket_engine',
+    'gtceu:cultivation_chamber',
+    'gtceu:eternal_star_forge_tower',
+    'gtceu:ozonation_purification_unit',
+    'gtceu:electric_implosion_compressor',
+    'superflatcore:transdimensional_parallel_hatch',
     'superflatcore:steel_component_assembly_line',
     'superflatcore:large_coke_oven',
     'superflatcore:structure_detect',

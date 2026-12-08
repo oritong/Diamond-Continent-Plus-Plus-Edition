@@ -1,4 +1,7 @@
 {
+  "replication": {
+    "matter_tank": true
+  },
   "atomicembers": {
     "centrifuge_status": true,
     "reactor_status": true
@@ -55,6 +58,12 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "conveyor_belt_plus": {
+    "chute_redstone": true,
+    "belt_contents": true,
+    "splitter_contents": true,
+    "chute_filters": true
+  },
   "kubejs": {
     "numerical_mana": true
   },
@@ -74,75 +83,13 @@
   "jadeaddons.mcjtylib": {
     "jadeaddons": true
   },
+  "mekanismcardboardtooltip": {
+    "cardboard_box": true
+  },
   "avaritia": {
     "extreme_smithing": true,
     "crafting_table": true,
     "compressor": true
-  },
-  "bettergtae": {
-    "extend_me_pattern_buffer_proxy": true,
-    "extend_me_pattern_buffer": true
-  },
-  "jade": {
-    "coordinates.rel": false,
-    "distance": true,
-    "block_face": false,
-    "coordinates": false,
-    "registry_name": "ON",
-    "mod_name": true
-  },
-  "ae2": {
-    "part_icon": true,
-    "charger": true,
-    "debug": true,
-    "part_tooltip": true,
-    "grid_node_state": true,
-    "pattern_provider": true,
-    "part_mod_name": true,
-    "power_storage": true,
-    "crafting_monitor": true,
-    "part_name": true
-  },
-  "gtmthings": {
-    "wireless_energy_hatch_provider": true
-  },
-  "extendedae_plus": {
-    "labeled_wireless_component": true,
-    "wt_locked": true,
-    "wt_frequency": true,
-    "wt_network_usable": true,
-    "wt_master_mode": true,
-    "wt_channels": true,
-    "wt_master_location": true,
-    "wt_owner": true
-  },
-  "mekanism": {
-    "infuse_type": true,
-    "gas": true,
-    "remove_builtin": true,
-    "pigment": true,
-    "fluid": true,
-    "slurry": true,
-    "energy": true,
-    "tooltip_renderer": true
-  },
-  "pipez": {
-    "pipe": true
-  },
-  "industrial_platform": {
-    "common": true
-  },
-  "replication": {
-    "matter_tank": true
-  },
-  "conveyor_belt_plus": {
-    "chute_redstone": true,
-    "belt_contents": true,
-    "splitter_contents": true,
-    "chute_filters": true
-  },
-  "mekanismcardboardtooltip": {
-    "cardboard_box": true
   },
   "gtceu": {
     "primitive_pump": true,
@@ -169,12 +116,25 @@
     "parallel_info": true,
     "data_bank": true
   },
+  "bettergtae": {
+    "extend_me_pattern_buffer_proxy": true,
+    "extend_me_pattern_buffer": true
+  },
+  "jade": {
+    "coordinates.rel": false,
+    "distance": true,
+    "block_face": false,
+    "coordinates": false,
+    "registry_name": "ON",
+    "mod_name": true
+  },
   "expatternprovider": {
     "jade_chamber": true,
     "jade_wireless": true
   },
   "superflatcore": {
-    "tiab_info": true
+    "tiab_info": true,
+    "running_duration": true
   },
   "functionalstorage": {
     "armory": true
@@ -182,10 +142,41 @@
   "balm": {
     "jade": true
   },
+  "ae2": {
+    "part_icon": true,
+    "charger": true,
+    "debug": true,
+    "part_tooltip": true,
+    "grid_node_state": true,
+    "pattern_provider": true,
+    "part_mod_name": true,
+    "power_storage": true,
+    "crafting_monitor": true,
+    "part_name": true
+  },
+  "gtmthings": {
+    "wireless_energy_hatch_provider": true
+  },
   "ars_nouveau": {
     "mob_jar": true
   },
   "jadeaddons": {
     "equipment_requirement": ""
+  },
+  "mekanism": {
+    "infuse_type": true,
+    "gas": true,
+    "remove_builtin": true,
+    "pigment": true,
+    "fluid": true,
+    "slurry": true,
+    "energy": true,
+    "tooltip_renderer": true
+  },
+  "pipez": {
+    "pipe": true
+  },
+  "industrial_platform": {
+    "common": true
   }
 }

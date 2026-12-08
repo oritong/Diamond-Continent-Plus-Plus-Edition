@@ -77,7 +77,7 @@
 		}
 		{
 			height: 1.0d
-			hover: ["8EU/t"]
+			hover: ["131072EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_zpm"
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
@@ -87,7 +87,7 @@
 		}
 		{
 			height: 1.0d
-			hover: ["8EU/t"]
+			hover: ["524288EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_uv"
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
@@ -97,7 +97,7 @@
 		}
 		{
 			height: 1.0d
-			hover: ["8EU/t"]
+			hover: ["2097152EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_uhv"
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
@@ -107,7 +107,7 @@
 		}
 		{
 			height: 1.0d
-			hover: ["8EU/t"]
+			hover: ["2147483648EU/t"]
 			image: "kubejs:item/circuit/general/general_circuit_max"
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d

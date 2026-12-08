@@ -22,8 +22,8 @@
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.5d
-			x: 11.3d
-			y: -4.1d
+			x: 10.5d
+			y: 1.0d
 		}
 		{
 			click: "quest_enhance:text_v3:1.0:17:minecraft:default熔炉升级"
@@ -32,8 +32,8 @@
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 2.0d
-			x: 11.25d
-			y: -5.5d
+			x: 10.5d
+			y: -0.5d
 		}
 	]
 	order_index: 0
@@ -213,6 +213,12 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: [
+				"5B1E1EC85462DA22"
+				"2ED8EB9932CC7295"
+				"124CAAF9E3362EDB"
+				"14277AC53255ED0F"
+			]
 			description: [
 				"本包生物不自然生成 天气不改变 地图固定 时间固定 难度默认简单 开启作弊 死亡不掉落 终为白日"
 				""
@@ -237,7 +243,7 @@
 				table_id: 7726132512131049101L
 				type: "random"
 			}]
-			subtitle: "暂时未制作初始小屋，故直接发物资"
+			subtitle: "初始小屋已自带部分物资，注意别拆坏地板"
 			tasks: [{
 				id: "74AF671A2CECDA5F"
 				type: "checkmark"
@@ -307,7 +313,11 @@
 				"5ED754B9534DF786"
 			]
 			dependency_requirement: "one_completed"
-			description: ["将钻石粉投入微光，一段时间会降级为另一种矿物，但是请注意这个石头是需要矿物锭转换的，这意味着你需要在其中一步把矿物粉烧成锭（例如金粉）"]
+			description: [
+				"将钻石粉投入微光，一段时间后会降级为另一种矿物"
+				"注意微光转化分为“粉线”和“锭/宝石线”两条路线：粉线最终只会变成石粉→木屑"
+				"任务所需的&o石头&r必须从“锭/宝石线”的石英岩降级得到，因此你需要在中途把一种矿物粉烧成锭（例如金粉→金锭），再继续投入微光转化"
+			]
 			id: "1A888FE9D2FD317C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -386,18 +396,27 @@
 			description: [
 				"匠魂来了"
 				"匠魂来了"
-				"但是我不打算能做匠魂工具"
+				"但本包不打算开放匠魂工具制作"
 				"RIP工匠站，工匠砧"
 			]
 			icon: "tconstruct:seared_brick"
 			id: "68EEEBF4E34C20F9"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "347A5927E83362E2"
-				table_id: 7726132512131049101L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "347A5927E83362E2"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 6
+					id: "73CA97C1A37596EE"
+					item: "tconstruct:grout"
+					random_bonus: 4
+					type: "item"
+				}
+			]
 			subtitle: "黑哥们的语言是不通的"
 			tasks: [
 				{
@@ -562,12 +581,21 @@
 			icon: "embers:dawnstone_ingot"
 			id: "0D0627D6A552E6CA"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "458458EEF219BC89"
-				table_id: 7726132512131049101L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "458458EEF219BC89"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "2BEEF15E17C7BF21"
+					item: "embers:dawnstone_ingot"
+					random_bonus: 5
+					type: "item"
+				}
+			]
 			subtitle: "余烬神力"
 			tasks: [
 				{
@@ -587,7 +615,7 @@
 		}
 		{
 			dependencies: ["0D0627D6A552E6CA"]
-			description: ["你可以把微光转化出来的石头丢进水里直接得到圆石了"]
+			description: ["你可以把&a微光转化出来的石头&r丢进水里直接得到圆石了"]
 			id: "7ECD6FA66CD6DC49"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -714,7 +742,7 @@
 			]
 			description: [
 				"白色染料来源骨粉"
-				"下级灵魂粉来源是烧两次灵魂石"
+				"下级灵魂粉则是直接就能获得"
 				"这些东西都要靠把微光转化出来的石头扔进水中获得"
 			]
 			id: "131B7946472C9B2D"
@@ -783,10 +811,7 @@
 		}
 		{
 			dependencies: ["1E626387A015A944"]
-			description: [
-				"制作一个砧板，然后左手拿着紫水晶块，右手拿着镐，按两次右键就能直接把紫水晶块敲成紫水晶碎片"
-				"转换方式和胶乳相同"
-			]
+			description: ["制作一个砧板，然后左手拿着紫水晶块，右手拿着镐，按两次右键就能直接把紫水晶块敲成紫水晶碎片"]
 			id: "6B2A65C9134A5496"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1028,12 +1053,28 @@
 			]
 			id: "4EA7D9FAAE4EDAAA"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "53FBC3C63594B305"
-				table_id: 7726132512131049101L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53FBC3C63594B305"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					id: "06A6F773D700BFC0"
+					item: {
+						Count: 1
+						id: "gtceu:aluminium_fluid_cell"
+						tag: {
+							Fluid: {
+								Amount: 32000
+								FluidName: "oritong:latex"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
 			subtitle: "没有木龙头"
 			tasks: [{
 				id: "3CED09A3189CDAF6"
@@ -1099,12 +1140,21 @@
 			description: ["恭喜你获得了ULV材料安山合金"]
 			id: "4C837B26E74C7DFE"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "009EE52D5116AF74"
-				table_id: 7726132512131049101L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "009EE52D5116AF74"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "461518E410F1B327"
+					item: "create:andesite_alloy"
+					random_bonus: 2
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "680689865F9D2878"
 				item: "create:andesite_alloy"
@@ -1123,12 +1173,21 @@
 			]
 			id: "5CB31ED76E42FD68"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "75F1DA1940ABB291"
-				table_id: 7726132512131049101L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "75F1DA1940ABB291"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 4
+					id: "0C59945D13E9B99F"
+					item: "gtceu:coke_oven_bricks"
+					random_bonus: 2
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "130EEFEF0BB114F7"
 				item: "gtceu:coke_oven"
@@ -1142,6 +1201,7 @@
 			description: [
 				"一开始的粗制燃油很珍贵！所以你还可以用一个耗时更长一点的浸泡配方，这会大量节省你的粗制燃油"
 				"甚至你还可以用粗制燃油直接在白雏菊处转成熔岩"
+				"在你石化之前，你可以通过用内燃机烧矮人粗制燃油来进行前期发电"
 			]
 			id: "12AE30C87EA4B8F2"
 			quest_enhance_disable_scroll_paging: false
@@ -1187,14 +1247,26 @@
 		}
 		{
 			dependencies: ["12AE30C87EA4B8F2"]
+			description: [
+				"我知道你会很缺这个东西的）"
+				"哦对了，想要做出防腐木板应该要研磨防腐木压力板"
+			]
 			id: "3CDD1DE6CCF285C8"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2D5167A6D1E84740"
-				table_id: 7726132512131049101L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D5167A6D1E84740"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 64
+					id: "4F247B87099D2EC8"
+					item: "gtceu:treated_wood_planks"
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "2D9968981FA40EDC"
 				item: "gtceu:treated_wood_planks"
@@ -1250,7 +1322,10 @@
 		}
 		{
 			dependencies: ["3CDD1DE6CCF285C8"]
-			description: ["推荐你先去推一推左边的石磨"]
+			description: [
+				"推荐你先去推一推左边的石磨"
+				"模具是不消耗的哦……"
+			]
 			id: "4223BC7D96A2C1C4"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1288,6 +1363,11 @@
 		}
 		{
 			dependencies: ["4FA61C3C2B8ECDFA"]
+			description: [
+				"为什么没给奖励呢）"
+				"初始小屋的地板你看看都是什么"
+				"哦对了，千万别把所有强化深板岩全刨了，否则你会死档"
+			]
 			id: "382132AB2D2E8A1D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1345,12 +1425,21 @@
 			description: ["将刚刚获得的干橡胶放入熔炉中，你就可以获得3个橡胶片"]
 			id: "0CAE620D8CFD2817"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2408CCB0A35DE4A6"
-				table_id: 7726132512131049101L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2408CCB0A35DE4A6"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 12
+					id: "5E7DBF2D33E38920"
+					item: "gtceu:rubber_plate"
+					random_bonus: 12
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "60B13E6B4EAFDE4F"
 				item: "gtceu:rubber_plate"
@@ -1380,7 +1469,10 @@
 		}
 		{
 			dependencies: ["4C837B26E74C7DFE"]
-			description: ["不过，你真正需要的是旁边那个防腐木"]
+			description: [
+				"不过，你真正需要的是旁边那个防腐木"
+				"机械动力入门建议观看由Xekr拍摄的教程"
+			]
 			id: "5251907332B31BA3"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1489,7 +1581,7 @@
 				"0C520656B952357F"
 				"40B3CE611BA52CAC"
 			]
-			description: ["搅拌机"]
+			description: ["使用机械动力搅拌机将铜粉与红石混合即可获得"]
 			id: "4985DFB87A956313"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1511,7 +1603,7 @@
 			description: [
 				"恭喜你完成了模组大乱炖的ULV"
 				"接下来是更加恐怖的LV"
-				"这个东西给你，它可以给你喝很多好喝的汽水"
+				"这个东西给你，用珍珠右键它可以给你喝很多好喝的汽水"
 				"如果你搞丢了它，你只能在MV把它重新制作回来了"
 				"它无法被挖掘掉落……但是挖掘底下的方块可以"
 			]
@@ -1528,6 +1620,13 @@
 					id: "029CF63BF0D248FA"
 					table_id: 7726132512131049101L
 					type: "random"
+				}
+				{
+					count: 12
+					id: "1100C7F39E35BBE0"
+					item: "gtceu:vacuum_tube"
+					random_bonus: 4
+					type: "item"
 				}
 			]
 			shape: "gear"
@@ -1587,12 +1686,21 @@
 			description: ["用朱砂粉有概率磨出来"]
 			id: "40B3CE611BA52CAC"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "41494C936FC77D40"
-				table_id: 7726132512131049101L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "41494C936FC77D40"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 32
+					id: "0ABCA7A4A2DCD5EE"
+					item: "minecraft:redstone"
+					random_bonus: 32
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "3D4D8D4CFC18EF95"
 				item: "minecraft:redstone"
@@ -1604,7 +1712,7 @@
 		{
 			dependencies: ["1CFE8FD7D2DBCEC8"]
 			description: [
-				"机械核心可以扩展机器的交互面，对着机械核心交互可以当做交互了该机械核心链接的机器的交互面"
+				"机械核心可以扩展机器的交互面，操作机械核心就等同于操作其所链接机器的对应面"
 				"如你所见：这是一个最简单的使用例：从矿机中输出物品到箱子里"
 				"{image:quest_enhance:textures/ftb/clipboard_1793191885750.png width:199 height:90 align:center fit:true}"
 			]
@@ -1653,7 +1761,10 @@
 		{
 			can_repeat: true
 			dependencies: ["2D5CD5EEA9A5F7D2"]
-			description: ["补办有180s的冷却时间"]
+			description: [
+				"补办有180s的冷却时间"
+				"在你可以制作锻铁扳手后，本任务永远关闭"
+			]
 			icon: {
 				Count: 1
 				id: "gtceu:neutronium_wrench"
@@ -2392,7 +2503,6 @@
 				"将石英岩块掉落物用铁砧落下，就可以得到石英岩板了"
 				"当然，你一次最好多压几个……"
 				"{image:quest_enhance:textures/ftb/clipboard_1787924624342.png width:100 height:133 align:center}"
-				"{@pagebreak}"
 			]
 			id: "6D214B135D559FAE"
 			quest_enhance_disable_scroll_paging: false
@@ -2435,12 +2545,21 @@
 			dependencies: ["17A077B2FB083A02"]
 			id: "45FE9E31F64400EC"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "661F9346C1FF0A87"
-				table_id: 7726132512131049101L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "661F9346C1FF0A87"
+					table_id: 7726132512131049101L
+					type: "random"
+				}
+				{
+					count: 12
+					id: "34E28060A3C57E2E"
+					item: "gtceu:glass_dust"
+					random_bonus: 8
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "16CC0C93FF84BBFA"
 				item: "gtceu:glass_dust"
@@ -2539,8 +2658,8 @@
 				type: "random"
 			}]
 			tasks: [{
-				id: "64E0C08A4A6EF0B8"
-				item: "farmersdelight:cutting_board"
+				id: "0B3BF243746C1C11"
+				item: "superflatcore:cutting_board"
 				type: "item"
 			}]
 			x: 6.5d
@@ -2550,7 +2669,7 @@
 			dependencies: ["131B7946472C9B2D"]
 			description: [
 				"{image:quest_enhance:textures/ftb/clipboard_1787927242950.png width:199 height:150 align:center fit:true}"
-				"使用白雏菊转化钻石块"
+				"使用白雏菊转化钻石块获得（转换方式与胶乳相同）"
 			]
 			id: "1E626387A015A944"
 			quest_enhance_disable_scroll_paging: false
@@ -2609,6 +2728,7 @@
 		}
 		{
 			dependencies: ["40B3CE611BA52CAC"]
+			description: ["眼下你也只能用如此消耗红石的方法磁化了"]
 			id: "7BCD24837AFD3835"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2629,8 +2749,8 @@
 			can_repeat: true
 			dependencies: ["2D5CD5EEA9A5F7D2"]
 			description: [
-				"因为什么原子分解啊，然后还有啥的我也不知道，总之点击这个按钮你就能直接传送到世界出生点"
-				"此操作用的是公司的电，公司不可能让你拿这个玩，所以有传送冷却时间：35秒"
+				"因为什么黄金树啊，然后还有啥太阳之井的什么的我也不知道，总之点击这个按钮你就能直接传送到世界出生点"
+				"此操作用的是公司和隔壁合作的魔力，公司不可能让你拿这个玩，所以有传送冷却时间：35秒"
 			]
 			icon: "mekanism:teleportation_core"
 			id: "2914796D18ABB5A9"
@@ -2755,8 +2875,8 @@
 				"{image:quest_enhance:textures/ftb/clipboard_1793179149630.png width:199 height:144 align:center fit:true}"
 				"例如这是开采机"
 				"这里显示："
-				"输入燃料物品（例如你手里那个最多燃烧时间最长的燃料）"
-				"输出余烬能量产能物（这里指机器挖出的矿）"
+				"输入燃料物品（例如你手里最多且燃烧时间最长的燃料）"
+				"输出余烬能量产物（这里指机器挖出的矿）"
 				"可以加装：机械核心、升级"
 			]
 			id: "42B9A7DDA19AB5D5"
@@ -2806,6 +2926,13 @@
 			]
 			id: "5ECEE7574E367C9E"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "68A4D05CF2B2D057"
+				item: "gtceu:glass_tube"
+				random_bonus: 3
+				type: "item"
+			}]
 			tasks: [{
 				id: "2A91FF37C260929C"
 				item: "gtceu:glass_tube"
@@ -2860,57 +2987,86 @@
 			dependencies: ["25FD150829B37B1C"]
 			id: "62ADCDFBE0312446"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "diamond"
 			size: 0.75d
 			tasks: [{
 				id: "46E78495CA237524"
 				item: "ironfurnaces:augment_blasting"
 				type: "item"
 			}]
-			x: 11.625d
-			y: -4.5d
+			x: 10.875d
+			y: 0.75d
 		}
 		{
 			dependencies: ["7ECD6FA66CD6DC49"]
 			id: "702FD68E8C291EA3"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "diamond"
 			size: 0.75d
 			tasks: [{
 				id: "1981D99940AFEF7F"
 				item: "ironfurnaces:augment_fuel"
 				type: "item"
 			}]
-			x: 10.875d
-			y: -4.5d
+			x: 10.125d
+			y: 0.75d
 		}
 		{
 			dependencies: ["382132AB2D2E8A1D"]
 			id: "25FD150829B37B1C"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "diamond"
 			size: 0.75d
 			tasks: [{
 				id: "35D2B53C7BF9B9D2"
 				item: "ironfurnaces:augment_speed"
 				type: "item"
 			}]
-			x: 10.875d
-			y: -3.75d
+			x: 10.125d
+			y: 1.5d
 		}
 		{
 			dependencies: ["0A801BE87DDB3EF5"]
 			id: "56675698F17ABC45"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "diamond"
 			size: 0.75d
 			tasks: [{
 				id: "28B9A2394938EBA6"
 				item: "ironfurnaces:augment_factory"
 				type: "item"
 			}]
-			x: 11.625d
-			y: -3.75d
+			x: 10.875d
+			y: 1.5d
+		}
+		{
+			dependencies: ["382132AB2D2E8A1D"]
+			description: ["好消息：公司帮你报销一部分大型焦炉材料"]
+			id: "2C0494D90C80706D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 12
+					id: "30A2684B8596F6E5"
+					item: "gtceu:bronze_pipe_casing"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 64
+					id: "26753C197CEEA364"
+					item: "gtceu:coke_oven_bricks"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "4234402EBEFFD9EE"
+				item: "superflatcore:large_coke_oven"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 12.5d
 		}
 	]
 	title: "&8ULV&r 从天外到来的不速之客"

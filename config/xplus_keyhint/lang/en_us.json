@@ -1,0 +1,20 @@
+{
+	"page.basics": "Basic controls",
+	"page.interface": "Other controls",
+	"move.forward": "Move in the direction you are looking.",
+	"move.left": "Step sideways to the left.",
+	"move.back": "Move backward without turning.",
+	"move.right": "Step sideways to the right.",
+	"jump": "Clear a one-block ledge.",
+	"sprint": "Run while moving forward.",
+	"sneak": "Move quietly and approach edges safely.",
+	"inventory": "Open the inventory to manage your items.",
+	"offhand": "Swap items between your hands.",
+	"pick": "Select the block you are looking at.",
+	"perspective": "Cycle the camera view.",
+	"chat": "Open the chat window.",
+	"pause.name": "Game menu",
+	"pause": "Open the game menu.",
+	"tooltips.name": "Advanced tooltips",
+	"tooltips": "Toggle item IDs and durability details."
+}

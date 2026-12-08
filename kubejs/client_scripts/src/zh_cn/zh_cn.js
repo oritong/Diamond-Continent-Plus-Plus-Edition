@@ -59,6 +59,23 @@ let item_js_key_zh_cn = [
     ['general_circuit_uxv', 'UXV通用电路'],
     ['general_circuit_opv', 'OpV通用电路'],
     ['general_circuit_max', 'MAX通用电路'],
+    ['quantum_smd_resistor', '量子贴片电阻'],
+    ['quantum_smd_capacitor', '量子贴片电容'],
+    ['quantum_smd_diode', '量子贴片二极管'],
+    ['quantum_smd_inductor', '量子贴片电感'],
+    ['quantum_smd_transistor', '量子贴片晶体管'],
+    ['crystal_smd_resistor', '晶体贴片电阻'],
+    ['crystal_smd_capacitor', '晶体贴片电容'],
+    ['crystal_smd_diode', '晶体贴片二极管'],
+    ['crystal_smd_inductor', '晶体贴片电感'],
+    ['crystal_smd_transistor', '晶体贴片晶体管'],
+    ['wetware_smd_resistor', '湿件贴片电阻'],
+    ['wetware_smd_capacitor', '湿件贴片电容'],
+    ['wetware_smd_diode', '湿件贴片二极管'],
+    ['wetware_smd_inductor', '湿件贴片电感'],
+    ['wetware_smd_transistor', '湿件贴片晶体管'],
+    ['soapstone_grinding_ball', '皂石研磨球'],
+    ['aluminium_grinding_ball', '铝研磨球'],
     ['watered_raw_vacuum_tube', '充满水的真空管'],
     ['vaporeon_in_a_bottle', '瓶装雨天'],
     ['sleppy_in_a_bottle', '瓶装困倦'],
@@ -90,7 +107,14 @@ let item_js_key_zh_cn = [
     ['abyssal_alloy_ingot', '渊狱合金锭'],
     ['empty_pellet', '空靶丸容器'],
     ['soul_dust', '下级灵魂粉'],
-    ['magical_gold_ingot', '注魔金锭']
+    ['magical_gold_ingot', '注魔金锭'],
+    ['blizz_dust', '暴雪粉'],
+    ['cryotheum_dust', '极寒之凛冰粉'],
+    ['long_magnetic_netherite_rod', '磁化长下界合金杆'],
+    ['quantum_anomaly', '量子反常'],
+    ['enriched_silver', '富集银'],
+    ['precision_photosensitive_core', '精密光敏复合芯'],
+    ['enriched_glowstone', '富集萤石']
 ]
 let item_ori_key_zh_cn = [
     ['steel_upgrade_smithing_template', '钢升级锻造模板'],
@@ -128,6 +152,15 @@ let block_js_key_zh_cn = [
     ['chaos_corundum_ore', '混沌刚玉矿石']
 ]
 let material_gt_key_zh_cn = [
+    ['fluix', '福鲁伊克斯'],
+    ['purple_alloy', '紫色合金'],
+    ['cryo_fuel', '凛冰燃料'],
+    ['high_pressure_nitrogen', '高压氮'],
+    ['high_pressure_ammonia', '高压氨'],
+    ['liquid_ammonia', '液氨'],
+    ['ozone', '臭氧'],
+    ['explosive_hydrazine_fuel_mixture', '爆炸性肼燃料混合物'],
+    ['liquid_nitrogen', '液氮'],
     ['caminite_brick', '方镁矾'],
     ['infused_alloy', '灌注合金'],
     ['manasteel', '魔力钢'],
@@ -135,6 +168,7 @@ let material_gt_key_zh_cn = [
     ['diamond_ore_leachate', '钻石矿石浸出液'],
     ['enriched_diamond', '富集钻石'],
     ['dragon', '龙晶'],
+    ['stellite_4', '司太立-4'],
     ['sodium_aluminate', '铝酸钠'],
     ['aluminum_hydroxide', '氢氧化铝'],
     ['alumina', '氧化铝'],
@@ -144,6 +178,9 @@ let material_gt_key_zh_cn = [
     ['titanium_nitride_ceramic', '氮化钛陶瓷'],
     ['tungsten_tetraboride_ceramic', '四硼化钨陶瓷'],
     ['tungsten_tetraboride_mixture', '四硼化钨混合物'],
+    ['colemanite', '硬硼钙石'],
+    ['szaibelyite', '硼镁矿'],
+    ['ulexite', '钠硼解石'],
     ['hastelloy_n_75', '哈斯特洛伊合金-N75'],
     ['inconel_792', '镍铬基合金-792'],
     ['inconel_625', '镍铬基合金-625'],
@@ -335,7 +372,52 @@ let material_gt_key_zh_cn = [
     ['magic_reinforced_alloy', '强化合金（超性能）'],
     ['magic_atomic_alloy', '原子合金（超性能）'],
     ['magic_infused_alloy', '灌注合金（超性能）'],
-    ['terrasteel', '§e泰拉钢§r']
+    ['terrasteel', '§e泰拉钢§r'],
+    ['enriched_radiance', '富集辐光'],
+    ['enriched_glowstone', '富集萤石'],
+    ['hydrotreated_dwarven_crude', '加氢矮人粗油'],
+    ['maraging_steel_350', '马氏体时效钢-350'],
+    ['germanium_rich_flue_dust', '富锗烟尘'],
+    ['germanium_leach_residue', '锗浸出尾渣'],
+    ['crude_germanium_tetrachloride_acid', '粗四氯化锗酸液'],
+    ['germanium_tetrachloride', '四氯化锗'],
+    ['arsenic_gallium_waste_acid', '含砷镓废酸'],
+    ['germanium_dioxide', '二氧化锗'],
+    ['anode_copper', '阳极铜'],
+    ['copper_anode_slime', '铜阳极泥'],
+    ['selenium_dioxide', '二氧化硒'],
+    ['selenious_acid_solution', '亚硒酸溶液'],
+    ['deselenized_anode_slime', '脱硒阳极泥'],
+    ['sodium_tellurite_solution', '亚碲酸钠溶液'],
+    ['precious_metal_slime', '贵金属精泥'],
+    ['sulfated_anode_slime', '酸化铜阳极泥'],
+    ['chloroethanol', '2-氯乙醇'],
+    ['ethylenediamine', '乙二胺'],
+    ['germanium_diselenide', '二硒化锗'],
+    ['silver_selenium_germanium_amine_sol', '银硒锗胺溶胶'],
+    ['tetraethoxygermanium', '四乙氧基锗'],
+    ['hot_germanium_selenium_hybrid_sol', '热态锗硒杂化溶胶'],
+    ['germanium_selenium_hybrid_sol_resin', '锗硒杂化溶胶树脂'],
+    ['benzotrichloride', '三氯甲苯'],
+    ['benzoyl_chloride', '苯甲酰氯'],
+    ['chloroethane', '氯乙烷'],
+    ['diethyl_ether', '乙醚'],
+    ['ethylmagnesium_chloride', '乙基氯化镁溶液'],
+    ['diethylgermanium_dichloride', '二乙基二氯化锗'],
+    ['acylgermanium_photoinitiator', '酰基锗光引发剂'],
+    ['enriched_silver_infusion', '富集银'],
+    ['silver_sensitized_germanium_diselenide', '银敏化二硒化锗'],
+    ['ammonium_selenite_solution', '亚硒酸铵溶液'],
+    ['ammonium_selenite', '亚硒酸铵结晶'],
+    ['chloropropanol', '氯丙醇'],
+    ['propylene_oxide', '环氧丙烷'],
+    ['propylene_glycol_ethyl_ether', '丙二醇单乙醚'],
+    ['crude_pgeea', '粗制 PGEEA 混合液'],
+    ['electronic_grade_pgeea', '电子级 PGEEA 溶剂'],
+    ['tetraethoxysilane', '正硅酸乙酯'],
+    ['yttrium_acetate_buffer', '乙酸钇缓冲液'],
+    ['crude_germanium_selenium_hybrid_photoresist', '粗制锗硒杂化光刻胶'],
+    ['silver_sensitized_germanium_selenium_hybrid_photoresist', '银敏化锗硒杂化光刻胶']
 ]
 let fluid_js_zh_cn = [
     ['glimmer', '"微光"']
@@ -364,7 +446,11 @@ let gt_machine_zh_cn = [
     ['flocculation_purification_unit', '絮凝净化单元'],
     ['petrochemical_factory', '石化工厂'],
     ['isa_mill', '艾萨研磨机'],
-    ['flotation_cell_regulator', '工业浮选机']
+    ['flotation_cell_regulator', '工业浮选机'],
+    ['electric_implosion_compressor', '电力聚爆压缩机'],
+    ['ozonation_purification_unit', '臭氧净化单元'],
+    ['eternal_star_forge_tower', '天穹陨星铸造塔'],
+    ['cultivation_chamber', '生物培养室']
 ]
 let gt_recipe_type_zh_cn = [
     ['pcb_factory', 'PCB工厂'],
@@ -383,13 +469,20 @@ let gt_recipe_type_zh_cn = [
     ['flocculation_purification_unit', '絮凝净化单元'],
     ['petrochemical_factory', '石化工厂'],
     ['isa_mill', '湿法碾磨'],
-    ['flotation_cell_regulator', '浮游选矿']
+    ['flotation_cell_regulator', '浮游选矿'],
+    ['gravitation_shockburst', '引力震爆器'],
+    ['ozonation_purification_unit', '臭氧净化单元'],
+    ['twist_space_technology', '深度化学扭曲仪'],
+    ['star_forging_tower', '锻星塔'],
+    ['ae_assembler', '应用能源组装机'],
+    ['cultivation_chamber', '生物培养室']
 ]
 let machine_single_zh_cn = [
     ['enrichment_infuser', '富集灌注器'],
     ['glimmer_collector', '"微光"收集器'],
     ['enrichment_chamber', '冶金富集器'],
-    ['infused_extracter', '富集提取器']
+    ['infused_extracter', '富集提取器'],
+    ['ae_assembler', '应用能源组装机']
 ]
 ClientEvents.lang('zh_cn', e => {
     key_zh_cn.forEach(([key, value]) => {

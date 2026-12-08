@@ -1,3 +1,5 @@
+#仁慈模式：启用后添加由高炉材料转换而来的粉熔融成流体的匠魂配方，以及高压釜的异界原木/树苗配方。默认关闭，其他转换配方不受影响。修改后重启游戏或在服务端执行 /reload 生效。
+mercifulMode = false
 #Base wind generator output in EU/t. Changes apply to newly placed generators.
 #Range: 1 ~ 32768
 windGeneratorBaseProduction = 64
@@ -7,4 +9,20 @@ windGeneratorActiveRotorWear = 6
 #Wind rotor durability lost per second while the energy buffer is full.
 #Range: 0 ~ 32768
 windGeneratorFullRotorWear = 2
+#int大小的ME接口。启用后，物品容量上限为 2,147,483,647；关闭后恢复 AE2 原版的最大物品堆叠数量。保存配置后立即生效，无需重启。
+intSizedMEInterface = true
+#在 JEI/EMI 物品列表显示 AE2 网络库存与可合成状态。ExtendedAE Plus 已加载时由其自身实现接管。
+ae2NetworkStockOverlay = true
+#EAEP 未加载时：无线收发器允许跨维度连接。
+eaepWirelessCrossDimension = true
+#EAEP 未加载且关闭跨维度时，无线收发器的最大连接距离。
+#Range: 1.0 ~ 3.0E7
+eaepWirelessRange = 256.0
+#EAEP 未加载时：每个无线收发器的待机功耗（AE/t），重新放置后生效。
+#Range: 0.0 ~ 1000000.0
+eaepWirelessIdlePower = 100.0
+#EAEP 未加载时：ME 扩展样板供应器总槽位容量的页数倍率（每页 36 格，总容量 = 36 * 页数）。
+#默认 2 页（72 格），范围 1-64，建议范围 1-16。修改后需重启游戏或重新加载世界；多人游戏需服务端与客户端保持一致。
+#Range: 1 ~ 64
+eaepExtendedPatternProviderPageMultiplier = 2
 

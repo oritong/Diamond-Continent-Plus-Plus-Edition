@@ -13,8 +13,8 @@ ServerEvents.recipes(e => {
         }
         if (!input) return
         let duration = 0
-        if (eu <= 8) duration = j.duration * 4
-        else if (ingotTag && eu <= 32) duration = j.duration * 6
+        if (eu <= 8) duration = j.duration * 1.5
+        else if (ingotTag && eu <= 32) duration = j.duration * 2
         else return
         let outputs = []
         j.outputs.item.forEach(o => {

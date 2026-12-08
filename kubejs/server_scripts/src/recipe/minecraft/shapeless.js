@@ -20,4 +20,7 @@ ServerEvents.recipes(e => {
     e.recipes.kubejs.shapeless('conveyor_belt_plus:universal_chute', ['conveyor_belt_plus:item_chute', 'conveyor_belt_plus:fluid_chute'])
     e.recipes.kubejs.shapeless('conveyor_belt_plus:ultimate_universal_chute', ['conveyor_belt_plus:ultimate_item_chute', 'conveyor_belt_plus:ultimate_fluid_chute'])
     e.recipes.kubejs.shapeless('buildinggadgets2:gadget_cut_paste', ['gtceu:diamond_grinding_head', 'buildinggadgets2:gadget_copy_paste', 'gtceu:diamond_drill_head'])
+    e.recipes.kubejs.shapeless('industrial_platform:platform_builder', ['industrial_platform:industrial_platform'])
+    e.recipes.kubejs.shapeless('industrial_platform:industrial_platform', ['industrial_platform:platform_builder'])
+
 })

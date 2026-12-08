@@ -63,6 +63,13 @@ ItemEvents.tooltip(event => {
 		nodes:[[255,255,0],[0,255,255],[255,0,255]],
 		length:4,
 		time:2
+	},
+	{
+		id:"superflatcore:transdimensional_parallel_hatch",
+		name:"超维度等并行控制仓",
+		nodes:[[255,255,0],[0,255,255],[255,0,255]],
+		length:4,
+		time:2
 	}
 	]
 	for(let i=0;i<colorfulnames_static.length;i++){

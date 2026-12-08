@@ -27,6 +27,7 @@
   "expatternprovider:jade_chamber": null,
   "expatternprovider:jade_wireless": null,
   "expatternprovider:tile_data": null,
+  "extendedae_plus:ae2_network_stock": null,
   "extendedae_plus:labeled_wireless_component": null,
   "extendedae_plus:labeled_wireless_info": null,
   "extendedae_plus:wireless_transceiver_info": null,
@@ -143,6 +144,7 @@
   "mysticalagriculture:crop": null,
   "mysticalagriculture:inferium_crop": null,
   "mysticalagriculture:infused_farmland": null,
+  "neoecoprototype1201:simplify_crafting_system": null,
   "pipez:pipe": null,
   "pneumaticcraft:camo": null,
   "pneumaticcraft:entity": null,
@@ -151,5 +153,6 @@
   "pneumaticcraft:semiblock": null,
   "pneumaticcraft:tube_module": null,
   "replication:matter_tank": null,
+  "superflatcore:running_duration": null,
   "superflatcore:tiab_info": null
 }

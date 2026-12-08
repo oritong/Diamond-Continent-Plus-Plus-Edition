@@ -1,9 +1,14 @@
 const $FluidProperty = Java.loadClass('com.gregtechceu.gtceu.api.data.chemical.material.properties.FluidProperty');
 const $FluidBuilder = Java.loadClass('com.gregtechceu.gtceu.api.fluids.FluidBuilder');
 const $FluidStorageKeys = Java.loadClass('com.gregtechceu.gtceu.api.fluids.store.FluidStorageKeys');
-let addFluid = (mat, key) => {
+const $FluidAttributes = Java.loadClass('com.gregtechceu.gtceu.api.fluids.attribute.FluidAttributes');
+let addFluid = (mat, key, temp) => {
     let prop = new $FluidProperty();
-    prop.getStorage().enqueueRegistration(key, new $FluidBuilder());
+    let builder = new $FluidBuilder();
+    if (temp !== undefined) {
+        builder.temperature(temp);
+    }
+    prop.getStorage().enqueueRegistration(key, builder);
     mat.setProperty(PropertyKey.FLUID, prop);
 }
 const PURIFIED_WATER_COLORS = [
@@ -28,12 +33,19 @@ GTCEuStartupEvents.registry('gtceu:material', e => {
     addFluid(GTMaterials.Zirconium, $FluidStorageKeys.LIQUID)
     addFluid(GTMaterials.Holmium, $FluidStorageKeys.LIQUID)
     addFluid(GTMaterials.Erbium, $FluidStorageKeys.LIQUID)
+    addFluid(GTMaterials.NetherStar, $FluidStorageKeys.LIQUID)
+    addFluid(GTMaterials.EchoShard, $FluidStorageKeys.LIQUID)
+    addFluid(GTMaterials.Germanium, $FluidStorageKeys.LIQUID, 1211)
+    addFluid(GTMaterials.Selenium, $FluidStorageKeys.LIQUID, 494)
+    addFluid(GTMaterials.Tellurium, $FluidStorageKeys.LIQUID, 723)
 
     e.create('enriched_redstone').liquid().color(0xe60000)
     e.create('diamond_ore_leachate').liquid().color(0xb7fff7)
     e.create('enriched_diamond').liquid().color(0x00f0ff)
     e.create('enriched_obsidian').liquid().color(0x5c009c)
     e.create('enriched_lead').liquid().color(0x34302b)
+    e.create('enriched_radiance').liquid().color(0xffef3d)
+    e.create('enriched_glowstone').liquid().color(0xffcc22)
     e.create('sodium_hydroxide_solution').liquid().color(0x80f0f0)
     e.create('absolute_ethanol').liquid().color(0xffa500).components("2x carbon", "6x hydrogen", "1x oxygen")
     e.create('silica_gel_matrix').liquid().color(0x006060)
@@ -84,6 +96,7 @@ GTCEuStartupEvents.registry('gtceu:material', e => {
     e.create('concentrated_nitric_monazite_leach_solution').liquid().color(0xb58a3e).components("1x lanthanum", "1x cerium", "1x neodymium", "3x nitrogen", "9x oxygen", "3x hydrogen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
     e.create('oxalic_acid').liquid().color(0xd4e8d0).components("2x carbon", "2x hydrogen", "4x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
     e.create('fluorosilicic_acid').liquid().color(0xd8f0e6).components("2x hydrogen", "1x silicon", "6x fluorine").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('sodium_fluorosilicate').liquid().color(0xe4e8df).components("2x sodium", "1x silicon", "6x fluorine").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
     e.create('fluorocarbon_lanthanum_cerium_rare_earth_turbid_slurry').liquid().color(0xb07c32).components("1x lanthanum", "1x cerium", "1x neodymium", "1x samarium", "1x terbium", "1x holmium", "6x carbon", "19x oxygen", "6x fluorine", "1x hydrogen", "1x nitrogen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
     e.create('steam_cracked_fluorocarbon_lanthanum_cerium_slurry').liquid().color(0x9e702d).components("1x lanthanum", "1x cerium", "1x neodymium", "1x samarium", "1x terbium", "1x holmium", "6x carbon", "19x oxygen", "6x fluorine", "3x hydrogen", "1x nitrogen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
     e.create('prepared_fluorocarbon_lanthanum_cerium_slurry').liquid().color(0x8d7d42).components("1x lanthanum", "1x cerium", "1x neodymium", "1x samarium", "1x terbium", "1x holmium", "6x carbon", "1x sodium", "1x silicon", "19x oxygen", "12x fluorine", "3x hydrogen", "1x nitrogen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
@@ -115,4 +128,42 @@ GTCEuStartupEvents.registry('gtceu:material', e => {
     e.create('reactor_naquadah').fluid().color(0x0e320f)
     e.create('hot_reactor_naquadah').fluid().color(0x000000)
     e.create('repleted_reactor_naquadah').fluid().color(0x1d261e)
+    e.create('cryo_fuel').liquid(0).color(0x9bdcff)
+    e.create('explosive_hydrazine_fuel_mixture').liquid().color(0x8000ff)
+    e.create('liquid_nitrogen').liquid(77).color(0x006400)
+    e.create('high_pressure_nitrogen').gas().color(0x00BFC1)
+    e.create('high_pressure_ammonia').gas().color(0x4465a2).secondaryColor(0x3F3480)
+    e.create('liquid_ammonia').liquid().color(0x4465a2).secondaryColor(0x3F3480)
+    e.create('ozone').gas().color(0x8AD8F0).components("3x oxygen")
+    e.create('hydrotreated_dwarven_crude').liquid().color(0x9c4a1a)
+    e.create('crude_germanium_tetrachloride_acid').liquid(new $FluidBuilder().attribute($FluidAttributes.ACID)).color(0xd4cc7a)
+    e.create('germanium_tetrachloride').liquid().color(0xd8f4f4).components("1x germanium", "4x chlorine").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('arsenic_gallium_waste_acid').liquid(new $FluidBuilder().attribute($FluidAttributes.ACID)).color(0x5f6e2a)
+    e.create('selenious_acid_solution').liquid(new $FluidBuilder().attribute($FluidAttributes.ACID)).color(0xf3ef9e)
+    e.create('sodium_tellurite_solution').liquid().color(0xcfd4d6)
+
+    // 银敏化锗硒杂化光刻胶产线流体
+    e.create('chloroethanol').liquid().color(0xeef6fa).components("2x carbon", "5x hydrogen", "1x chlorine", "1x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('ethylenediamine').liquid().color(0xd8edf5).components("2x carbon", "8x hydrogen", "2x nitrogen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('silver_selenium_germanium_amine_sol').liquid().color(0x7c2a3a).flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('tetraethoxygermanium').liquid().color(0xe4f2ee).components("1x germanium", "8x carbon", "20x hydrogen", "4x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('hot_germanium_selenium_hybrid_sol').liquid(new $FluidBuilder().temperature(420)).color(0x8a1c1c).flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('germanium_selenium_hybrid_sol_resin').liquid().color(0x5c1f1a).flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('benzotrichloride').liquid().color(0xf0ecc2).components("7x carbon", "5x hydrogen", "3x chlorine").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('benzoyl_chloride').liquid().color(0xf4f4dc).components("7x carbon", "5x hydrogen", "1x chlorine", "1x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('chloroethane').liquid().color(0xdfeff7).components("2x carbon", "5x hydrogen", "1x chlorine").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('diethyl_ether').liquid().color(0xe8f5f0).components("4x carbon", "10x hydrogen", "1x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('ethylmagnesium_chloride').liquid().color(0xc8ced0).components("2x carbon", "5x hydrogen", "1x magnesium", "1x chlorine").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('diethylgermanium_dichloride').liquid().color(0xe2eef2).components("4x carbon", "10x hydrogen", "2x chlorine", "1x germanium").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('enriched_silver_infusion').liquid().color(0xdbe6f2).flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('ammonium_selenite_solution').liquid().color(0xf5edd0).flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('chloropropanol').liquid().color(0xeaf5fa).components("3x carbon", "7x hydrogen", "1x chlorine", "1x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('propylene_oxide').liquid().color(0xe0f8f8).components("3x carbon", "6x hydrogen", "1x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('propylene_glycol_ethyl_ether').liquid().color(0xedf4f8).components("5x carbon", "12x hydrogen", "2x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('crude_pgeea').liquid().color(0xebd896).flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('electronic_grade_pgeea').liquid().color(0xf4fbff).components("7x carbon", "14x hydrogen", "3x oxygen").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('tetraethoxysilane').liquid().color(0xe8f3f8).components("8x carbon", "20x hydrogen", "4x oxygen", "1x silicon").flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('yttrium_acetate_buffer').liquid().color(0xedf0ff).flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('crude_germanium_selenium_hybrid_photoresist').liquid().color(0x4b2342).flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    e.create('silver_sensitized_germanium_selenium_hybrid_photoresist').liquid().color(0x6e3a88).secondaryColor(0xc8c8dc).flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
 })

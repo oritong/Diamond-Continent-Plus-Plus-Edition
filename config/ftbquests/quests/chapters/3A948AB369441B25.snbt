@@ -795,31 +795,27 @@
 	]
 	quests: [
 		{
-			id: "283050519B375121"
-			quest_enhance_disable_scroll_paging: false
-			secret: true
-			tasks: [{
-				id: "050C79891B5A1725"
-				type: "checkmark"
-			}]
-			title: "这是编写时使用的任务，如果在编辑模式下看见麻烦忽略一下，正式版发布后会移除"
-			x: 11.5d
-			y: 15.5d
-		}
-		{
 			dependencies: [
 				"6C09708F827C2DFD"
 				"0F5F6A8DA546432D"
 			]
 			icon: "gtceu:polyethylene_bucket"
 			id: "35123F2081099924"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "26D8D0D297F24D08"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "26D8D0D297F24D08"
+					type: "checkmark"
+				}
+				{
+					id: "3122E368BB9C0949"
+					item: "gtceu:polyethylene_bucket"
+					type: "item"
+				}
+			]
 			title: "聚乙烯"
 			x: -2.5d
 			y: 3.0d
@@ -828,11 +824,19 @@
 			dependencies: ["604976F505EFF691"]
 			icon: "gtceu:ethylene_bucket"
 			id: "6C09708F827C2DFD"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0BF99042613C745E"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0BF99042613C745E"
+					type: "checkmark"
+				}
+				{
+					id: "65761B2173DE577A"
+					item: "gtceu:ethylene_bucket"
+					type: "item"
+				}
+			]
 			title: "乙烯"
 			x: -4.0d
 			y: 3.0d
@@ -844,11 +848,19 @@
 			]
 			icon: "gtceu:severely_steam_cracked_heavy_fuel_bucket"
 			id: "604976F505EFF691"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7E0D2632356ECB9E"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7E0D2632356ECB9E"
+					type: "checkmark"
+				}
+				{
+					id: "50C55901BCC7E463"
+					item: "gtceu:severely_steam_cracked_heavy_fuel_bucket"
+					type: "item"
+				}
+			]
 			title: "重度蒸汽裂化油"
 			x: -5.5d
 			y: 3.0d
@@ -860,11 +872,19 @@
 			]
 			icon: "gtceu:naphtha_bucket"
 			id: "274ECC77053E7553"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5837F4FFBF8FA33D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5837F4FFBF8FA33D"
+					type: "checkmark"
+				}
+				{
+					id: "377E9FE43C93A984"
+					item: "gtceu:naphtha_bucket"
+					type: "item"
+				}
+			]
 			title: "油"
 			x: -7.0d
 			y: 3.0d
@@ -872,11 +892,24 @@
 		{
 			icon: "gtceu:oil_bucket"
 			id: "62F2086360DFBD78"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6A7452F105EC96CD"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6A7452F105EC96CD"
+					type: "checkmark"
+				}
+				{
+					id: "7E43101BD0428FA3"
+					item: "gtceu:oil_bucket"
+					type: "item"
+				}
+				{
+					id: "31A081BC50C27566"
+					item: "gtceu:oil_light_bucket"
+					type: "item"
+				}
+			]
 			title: "石油、轻油"
 			x: -8.5d
 			y: 4.5d
@@ -885,11 +918,19 @@
 			dependencies: ["52064B2D14B90E91"]
 			icon: "gtceu:oxygen_bucket"
 			id: "0F5F6A8DA546432D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "00942B137F801F72"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "00942B137F801F72"
+					type: "checkmark"
+				}
+				{
+					id: "1DEB9A905922E485"
+					item: "gtceu:oxygen_bucket"
+					type: "item"
+				}
+			]
 			title: "气态氧"
 			x: -2.5d
 			y: 4.5d
@@ -897,11 +938,19 @@
 		{
 			icon: "gtceu:air_bucket"
 			id: "52064B2D14B90E91"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2F2E382F42EE6C7A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2F2E382F42EE6C7A"
+					type: "checkmark"
+				}
+				{
+					id: "2F5FE5D77ABDAE7A"
+					item: "gtceu:air_bucket"
+					type: "item"
+				}
+			]
 			title: "空气"
 			x: -4.0d
 			y: 4.5d
@@ -909,11 +958,19 @@
 		{
 			icon: "gtceu:steam_bucket"
 			id: "7C368D5FF2333860"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "004A2158C0AE6226"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "004A2158C0AE6226"
+					type: "checkmark"
+				}
+				{
+					id: "60F96204DC970DF3"
+					item: "gtceu:steam_bucket"
+					type: "item"
+				}
+			]
 			title: "蒸汽"
 			x: -5.5d
 			y: 4.5d
@@ -922,11 +979,19 @@
 			dependencies: ["62F2086360DFBD78"]
 			icon: "gtceu:sulfuric_light_fuel_bucket"
 			id: "128FF8D3F9F0D6E7"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "093999AE2D1AAEA8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "093999AE2D1AAEA8"
+					type: "checkmark"
+				}
+				{
+					id: "255F9CC010180FC7"
+					item: "gtceu:sulfuric_light_fuel_bucket"
+					type: "item"
+				}
+			]
 			title: "含硫油"
 			x: -8.5d
 			y: 3.0d
@@ -934,11 +999,19 @@
 		{
 			icon: "gtceu:hydrogen_bucket"
 			id: "18D30FFF20E37DF7"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5EE7688BCAC5E542"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5EE7688BCAC5E542"
+					type: "checkmark"
+				}
+				{
+					id: "6C8053E0F57F05D0"
+					item: "gtceu:hydrogen_bucket"
+					type: "item"
+				}
+			]
 			title: "气态氢"
 			x: -7.0d
 			y: 4.5d
@@ -947,11 +1020,19 @@
 			dependencies: ["79878D7F7A9EE850"]
 			icon: "minecraft:diorite"
 			id: "4A25D55B62B2E1FE"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7B1E68FEA0C46E7C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7B1E68FEA0C46E7C"
+					type: "checkmark"
+				}
+				{
+					id: "1B44EBB92BD64DEE"
+					item: "minecraft:diorite"
+					type: "item"
+				}
+			]
 			title: "闪长岩"
 			x: -7.0d
 			y: 6.5d
@@ -959,11 +1040,19 @@
 		{
 			icon: "gtceu:mv_rock_crusher"
 			id: "79878D7F7A9EE850"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "724FA4C15189AD57"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "724FA4C15189AD57"
+					type: "checkmark"
+				}
+				{
+					id: "0FCB9ED4685522DD"
+					item: "gtceu:mv_rock_crusher"
+					type: "item"
+				}
+			]
 			title: "碎岩机"
 			x: -8.5d
 			y: 6.5d
@@ -972,11 +1061,19 @@
 			dependencies: ["4A25D55B62B2E1FE"]
 			icon: "gtceu:diorite_dust"
 			id: "70A2DD73BD72BC34"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5364B9586C24343A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5364B9586C24343A"
+					type: "checkmark"
+				}
+				{
+					id: "5CC88988F556D195"
+					item: "gtceu:diorite_dust"
+					type: "item"
+				}
+			]
 			title: "闪长岩粉"
 			x: -5.5d
 			y: 6.5d
@@ -985,11 +1082,19 @@
 			dependencies: ["70A2DD73BD72BC34"]
 			icon: "gtceu:clay_dust"
 			id: "1D54F67E1D37067E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "02F20D140A8F235F"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "02F20D140A8F235F"
+					type: "checkmark"
+				}
+				{
+					id: "7E2590E0366D076A"
+					item: "gtceu:clay_dust"
+					type: "item"
+				}
+			]
 			title: "黏土粉"
 			x: -4.0d
 			y: 6.5d
@@ -998,24 +1103,41 @@
 			dependencies: ["1D54F67E1D37067E"]
 			icon: "gtceu:aluminium_dust"
 			id: "73E1346C3EA7C4F8"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "1CDF57A7298BC377"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1CDF57A7298BC377"
+					type: "checkmark"
+				}
+				{
+					id: "78672437062D26D0"
+					item: "gtceu:aluminium_dust"
+					type: "item"
+				}
+			]
 			title: "铝粉"
 			x: -2.5d
 			y: 6.5d
 		}
 		{
+			dependencies: ["71E8DBC6961D1F76"]
+			description: ["从这里向右即为钻石矿石浸出液产线流程"]
 			icon: "gtceu:raw_diamond_block"
 			id: "4086670D8C26484C"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "358870CA3BEEAAF2"
+				table_id: 7726132512131049101L
+				type: "random"
+			}]
 			tasks: [{
-				id: "0BD488026F4C0A18"
-				type: "checkmark"
+				id: "3F4FE5FA77892F82"
+				item: "gtceu:raw_diamond_block"
+				type: "item"
 			}]
 			title: "粗钻石块"
 			x: -8.5d
@@ -1025,11 +1147,19 @@
 			dependencies: ["4086670D8C26484C"]
 			icon: "gtceu:raw_diamond"
 			id: "0785B41D6DFDA7D7"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "31AD823188737722"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "31AD823188737722"
+					type: "checkmark"
+				}
+				{
+					id: "143D14CF83A10D25"
+					item: "gtceu:raw_diamond"
+					type: "item"
+				}
+			]
 			title: "粗钻石"
 			x: -7.0d
 			y: 8.0d
@@ -1038,11 +1168,19 @@
 			dependencies: ["0785B41D6DFDA7D7"]
 			icon: "gtceu:crushed_diamond_ore"
 			id: "583F8CF50D9316A7"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "39C0907F44CFE861"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "39C0907F44CFE861"
+					type: "checkmark"
+				}
+				{
+					id: "334DB9B560A80F60"
+					item: "gtceu:crushed_diamond_ore"
+					type: "item"
+				}
+			]
 			title: "粉碎钻石矿石"
 			x: -5.5d
 			y: 8.0d
@@ -1051,13 +1189,21 @@
 			dependencies: ["442C99B84BDF6E65"]
 			icon: "gtceu:vanadium_magnetite_dust"
 			id: "1DAE231D72E16D42"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "2E8D3D6FCDA120D5"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2E8D3D6FCDA120D5"
+					type: "checkmark"
+				}
+				{
+					id: "6C87657B039A0D27"
+					item: "gtceu:vanadium_magnetite_dust"
+					type: "item"
+				}
+			]
 			title: "离心浸出液"
 			x: -2.5d
 			y: 8.0d
@@ -1066,11 +1212,19 @@
 			dependencies: ["583F8CF50D9316A7"]
 			icon: "gtceu:diamond_ore_leachate_bucket"
 			id: "442C99B84BDF6E65"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "47D5CC1CC4DBB118"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "47D5CC1CC4DBB118"
+					type: "checkmark"
+				}
+				{
+					id: "15C8AB8FEE5AE7F0"
+					item: "gtceu:diamond_ore_leachate_bucket"
+					type: "item"
+				}
+			]
 			title: "钻石矿石浸出液"
 			x: -4.0d
 			y: 8.0d
@@ -1078,11 +1232,19 @@
 		{
 			icon: "gtceu:ethylene_bucket"
 			id: "727C1D8F9A7FD26B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7D80764CF6B45ADA"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7D80764CF6B45ADA"
+					type: "checkmark"
+				}
+				{
+					id: "5B99A564336AEBDF"
+					item: "gtceu:ethylene_bucket"
+					type: "item"
+				}
+			]
 			title: "乙烯"
 			x: -8.5d
 			y: 11.0d
@@ -1091,11 +1253,19 @@
 			dependencies: ["727C1D8F9A7FD26B"]
 			icon: "gtceu:acetic_acid_bucket"
 			id: "4A25894EAD190D79"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "64CC4ED3386510B5"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "64CC4ED3386510B5"
+					type: "checkmark"
+				}
+				{
+					id: "38ED14DEA1F20B2D"
+					item: "gtceu:acetic_acid_bucket"
+					type: "item"
+				}
+			]
 			title: "乙酸"
 			x: -7.0d
 			y: 11.0d
@@ -1107,11 +1277,19 @@
 			]
 			icon: "gtceu:vinyl_acetate_bucket"
 			id: "5200FCC3B23B8F1E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "610654056835C4BA"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "610654056835C4BA"
+					type: "checkmark"
+				}
+				{
+					id: "4706D1151BE38E20"
+					item: "gtceu:vinyl_acetate_bucket"
+					type: "item"
+				}
+			]
 			title: "乙酸乙烯酯"
 			x: -8.5d
 			y: 9.5d
@@ -1120,11 +1298,19 @@
 			dependencies: ["5200FCC3B23B8F1E"]
 			icon: "gtceu:polyvinyl_acetate_bucket"
 			id: "687B742CC0CB4195"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3A6E4B90BD9C44C3"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3A6E4B90BD9C44C3"
+					type: "checkmark"
+				}
+				{
+					id: "2EACA7215103C760"
+					item: "gtceu:polyvinyl_acetate_bucket"
+					type: "item"
+				}
+			]
 			title: "聚乙酸乙烯酯"
 			x: -7.0d
 			y: 9.5d
@@ -1136,13 +1322,21 @@
 			]
 			icon: "gtceu:glue_bucket"
 			id: "3B3D54D4D6A5CD9B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "0019AF7117C4E3B6"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0019AF7117C4E3B6"
+					type: "checkmark"
+				}
+				{
+					id: "17A750D4890C8585"
+					item: "gtceu:glue_bucket"
+					type: "item"
+				}
+			]
 			title: "胶水"
 			x: -5.5d
 			y: 9.5d
@@ -1154,11 +1348,19 @@
 			]
 			icon: "gtceu:methyl_acetate_bucket"
 			id: "504C69AC2423C95D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "17DECBE8A2033F07"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "17DECBE8A2033F07"
+					type: "checkmark"
+				}
+				{
+					id: "4D821B2D93415F17"
+					item: "gtceu:methyl_acetate_bucket"
+					type: "item"
+				}
+			]
 			title: "乙酸甲酯"
 			x: -5.5d
 			y: 11.0d
@@ -1167,11 +1369,19 @@
 			dependencies: ["677104608D243592"]
 			icon: "gtceu:methanol_bucket"
 			id: "660CBB4F19869F4D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "77AD6BB2FFD246AC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "77AD6BB2FFD246AC"
+					type: "checkmark"
+				}
+				{
+					id: "7FE6934EF6AAC2FC"
+					item: "gtceu:methanol_bucket"
+					type: "item"
+				}
+			]
 			title: "甲醇"
 			x: -4.0d
 			y: 11.0d
@@ -1179,11 +1389,19 @@
 		{
 			icon: "gtceu:carbon_dust"
 			id: "677104608D243592"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "71546C91D148ECD0"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "71546C91D148ECD0"
+					type: "checkmark"
+				}
+				{
+					id: "04BFBB64B14B95AC"
+					item: "gtceu:carbon_dust"
+					type: "item"
+				}
+			]
 			title: "碳粉"
 			x: -2.5d
 			y: 11.0d
@@ -1192,11 +1410,19 @@
 			dependencies: ["776033E7A78A3217"]
 			icon: "gtceu:meteor_slurry_bucket"
 			id: "47E8376D63DF79C8"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5B3DEEDF2CCB59AC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5B3DEEDF2CCB59AC"
+					type: "checkmark"
+				}
+				{
+					id: "6CC356CDC2B2CCD9"
+					item: "gtceu:meteor_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "陨石浆液"
 			x: -7.0d
 			y: 12.5d
@@ -1205,11 +1431,19 @@
 			dependencies: ["47E8376D63DF79C8"]
 			icon: "gtceu:excited_meteor_slurry_bucket"
 			id: "47F9DC2AC609FFD4"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2AAFB1741EEF0834"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2AAFB1741EEF0834"
+					type: "checkmark"
+				}
+				{
+					id: "6D722B6990EA0808"
+					item: "gtceu:excited_meteor_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "激发态陨石浆液"
 			x: -5.5d
 			y: 12.5d
@@ -1218,11 +1452,19 @@
 			dependencies: ["47F9DC2AC609FFD4"]
 			icon: "gtceu:excited_space_fluid_bucket"
 			id: "43ECE8E72E4B95AB"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2F4B9C8586A94E61"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2F4B9C8586A94E61"
+					type: "checkmark"
+				}
+				{
+					id: "4E9D00F5EA5FA76F"
+					item: "gtceu:excited_space_fluid_bucket"
+					type: "item"
+				}
+			]
 			title: "激发太空流体"
 			x: -4.0d
 			y: 12.5d
@@ -1234,13 +1476,21 @@
 			]
 			icon: "gtceu:damascus_steel_dust"
 			id: "3081F41812EA7450"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "6713133B54A55A01"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6713133B54A55A01"
+					type: "checkmark"
+				}
+				{
+					id: "015532461E06F339"
+					item: "gtceu:damascus_steel_dust"
+					type: "item"
+				}
+			]
 			title: "大马士革钢粉"
 			x: -2.5d
 			y: 12.5d
@@ -1249,11 +1499,19 @@
 			dependencies: ["47F9DC2AC609FFD4"]
 			icon: "gtceu:deactivated_meteor_precipitate_dust"
 			id: "231A3C86207FBBD8"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3C855D95A894FDC5"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3C855D95A894FDC5"
+					type: "checkmark"
+				}
+				{
+					id: "74454A859BEC8DF0"
+					item: "gtceu:deactivated_meteor_precipitate_dust"
+					type: "item"
+				}
+			]
 			title: "失活陨石沉淀物"
 			x: -5.5d
 			y: 14.0d
@@ -1261,11 +1519,19 @@
 		{
 			icon: "gtceu:steel_dust"
 			id: "6CC170E9F7E67E5E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "72E31353888877B0"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "72E31353888877B0"
+					type: "checkmark"
+				}
+				{
+					id: "658CF2A57750A092"
+					item: "gtceu:steel_dust"
+					type: "item"
+				}
+			]
 			title: "钢粉"
 			x: -2.5d
 			y: 14.0d
@@ -1277,13 +1543,21 @@
 			]
 			icon: "industrialforegoing:pink_slime_bucket"
 			id: "4C8C14D330BE6064"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "7B9F64FF17B0E162"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7B9F64FF17B0E162"
+					type: "checkmark"
+				}
+				{
+					id: "1D6857FC9FE7FD72"
+					item: "industrialforegoing:pink_slime_bucket"
+					type: "item"
+				}
+			]
 			title: "粉色史莱姆液"
 			x: -5.5d
 			y: 16.0d
@@ -1292,11 +1566,19 @@
 			dependencies: ["69B86D75151544B7"]
 			icon: "minecraft:silverfish_spawn_egg"
 			id: "7A2213DD44CA3ED1"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0296F5A1215929A1"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0296F5A1215929A1"
+					type: "checkmark"
+				}
+				{
+					id: "2B9D241299EB39E2"
+					item: "minecraft:silverfish_spawn_egg"
+					type: "item"
+				}
+			]
 			title: "蠹虫"
 			x: -7.0d
 			y: 16.0d
@@ -1304,11 +1586,19 @@
 		{
 			icon: "industrialforegoing:mob_slaughter_factory"
 			id: "259AE3E1B61B8663"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "308A77017A1DC569"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "308A77017A1DC569"
+					type: "checkmark"
+				}
+				{
+					id: "57201F36FACAE9AD"
+					item: "industrialforegoing:mob_slaughter_factory"
+					type: "item"
+				}
+			]
 			title: "屠宰场"
 			x: -7.0d
 			y: 17.5d
@@ -1316,11 +1606,19 @@
 		{
 			icon: "create:mechanical_drill"
 			id: "69B86D75151544B7"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0995BD73AE27DE19"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0995BD73AE27DE19"
+					type: "checkmark"
+				}
+				{
+					id: "7036F794A81A510C"
+					item: "create:mechanical_drill"
+					type: "item"
+				}
+			]
 			title: "动力钻头"
 			x: -8.5d
 			y: 17.5d
@@ -1329,11 +1627,19 @@
 			description: ["从现在开始，默认你已经启动了定向虚空矿机，制作了石油化工产线"]
 			icon: "gtceu:salt_water_bucket"
 			id: "5067DA50A8780529"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "282ACC9D59BF342D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "282ACC9D59BF342D"
+					type: "checkmark"
+				}
+				{
+					id: "487EB9BE827BC3E9"
+					item: "gtceu:salt_water_bucket"
+					type: "item"
+				}
+			]
 			title: "盐水"
 			x: -7.0d
 			y: 22.0d
@@ -1342,11 +1648,19 @@
 			dependencies: ["5067DA50A8780529"]
 			icon: "gtceu:sodium_hydroxide_dust"
 			id: "04A1B45718A90675"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0A207C3D64801890"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0A207C3D64801890"
+					type: "checkmark"
+				}
+				{
+					id: "22F8EC3944E1F80E"
+					item: "gtceu:sodium_hydroxide_dust"
+					type: "item"
+				}
+			]
 			title: "氢氧化钠粉"
 			x: -8.5d
 			y: 22.0d
@@ -1355,11 +1669,19 @@
 			dependencies: ["04A1B45718A90675"]
 			icon: "gtceu:silica_gel_matrix_bucket"
 			id: "28B641351279F913"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7A083058E95229C1"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7A083058E95229C1"
+					type: "checkmark"
+				}
+				{
+					id: "5558B430496926C0"
+					item: "gtceu:silica_gel_matrix_bucket"
+					type: "item"
+				}
+			]
 			title: "硅胶基质"
 			x: -8.5d
 			y: 20.5d
@@ -1368,11 +1690,19 @@
 			dependencies: ["28B641351279F913"]
 			icon: "gtceu:silica_gel_powder_dust"
 			id: "716325C6DECFF455"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5BAA4AA0C3AD013C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5BAA4AA0C3AD013C"
+					type: "checkmark"
+				}
+				{
+					id: "1BFB98EAB9B3CB95"
+					item: "gtceu:silica_gel_powder_dust"
+					type: "item"
+				}
+			]
 			title: "硅胶粉"
 			x: -8.5d
 			y: 19.0d
@@ -1381,11 +1711,19 @@
 			dependencies: ["716325C6DECFF455"]
 			icon: "gtceu:silica_alumina_gel_powder_dust"
 			id: "47A39D1E33D3FFE9"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4309B3453C8C1EA7"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4309B3453C8C1EA7"
+					type: "checkmark"
+				}
+				{
+					id: "6DD2D9B5A549F22E"
+					item: "gtceu:silica_alumina_gel_powder_dust"
+					type: "item"
+				}
+			]
 			title: "硅铝凝胶粉"
 			x: -7.0d
 			y: 19.0d
@@ -1394,11 +1732,19 @@
 			dependencies: ["47A39D1E33D3FFE9"]
 			icon: "gtceu:sieved_zeolite_powder_dust"
 			id: "12D1BDEA4FC20E89"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7D9D45EDD1FE5C7B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7D9D45EDD1FE5C7B"
+					type: "checkmark"
+				}
+				{
+					id: "5B8A11795C408241"
+					item: "gtceu:sieved_zeolite_powder_dust"
+					type: "item"
+				}
+			]
 			title: "过筛沸石颗粒粉"
 			x: -5.5d
 			y: 19.0d
@@ -1406,11 +1752,19 @@
 		{
 			icon: "gtceu:chloroacetic_acid_dust"
 			id: "3B0A081D7E9910DC"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "20EBAB896F8D4325"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "20EBAB896F8D4325"
+					type: "checkmark"
+				}
+				{
+					id: "1D4FB8C875B594D5"
+					item: "gtceu:chloroacetic_acid_dust"
+					type: "item"
+				}
+			]
 			title: "氯乙酸粉"
 			x: -4.0d
 			y: 20.5d
@@ -1419,11 +1773,19 @@
 			dependencies: ["3CAD902AF47FF463"]
 			icon: "gtceu:cobalt_acetate_dust"
 			id: "3048DA487DE47062"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "670A4044DEE06140"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "670A4044DEE06140"
+					type: "checkmark"
+				}
+				{
+					id: "0925CF67CC18752E"
+					item: "gtceu:cobalt_acetate_dust"
+					type: "item"
+				}
+			]
 			title: "醋酸钴粉"
 			x: 0.5d
 			y: 20.5d
@@ -1435,11 +1797,19 @@
 			]
 			icon: "gtceu:ethyl_chloroacetate_bucket"
 			id: "3C891A45BF082C75"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "748A8B0137942CA7"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "748A8B0137942CA7"
+					type: "checkmark"
+				}
+				{
+					id: "5E614FF47109E5E9"
+					item: "gtceu:ethyl_chloroacetate_bucket"
+					type: "item"
+				}
+			]
 			title: "氯乙酸乙酯"
 			x: -2.5d
 			y: 19.0d
@@ -1448,11 +1818,19 @@
 			dependencies: ["12D1BDEA4FC20E89"]
 			icon: "gtceu:absolute_ethanol_bucket"
 			id: "63649BD68EB1CD5E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6C843B02FE58A594"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6C843B02FE58A594"
+					type: "checkmark"
+				}
+				{
+					id: "2FC2B7FB49944F22"
+					item: "gtceu:absolute_ethanol_bucket"
+					type: "item"
+				}
+			]
 			title: "绝对乙醇"
 			x: -4.0d
 			y: 19.0d
@@ -1461,11 +1839,19 @@
 			dependencies: ["11275913434E37BB"]
 			icon: "gtceu:refined_crude_pyridine_bucket"
 			id: "70CE9AD87692BFDF"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0CECC97386841220"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0CECC97386841220"
+					type: "checkmark"
+				}
+				{
+					id: "5511FF25279DD112"
+					item: "gtceu:refined_crude_pyridine_bucket"
+					type: "item"
+				}
+			]
 			title: "精制粗轻吡啶"
 			x: 6.5d
 			y: 22.0d
@@ -1474,11 +1860,19 @@
 			dependencies: ["0DC5F588A25A7AC1"]
 			icon: "gtceu:ethyl_cyanoacetate_bucket"
 			id: "56E8713C7DAF02F9"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "78ADEA757A972A95"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "78ADEA757A972A95"
+					type: "checkmark"
+				}
+				{
+					id: "11E4FC74BE4CD37E"
+					item: "gtceu:ethyl_cyanoacetate_bucket"
+					type: "item"
+				}
+			]
 			title: "氰乙酸乙酯"
 			x: 3.5d
 			y: 19.0d
@@ -1491,11 +1885,19 @@
 			]
 			icon: "gtceu:diethyl_malonate_bucket"
 			id: "5D630AEC3A95B585"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0B490EA6EB154558"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0B490EA6EB154558"
+					type: "checkmark"
+				}
+				{
+					id: "7A8E4E961C99E956"
+					item: "gtceu:diethyl_malonate_bucket"
+					type: "item"
+				}
+			]
 			title: "丙二酸二乙酯"
 			x: 0.5d
 			y: 19.0d
@@ -1503,11 +1905,19 @@
 		{
 			icon: "gtceu:cobalt_chloride_dust"
 			id: "645E943EF835797E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4777337AC32FD551"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4777337AC32FD551"
+					type: "checkmark"
+				}
+				{
+					id: "1645A1DEB3756E5C"
+					item: "gtceu:cobalt_chloride_dust"
+					type: "item"
+				}
+			]
 			title: "氯化钴粉"
 			x: 2.0d
 			y: 20.5d
@@ -1516,11 +1926,19 @@
 			dependencies: ["3C891A45BF082C75"]
 			icon: "gtceu:polyethyl_acetate_mixture_bucket"
 			id: "7DA042B3F4A336BE"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2CD749485EC38595"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2CD749485EC38595"
+					type: "checkmark"
+				}
+				{
+					id: "6C2280A28AF91387"
+					item: "gtceu:polyethyl_acetate_mixture_bucket"
+					type: "item"
+				}
+			]
 			title: "聚乙酸乙酯混合液"
 			x: -1.0d
 			y: 19.0d
@@ -1529,11 +1947,19 @@
 			dependencies: ["02FD46FDD8A4E2B5"]
 			icon: "gtceu:cobalt_carbonate_dust"
 			id: "3CAD902AF47FF463"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7DD05E5AA42BB7BC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7DD05E5AA42BB7BC"
+					type: "checkmark"
+				}
+				{
+					id: "31A7D708DF57D9D2"
+					item: "gtceu:cobalt_carbonate_dust"
+					type: "item"
+				}
+			]
 			title: "碳酸钴粉"
 			x: -1.0d
 			y: 20.5d
@@ -1541,11 +1967,19 @@
 		{
 			icon: "gtceu:cobalt_nitrate_solution_bucket"
 			id: "02FD46FDD8A4E2B5"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1266F39351EF39E4"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1266F39351EF39E4"
+					type: "checkmark"
+				}
+				{
+					id: "2215A3BD781BA06D"
+					item: "gtceu:cobalt_nitrate_solution_bucket"
+					type: "item"
+				}
+			]
 			title: "硝酸钴溶液"
 			x: -2.5d
 			y: 20.5d
@@ -1554,11 +1988,19 @@
 			dependencies: ["5D630AEC3A95B585"]
 			icon: "gtceu:monoethyl_malonamide_dust"
 			id: "0DC5F588A25A7AC1"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "50CF4043141A7E1E"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "50CF4043141A7E1E"
+					type: "checkmark"
+				}
+				{
+					id: "67659D8C508B98D0"
+					item: "gtceu:monoethyl_malonamide_dust"
+					type: "item"
+				}
+			]
 			title: "丙二酸单乙酯酰胺粉"
 			x: 2.0d
 			y: 19.0d
@@ -1566,11 +2008,19 @@
 		{
 			icon: "gtceu:formaldehyde_bucket"
 			id: "0C8C3AC1245014DC"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6FDC1496AC3BCCA8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6FDC1496AC3BCCA8"
+					type: "checkmark"
+				}
+				{
+					id: "3414ED57251A42B4"
+					item: "gtceu:formaldehyde_bucket"
+					type: "item"
+				}
+			]
 			title: "甲醛"
 			x: 6.5d
 			y: 20.5d
@@ -1579,11 +2029,19 @@
 			dependencies: ["676D097463F3EA07"]
 			icon: "gtceu:azeotropic_crude_pyridine_bucket"
 			id: "11275913434E37BB"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "38D8E01D02FC6BE7"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "38D8E01D02FC6BE7"
+					type: "checkmark"
+				}
+				{
+					id: "6B51A8155FF617D5"
+					item: "gtceu:azeotropic_crude_pyridine_bucket"
+					type: "item"
+				}
+			]
 			title: "共沸粗轻吡啶"
 			x: 5.0d
 			y: 22.0d
@@ -1597,15 +2055,24 @@
 				"626E5EFE1ED962C4"
 				"3E5D8DC75E859600"
 			]
+			description: ["本产线中的乙酸酐、苯、氯化钴、醋酸钴与吡啶均为催化剂（不消耗），过筛沸石颗粒可脱水循环使用；最终合成需在HV电压与超净间内进行"]
 			icon: "gtceu:ethyl_cyanoacrylate_bucket"
 			id: "39F61278A5DF6C8A"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "26BC7EB5F17BE057"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "26BC7EB5F17BE057"
+					type: "checkmark"
+				}
+				{
+					id: "7F2B6DEA07BFA68F"
+					item: "gtceu:ethyl_cyanoacrylate_bucket"
+					type: "item"
+				}
+			]
 			title: "α-氰基丙烯酸乙酯"
 			x: 5.0d
 			y: 19.0d
@@ -1614,11 +2081,19 @@
 			dependencies: ["70CE9AD87692BFDF"]
 			icon: "gtceu:pyridine_bucket"
 			id: "0905BB4EF2A5B82A"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2FEE41CC13110F7E"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2FEE41CC13110F7E"
+					type: "checkmark"
+				}
+				{
+					id: "25C230AE56C091F3"
+					item: "gtceu:pyridine_bucket"
+					type: "item"
+				}
+			]
 			title: "吡啶"
 			x: 5.0d
 			y: 20.5d
@@ -1626,11 +2101,19 @@
 		{
 			icon: "gtceu:sulfur_dioxide_bucket"
 			id: "09309FCD76A1985C"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6E784E70360A1740"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6E784E70360A1740"
+					type: "checkmark"
+				}
+				{
+					id: "409F2A3B8C56DFEF"
+					item: "gtceu:sulfur_dioxide_bucket"
+					type: "item"
+				}
+			]
 			title: "二氧化硫"
 			x: 5.0d
 			y: 17.5d
@@ -1638,11 +2121,19 @@
 		{
 			icon: "gtceu:sulfur_dioxide_bucket"
 			id: "3E5D8DC75E859600"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "49307384ECAD531F"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "49307384ECAD531F"
+					type: "checkmark"
+				}
+				{
+					id: "5265F52F9212B2DF"
+					item: "gtceu:sulfur_dioxide_bucket"
+					type: "item"
+				}
+			]
 			title: "二氧化硫"
 			x: 6.5d
 			y: 17.5d
@@ -1650,11 +2141,19 @@
 		{
 			icon: "gtceu:acetonitrile_bucket"
 			id: "626E5EFE1ED962C4"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1E5ACF88F72058BB"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1E5ACF88F72058BB"
+					type: "checkmark"
+				}
+				{
+					id: "679DCB6BCE27D5B3"
+					item: "gtceu:acetonitrile_bucket"
+					type: "item"
+				}
+			]
 			title: "乙腈"
 			x: 3.5d
 			y: 17.5d
@@ -1663,11 +2162,19 @@
 			dependencies: ["30B86066F707CE21"]
 			icon: "gtceu:benzene_crude_pyridine_bucket"
 			id: "676D097463F3EA07"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "226D1A4C921D44DC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "226D1A4C921D44DC"
+					type: "checkmark"
+				}
+				{
+					id: "29B2B6942E30CD55"
+					item: "gtceu:benzene_crude_pyridine_bucket"
+					type: "item"
+				}
+			]
 			title: "含苯粗轻吡啶"
 			x: 3.5d
 			y: 22.0d
@@ -1679,11 +2186,20 @@
 			]
 			icon: "gtceu:crude_light_pyridine_bucket"
 			id: "30B86066F707CE21"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4C4CB18E355BB2C1"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4C4CB18E355BB2C1"
+					type: "checkmark"
+				}
+				{
+					id: "45DF59C1A5D755BC"
+					item: "gtceu:crude_light_pyridine_bucket"
+					type: "item"
+				}
+			]
+			title: "粗轻吡啶"
 			x: 2.0d
 			y: 22.0d
 		}
@@ -1691,11 +2207,19 @@
 			dependencies: ["6557F966BE4DD719"]
 			icon: "gtceu:light_oil_fraction_bucket"
 			id: "23312D39ED3875A6"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "378C115E2B0EDCDF"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "378C115E2B0EDCDF"
+					type: "checkmark"
+				}
+				{
+					id: "3BDA7BC26B317A29"
+					item: "gtceu:light_oil_fraction_bucket"
+					type: "item"
+				}
+			]
 			title: "轻油馏分"
 			x: 0.5d
 			y: 22.0d
@@ -1703,11 +2227,19 @@
 		{
 			icon: "gtceu:ammonia_solution_bucket"
 			id: "3135CFFE827559C2"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7F59E293E668728C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7F59E293E668728C"
+					type: "checkmark"
+				}
+				{
+					id: "395EF319E91B3153"
+					item: "gtceu:ammonia_solution_bucket"
+					type: "item"
+				}
+			]
 			title: "氨水"
 			x: 3.5d
 			y: 20.5d
@@ -1715,11 +2247,19 @@
 		{
 			icon: "gtceu:coal_tar_bucket"
 			id: "6557F966BE4DD719"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1ECDA7BD05AA8A64"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1ECDA7BD05AA8A64"
+					type: "checkmark"
+				}
+				{
+					id: "727CC9EB54A0646E"
+					item: "gtceu:coal_tar_bucket"
+					type: "item"
+				}
+			]
 			title: "煤焦油"
 			x: -1.0d
 			y: 22.0d
@@ -1728,11 +2268,19 @@
 			dependencies: ["0FB10F9F9C1EF093"]
 			icon: "gtceu:titanium_tetrachloride_bucket"
 			id: "09213981A5634B91"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5FF03F5EC9E631CE"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5FF03F5EC9E631CE"
+					type: "checkmark"
+				}
+				{
+					id: "5553DD7F217BFEF7"
+					item: "gtceu:titanium_tetrachloride_bucket"
+					type: "item"
+				}
+			]
 			title: "四氯化钛"
 			x: -5.5d
 			y: 23.5d
@@ -1741,11 +2289,19 @@
 			dependencies: ["09213981A5634B91"]
 			icon: "gtceu:hot_titanium_ingot"
 			id: "6EF4D7F9C12B9710"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "70652968C1BDE40A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "70652968C1BDE40A"
+					type: "checkmark"
+				}
+				{
+					id: "771016D2773A8FDF"
+					item: "gtceu:hot_titanium_ingot"
+					type: "item"
+				}
+			]
 			title: "热钛锭"
 			x: -4.0d
 			y: 23.5d
@@ -1754,11 +2310,19 @@
 			dependencies: ["09213981A5634B91"]
 			icon: "gtceu:magnesium_chloride_dust"
 			id: "628762DBC129DE5E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1C751531CBD00B49"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1C751531CBD00B49"
+					type: "checkmark"
+				}
+				{
+					id: "4962EC280439374A"
+					item: "gtceu:magnesium_chloride_dust"
+					type: "item"
+				}
+			]
 			title: "氯化镁粉"
 			x: -4.0d
 			y: 25.0d
@@ -1767,11 +2331,19 @@
 			dependencies: ["628762DBC129DE5E"]
 			icon: "mekanism:salt"
 			id: "1B6CF766AB284EE3"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7E2ECFC83464FB6E"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7E2ECFC83464FB6E"
+					type: "checkmark"
+				}
+				{
+					id: "38806FC1B0CC238C"
+					item: "mekanism:salt"
+					type: "item"
+				}
+			]
 			title: "盐"
 			x: -2.5d
 			y: 25.0d
@@ -1780,11 +2352,19 @@
 			dependencies: ["1B6CF766AB284EE3"]
 			icon: "gtceu:chlorine_bucket"
 			id: "6B83546B9CAD76AC"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "39792723423EB19E"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "39792723423EB19E"
+					type: "checkmark"
+				}
+				{
+					id: "0D0285B936664F98"
+					item: "gtceu:chlorine_bucket"
+					type: "item"
+				}
+			]
 			title: "气态氯"
 			x: -1.0d
 			y: 25.0d
@@ -1793,13 +2373,21 @@
 			dependencies: ["6EF4D7F9C12B9710"]
 			icon: "gtceu:titanium_ingot"
 			id: "236665C116A13B9D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "52F87117F7349618"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "52F87117F7349618"
+					type: "checkmark"
+				}
+				{
+					id: "5CDFE20A759B8D83"
+					item: "gtceu:titanium_ingot"
+					type: "item"
+				}
+			]
 			title: "钛锭"
 			x: -2.5d
 			y: 23.5d
@@ -1807,11 +2395,19 @@
 		{
 			icon: "gtceu:scheelite_dust"
 			id: "107A95883CE133F6"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "33354C0B3730ABC7"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "33354C0B3730ABC7"
+					type: "checkmark"
+				}
+				{
+					id: "3109AEFD82654CEA"
+					item: "gtceu:scheelite_dust"
+					type: "item"
+				}
+			]
 			title: "白钨矿粉"
 			x: -8.5d
 			y: 27.0d
@@ -1821,11 +2417,19 @@
 			dependency_requirement: "one_completed"
 			icon: "gtceu:tungstic_acid_dust"
 			id: "5440CC9BD1E4EEC9"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "69D8E1C7E1DF66BA"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "69D8E1C7E1DF66BA"
+					type: "checkmark"
+				}
+				{
+					id: "016C6ABB924C4E24"
+					item: "gtceu:tungstic_acid_dust"
+					type: "item"
+				}
+			]
 			title: "钨酸粉"
 			x: -7.0d
 			y: 27.0d
@@ -1834,11 +2438,19 @@
 			dependencies: ["5440CC9BD1E4EEC9"]
 			icon: "gtceu:tungsten_trioxide_dust"
 			id: "782DEAE8676D94C0"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "32F985B345A5A2BD"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "32F985B345A5A2BD"
+					type: "checkmark"
+				}
+				{
+					id: "36BB8AFC5DB91DD9"
+					item: "gtceu:tungsten_trioxide_dust"
+					type: "item"
+				}
+			]
 			title: "三氧化钨粉"
 			x: -5.5d
 			y: 27.0d
@@ -1847,13 +2459,21 @@
 			dependencies: ["782DEAE8676D94C0"]
 			icon: "gtceu:tungsten_dust"
 			id: "4D809BDBCEA9D1F7"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "563B53D4DEA9632A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "563B53D4DEA9632A"
+					type: "checkmark"
+				}
+				{
+					id: "6446F0A5E7092EF6"
+					item: "gtceu:tungsten_dust"
+					type: "item"
+				}
+			]
 			title: "钨粉"
 			x: -4.0d
 			y: 27.0d
@@ -1861,11 +2481,19 @@
 		{
 			icon: "gtceu:uraninite_dust"
 			id: "52BB171797FDBA82"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3500BB27FA9EA254"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3500BB27FA9EA254"
+					type: "checkmark"
+				}
+				{
+					id: "6B46AD55A2480465"
+					item: "gtceu:uraninite_dust"
+					type: "item"
+				}
+			]
 			title: "晶质铀矿粉"
 			x: -8.5d
 			y: 28.5d
@@ -1877,11 +2505,19 @@
 			]
 			icon: "gtceu:uranium_hexafluoride_bucket"
 			id: "2F9700A531FC3360"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "452FA45678D27256"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "452FA45678D27256"
+					type: "checkmark"
+				}
+				{
+					id: "2ED0D1B0613C2044"
+					item: "gtceu:uranium_hexafluoride_bucket"
+					type: "item"
+				}
+			]
 			title: "六氟化铀"
 			x: -7.0d
 			y: 29.5d
@@ -1889,11 +2525,19 @@
 		{
 			icon: "gtceu:fluorine_bucket"
 			id: "653DB1B78A5EAE2C"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "704132AD13B6568C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "704132AD13B6568C"
+					type: "checkmark"
+				}
+				{
+					id: "7163ADB22920009A"
+					item: "gtceu:fluorine_bucket"
+					type: "item"
+				}
+			]
 			title: "气态氟"
 			x: -8.5d
 			y: 30.5d
@@ -1902,11 +2546,19 @@
 			dependencies: ["2F9700A531FC3360"]
 			icon: "gtceu:enriched_uranium_hexafluoride_bucket"
 			id: "1E51295BDFAA4550"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "787909B4D31A93F1"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "787909B4D31A93F1"
+					type: "checkmark"
+				}
+				{
+					id: "1D795E1055E0E2C9"
+					item: "gtceu:enriched_uranium_hexafluoride_bucket"
+					type: "item"
+				}
+			]
 			title: "富集六氟化铀"
 			x: -4.0d
 			y: 30.5d
@@ -1915,11 +2567,19 @@
 			dependencies: ["2F9700A531FC3360"]
 			icon: "gtceu:depleted_uranium_hexafluoride_bucket"
 			id: "071B2D8ABF0EB4D3"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1C56469F5443BE85"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1C56469F5443BE85"
+					type: "checkmark"
+				}
+				{
+					id: "00765B4D41A8D7CD"
+					item: "gtceu:depleted_uranium_hexafluoride_bucket"
+					type: "item"
+				}
+			]
 			title: "枯竭六氟化铀"
 			x: -5.5d
 			y: 30.5d
@@ -1928,13 +2588,21 @@
 			dependencies: ["071B2D8ABF0EB4D3"]
 			icon: "gtceu:uranium_dust"
 			id: "057E1CA18C4CAEDA"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "0EA5328EBEA7AB9C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0EA5328EBEA7AB9C"
+					type: "checkmark"
+				}
+				{
+					id: "34CBB8D8DB4A5F0C"
+					item: "gtceu:uranium_dust"
+					type: "item"
+				}
+			]
 			title: "铀粉"
 			x: -4.5d
 			y: 29.0d
@@ -1943,13 +2611,21 @@
 			dependencies: ["1E51295BDFAA4550"]
 			icon: "gtceu:uranium_235_dust"
 			id: "5D363F3E30605A2D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "23E4A1370E240005"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "23E4A1370E240005"
+					type: "checkmark"
+				}
+				{
+					id: "70E5F23C9ED18BE8"
+					item: "gtceu:uranium_235_dust"
+					type: "item"
+				}
+			]
 			title: "铀-235粉"
 			x: -3.0d
 			y: 29.0d
@@ -1957,11 +2633,19 @@
 		{
 			icon: "gtceu:crushed_bauxite_ore"
 			id: "687FEEEEDAC0AD43"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "73F31EE808B58103"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "73F31EE808B58103"
+					type: "checkmark"
+				}
+				{
+					id: "55BF9C64E30A3C03"
+					item: "gtceu:crushed_bauxite_ore"
+					type: "item"
+				}
+			]
 			title: "粉碎铝土矿矿石"
 			x: -8.5d
 			y: 32.0d
@@ -1970,11 +2654,19 @@
 			dependencies: ["687FEEEEDAC0AD43"]
 			icon: "gtceu:bauxite_slurry_bucket"
 			id: "77490D51C2F4FBCE"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "59E4B96F32E67FC8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "59E4B96F32E67FC8"
+					type: "checkmark"
+				}
+				{
+					id: "6508E99FDC5027AC"
+					item: "gtceu:bauxite_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "铝土浆液"
 			x: -7.0d
 			y: 32.0d
@@ -1983,11 +2675,19 @@
 			dependencies: ["77490D51C2F4FBCE"]
 			icon: "gtceu:cracked_bauxite_slurry_bucket"
 			id: "0E1DB279B948BB3D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "35DC5DFE70CE13FA"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "35DC5DFE70CE13FA"
+					type: "checkmark"
+				}
+				{
+					id: "1235B731F5C420B5"
+					item: "gtceu:cracked_bauxite_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "裂化铝土浆液"
 			x: -5.5d
 			y: 32.0d
@@ -1996,11 +2696,19 @@
 			dependencies: ["0E1DB279B948BB3D"]
 			icon: "gtceu:bauxite_slag_dust"
 			id: "1EEB38C996ECC68A"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1495E836956BAFF0"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1495E836956BAFF0"
+					type: "checkmark"
+				}
+				{
+					id: "5D05355CFFEB425A"
+					item: "gtceu:bauxite_slag_dust"
+					type: "item"
+				}
+			]
 			title: "铝土矿渣粉"
 			x: -4.0d
 			y: 32.0d
@@ -2009,13 +2717,21 @@
 			dependencies: ["1EEB38C996ECC68A"]
 			icon: "gtceu:neodymium_dust"
 			id: "6942D8C0CC96E07B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "4F852F8E4DAFD668"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4F852F8E4DAFD668"
+					type: "checkmark"
+				}
+				{
+					id: "5DA98644A28D469A"
+					item: "gtceu:neodymium_dust"
+					type: "item"
+				}
+			]
 			title: "钕粉"
 			x: -2.5d
 			y: 32.0d
@@ -2023,11 +2739,19 @@
 		{
 			icon: "gtceu:purified_galena_ore"
 			id: "54B338E51EC2BD51"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6C77B88CC23AA91F"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6C77B88CC23AA91F"
+					type: "checkmark"
+				}
+				{
+					id: "7B31111D2E2EA780"
+					item: "gtceu:purified_galena_ore"
+					type: "item"
+				}
+			]
 			title: "纯净方铅矿矿石"
 			x: -8.5d
 			y: 33.5d
@@ -2035,11 +2759,19 @@
 		{
 			icon: "gtceu:purified_sphalerite_ore"
 			id: "0D214D0B19DA3D05"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "48E5B7433E2D0E0F"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "48E5B7433E2D0E0F"
+					type: "checkmark"
+				}
+				{
+					id: "6819DDAFEC658C19"
+					item: "gtceu:purified_sphalerite_ore"
+					type: "item"
+				}
+			]
 			title: "纯净闪锌矿矿石"
 			x: -8.5d
 			y: 35.5d
@@ -2051,11 +2783,19 @@
 			]
 			icon: "gtceu:indium_concentrate_bucket"
 			id: "68173D60EBEC77FC"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "61F04BB27F5EFCF4"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "61F04BB27F5EFCF4"
+					type: "checkmark"
+				}
+				{
+					id: "19C85E80FBF65314"
+					item: "gtceu:indium_concentrate_bucket"
+					type: "item"
+				}
+			]
 			title: "铟富集溶液"
 			x: -7.0d
 			y: 34.5d
@@ -2064,13 +2804,21 @@
 			dependencies: ["68173D60EBEC77FC"]
 			icon: "gtceu:indium_dust"
 			id: "2FA80568C1DC7C65"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "285D73D36CEFC108"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "285D73D36CEFC108"
+					type: "checkmark"
+				}
+				{
+					id: "2B1C337AFF10AD39"
+					item: "gtceu:indium_dust"
+					type: "item"
+				}
+			]
 			title: "铟粉"
 			x: -5.5d
 			y: 34.5d
@@ -2078,11 +2826,19 @@
 		{
 			icon: "gtceu:purified_pentlandite_ore"
 			id: "51E1DD268BB3F752"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4C03E12612A4E74A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4C03E12612A4E74A"
+					type: "checkmark"
+				}
+				{
+					id: "7DB433F8052C4B56"
+					item: "gtceu:purified_pentlandite_ore"
+					type: "item"
+				}
+			]
 			title: "纯净镍黄铁矿矿石"
 			x: -8.5d
 			y: 41.5d
@@ -2090,11 +2846,19 @@
 		{
 			icon: "gtceu:purified_chalcopyrite_ore"
 			id: "71D7F50723194F6E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1D2ACDD68A7244F7"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1D2ACDD68A7244F7"
+					type: "checkmark"
+				}
+				{
+					id: "26E955201FA19739"
+					item: "gtceu:purified_chalcopyrite_ore"
+					type: "item"
+				}
+			]
 			title: "纯净黄铜矿矿石"
 			x: -8.5d
 			y: 43.5d
@@ -2105,13 +2869,22 @@
 				"71D7F50723194F6E"
 			]
 			dependency_requirement: "one_completed"
+			description: ["铂系产线包含铂、钯、铑、钌、铱、锇六条支路，部分中间产物（如铂金属粉）与酸/氯气副产物需要闭环回流，建议预留回流缓冲以免堵死"]
 			icon: "gtceu:platinum_group_sludge_dust"
 			id: "5E78270102FA449D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "03CEDB893B0876A7"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "03CEDB893B0876A7"
+					type: "checkmark"
+				}
+				{
+					id: "16A3D8EF7BF7434A"
+					item: "gtceu:platinum_group_sludge_dust"
+					type: "item"
+				}
+			]
 			title: "铂系矿泥"
 			x: -7.0d
 			y: 42.5d
@@ -2120,11 +2893,19 @@
 			dependencies: ["5E78270102FA449D"]
 			icon: "gtceu:palladium_metal_dust"
 			id: "1F62773375DCBA4D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "74A89ADD17758945"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "74A89ADD17758945"
+					type: "checkmark"
+				}
+				{
+					id: "33B83A74066C5781"
+					item: "gtceu:palladium_metal_dust"
+					type: "item"
+				}
+			]
 			title: "钯金属粉"
 			x: -5.5d
 			y: 47.0d
@@ -2133,11 +2914,19 @@
 			dependencies: ["5E78270102FA449D"]
 			icon: "gtceu:platinum_metal_dust"
 			id: "0F71882498B195EB"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1C3B0AF2AF8C9A83"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1C3B0AF2AF8C9A83"
+					type: "checkmark"
+				}
+				{
+					id: "6AD1AB5D7A9C7BD5"
+					item: "gtceu:platinum_metal_dust"
+					type: "item"
+				}
+			]
 			title: "铂金属粉"
 			x: -5.5d
 			y: 43.5d
@@ -2146,11 +2935,19 @@
 			dependencies: ["0F71882498B195EB"]
 			icon: "gtceu:platinum_slag_dust"
 			id: "41F7E1DB342F1F91"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7030C3B2BF3B7924"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7030C3B2BF3B7924"
+					type: "checkmark"
+				}
+				{
+					id: "793F6471C752A32E"
+					item: "gtceu:platinum_slag_dust"
+					type: "item"
+				}
+			]
 			title: "铂渣粉"
 			x: -4.0d
 			y: 40.5d
@@ -2159,11 +2956,19 @@
 			dependencies: ["097F3D0085B2C62A"]
 			icon: "gtceu:sodium_rutheniate_dust"
 			id: "14FA2C96E0C790A1"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "198F63748A4A6D66"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "198F63748A4A6D66"
+					type: "checkmark"
+				}
+				{
+					id: "214600CD6C28FD94"
+					item: "gtceu:sodium_rutheniate_dust"
+					type: "item"
+				}
+			]
 			title: "钌酸钠粉"
 			x: -1.0d
 			y: 40.0d
@@ -2172,11 +2977,19 @@
 			dependencies: ["7B0BEE6736B13ECD"]
 			icon: "gtceu:rhodium_salt_bucket"
 			id: "64D4606132450B0F"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "636CABA49AA424C0"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "636CABA49AA424C0"
+					type: "checkmark"
+				}
+				{
+					id: "7A8F3AD8F8837071"
+					item: "gtceu:rhodium_salt_bucket"
+					type: "item"
+				}
+			]
 			title: "液态铑盐"
 			x: 3.5d
 			y: 41.5d
@@ -2185,11 +2998,19 @@
 			dependencies: ["1C3D97C0A2D2E620"]
 			icon: "gtceu:rhodium_filter_cake_dust"
 			id: "1D37C51472D8955A"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "66ED5346D91F63A9"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "66ED5346D91F63A9"
+					type: "checkmark"
+				}
+				{
+					id: "08EA38D56B5315C7"
+					item: "gtceu:rhodium_filter_cake_dust"
+					type: "item"
+				}
+			]
 			title: "铑滤饼粉"
 			x: 6.5d
 			y: 41.5d
@@ -2198,11 +3019,19 @@
 			dependencies: ["14FA2C96E0C790A1"]
 			icon: "gtceu:ruthenium_tetroxide_bucket"
 			id: "69C54B04E1F1B29C"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "14F4C10601AF92BA"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "14F4C10601AF92BA"
+					type: "checkmark"
+				}
+				{
+					id: "26FDB3CC0785E1F1"
+					item: "gtceu:ruthenium_tetroxide_bucket"
+					type: "item"
+				}
+			]
 			title: "液态四氧化钌"
 			x: 0.5d
 			y: 40.0d
@@ -2211,13 +3040,21 @@
 			dependencies: ["401CA9062FBA86F6"]
 			icon: "gtceu:ruthenium_dust"
 			id: "58A2947879B9DA77"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "32EE00C6E1B1FF95"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "32EE00C6E1B1FF95"
+					type: "checkmark"
+				}
+				{
+					id: "6BBB766CB0C5A775"
+					item: "gtceu:ruthenium_dust"
+					type: "item"
+				}
+			]
 			title: "钌粉"
 			x: 6.5d
 			y: 40.0d
@@ -2226,11 +3063,19 @@
 			dependencies: ["4BFA46CE22CB5C2F"]
 			icon: "gtceu:acidic_osmium_solution_bucket"
 			id: "00463A43A3ED58C6"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "41A7BEA62DA518B8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "41A7BEA62DA518B8"
+					type: "checkmark"
+				}
+				{
+					id: "3A55E7779DD0A1F8"
+					item: "gtceu:acidic_osmium_solution_bucket"
+					type: "item"
+				}
+			]
 			title: "酸性锇溶液"
 			x: -5.5d
 			y: 36.5d
@@ -2239,11 +3084,19 @@
 			dependencies: ["1585D33C62A83257"]
 			icon: "gtceu:iridium_dioxide_dust"
 			id: "46C424CC1328CACC"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "65FCE9FFE9A2F263"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "65FCE9FFE9A2F263"
+					type: "checkmark"
+				}
+				{
+					id: "4CB8462B58834988"
+					item: "gtceu:iridium_dioxide_dust"
+					type: "item"
+				}
+			]
 			title: "二氧化铱粉"
 			x: -2.5d
 			y: 38.0d
@@ -2252,13 +3105,21 @@
 			dependencies: ["7E5FE57B1D140F1E"]
 			icon: "gtceu:platinum_dust"
 			id: "0D6557013BD4F88D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "1B90F86212E7768C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1B90F86212E7768C"
+					type: "checkmark"
+				}
+				{
+					id: "289146A42B2B30C9"
+					item: "gtceu:platinum_dust"
+					type: "item"
+				}
+			]
 			title: "铂粉"
 			x: -1.0d
 			y: 44.5d
@@ -2270,11 +3131,19 @@
 			]
 			icon: "gtceu:palladium_raw_dust"
 			id: "714FAADF5A968718"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "20DAB5E72EEB7541"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "20DAB5E72EEB7541"
+					type: "checkmark"
+				}
+				{
+					id: "1968811292BE7DB0"
+					item: "gtceu:palladium_raw_dust"
+					type: "item"
+				}
+			]
 			title: "粗钯粉"
 			x: -2.5d
 			y: 48.0d
@@ -2286,11 +3155,19 @@
 			]
 			icon: "gtceu:palladium_salt_dust"
 			id: "72106F77503BB516"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "18354AD74D244C23"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "18354AD74D244C23"
+					type: "checkmark"
+				}
+				{
+					id: "67253BA0BC3E64CE"
+					item: "gtceu:palladium_salt_dust"
+					type: "item"
+				}
+			]
 			title: "钯盐粉"
 			x: -2.5d
 			y: 47.0d
@@ -2299,13 +3176,21 @@
 			dependencies: ["714FAADF5A968718"]
 			icon: "gtceu:palladium_dust"
 			id: "7E85929CFBCDF4CC"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "0794C1BF675EE861"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0794C1BF675EE861"
+					type: "checkmark"
+				}
+				{
+					id: "07B6CA750C082C9D"
+					item: "gtceu:palladium_dust"
+					type: "item"
+				}
+			]
 			title: "钯粉"
 			x: -1.0d
 			y: 47.5d
@@ -2314,11 +3199,19 @@
 			dependencies: ["00B1221F40FA3D3C"]
 			icon: "gtceu:iridium_chloride_dust"
 			id: "205B7A06B908100E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "72F610BE72EB9539"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "72F610BE72EB9539"
+					type: "checkmark"
+				}
+				{
+					id: "5293FBDE9DF19D25"
+					item: "gtceu:iridium_chloride_dust"
+					type: "item"
+				}
+			]
 			title: "氯化铱"
 			x: 0.5d
 			y: 38.0d
@@ -2327,11 +3220,19 @@
 			dependencies: ["46C424CC1328CACC"]
 			icon: "gtceu:acidic_iridium_bucket"
 			id: "00B1221F40FA3D3C"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "38B4EE02FB51F169"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "38B4EE02FB51F169"
+					type: "checkmark"
+				}
+				{
+					id: "2FC9D6467E761692"
+					item: "gtceu:acidic_iridium_bucket"
+					type: "item"
+				}
+			]
 			title: "酸性铱"
 			x: -1.0d
 			y: 38.0d
@@ -2340,11 +3241,19 @@
 			dependencies: ["1D84DE112084BA11"]
 			icon: "gtceu:platinum_salt_dust"
 			id: "311E4F581DE0EFDB"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "19012CBE8123EE79"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "19012CBE8123EE79"
+					type: "checkmark"
+				}
+				{
+					id: "74A279CCAB2E7043"
+					item: "gtceu:platinum_salt_dust"
+					type: "item"
+				}
+			]
 			title: "铂盐粉"
 			x: -2.5d
 			y: 43.5d
@@ -2353,11 +3262,19 @@
 			dependencies: ["1D84DE112084BA11"]
 			icon: "gtceu:platinum_raw_dust"
 			id: "7E5FE57B1D140F1E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "617B6DEC47CDF8CF"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "617B6DEC47CDF8CF"
+					type: "checkmark"
+				}
+				{
+					id: "0B224F1B3526C57B"
+					item: "gtceu:platinum_raw_dust"
+					type: "item"
+				}
+			]
 			title: "粗铂粉"
 			x: -2.5d
 			y: 44.5d
@@ -2366,11 +3283,19 @@
 			dependencies: ["69C54B04E1F1B29C"]
 			icon: "gtceu:ruthenium_tetroxide_hot_bucket"
 			id: "41CC4E6D6EB53812"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3C82A0C0B5561470"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3C82A0C0B5561470"
+					type: "checkmark"
+				}
+				{
+					id: "13EE0D0047415ABE"
+					item: "gtceu:ruthenium_tetroxide_hot_bucket"
+					type: "item"
+				}
+			]
 			title: "热四氧化钌"
 			x: 2.0d
 			y: 40.0d
@@ -2379,11 +3304,19 @@
 			dependencies: ["41CC4E6D6EB53812"]
 			icon: "gtceu:ruthenium_tetroxide_lq_bucket"
 			id: "5DAD14F918775AE0"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "71578EF160CC7A97"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "71578EF160CC7A97"
+					type: "checkmark"
+				}
+				{
+					id: "087A46D43A73A759"
+					item: "gtceu:ruthenium_tetroxide_lq_bucket"
+					type: "item"
+				}
+			]
 			title: "四氧化钌"
 			x: 3.5d
 			y: 40.0d
@@ -2392,11 +3325,19 @@
 			dependencies: ["5DAD14F918775AE0"]
 			icon: "gtceu:ruthenium_tetroxide_dust"
 			id: "401CA9062FBA86F6"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "55D370A5FA4D03F8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "55D370A5FA4D03F8"
+					type: "checkmark"
+				}
+				{
+					id: "28728FAFF61F5417"
+					item: "gtceu:ruthenium_tetroxide_dust"
+					type: "item"
+				}
+			]
 			title: "四氧化钌粉"
 			x: 5.0d
 			y: 40.0d
@@ -2405,11 +3346,19 @@
 			dependencies: ["1D37C51472D8955A"]
 			icon: "gtceu:rhodium_filter_cake_bucket"
 			id: "64B3420C43CE33A8"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2FC2443FD2996BD1"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2FC2443FD2996BD1"
+					type: "checkmark"
+				}
+				{
+					id: "3E683074DECBC674"
+					item: "gtceu:rhodium_filter_cake_bucket"
+					type: "item"
+				}
+			]
 			title: "液态铑滤饼"
 			x: 8.0d
 			y: 41.5d
@@ -2418,11 +3367,19 @@
 			dependencies: ["64D4606132450B0F"]
 			icon: "gtceu:rhodium_nitrate_dust"
 			id: "1C3D97C0A2D2E620"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "553E9A31CAB6C84B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "553E9A31CAB6C84B"
+					type: "checkmark"
+				}
+				{
+					id: "1FF91811F6D0CF7F"
+					item: "gtceu:rhodium_nitrate_dust"
+					type: "item"
+				}
+			]
 			title: "硝酸铑粉"
 			x: 5.0d
 			y: 41.5d
@@ -2431,11 +3388,19 @@
 			dependencies: ["4A19FAEB3AF730D2"]
 			icon: "gtceu:rhodium_salt_dust"
 			id: "7B0BEE6736B13ECD"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0C715DB827F32FE9"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0C715DB827F32FE9"
+					type: "checkmark"
+				}
+				{
+					id: "354ADC502968E667"
+					item: "gtceu:rhodium_salt_dust"
+					type: "item"
+				}
+			]
 			title: "铑盐粉"
 			x: 2.0d
 			y: 41.5d
@@ -2444,11 +3409,19 @@
 			dependencies: ["3A228D247B917E2B"]
 			icon: "gtceu:rhodium_sulfate_bucket"
 			id: "3E712D80238E7D4B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "12BBC292704E1599"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "12BBC292704E1599"
+					type: "checkmark"
+				}
+				{
+					id: "64BAC95CF8361DFA"
+					item: "gtceu:rhodium_sulfate_bucket"
+					type: "item"
+				}
+			]
 			title: "硫酸铑"
 			x: -1.0d
 			y: 41.5d
@@ -2457,11 +3430,19 @@
 			dependencies: ["0F71882498B195EB"]
 			icon: "gtceu:concentrated_platinum_bucket"
 			id: "1D84DE112084BA11"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6581B5CEC8AE80EE"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6581B5CEC8AE80EE"
+					type: "checkmark"
+				}
+				{
+					id: "55B409516768FC06"
+					item: "gtceu:concentrated_platinum_bucket"
+					type: "item"
+				}
+			]
 			title: "浓缩铂"
 			x: -4.0d
 			y: 44.0d
@@ -2470,11 +3451,19 @@
 			dependencies: ["311E4F581DE0EFDB"]
 			icon: "gtceu:refined_platinum_salt_dust"
 			id: "01B3AB4C0521AE9D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7592E5CAB89F8C61"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7592E5CAB89F8C61"
+					type: "checkmark"
+				}
+				{
+					id: "4885A1BBE97A5221"
+					item: "gtceu:refined_platinum_salt_dust"
+					type: "item"
+				}
+			]
 			title: "精炼铂盐"
 			x: -4.0d
 			y: 43.0d
@@ -2483,11 +3472,19 @@
 			dependencies: ["1D84DE112084BA11"]
 			icon: "gtceu:palladium_rich_ammonia_bucket"
 			id: "2A5D5BE9C7FCF6E0"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "54583A9FC850E60C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "54583A9FC850E60C"
+					type: "checkmark"
+				}
+				{
+					id: "6916B228112A9412"
+					item: "gtceu:palladium_rich_ammonia_bucket"
+					type: "item"
+				}
+			]
 			title: "富钯氨"
 			x: -4.0d
 			y: 46.5d
@@ -2496,11 +3493,19 @@
 			dependencies: ["30EDB1144BA22580"]
 			icon: "gtceu:iridium_metal_residue_dust"
 			id: "1585D33C62A83257"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4A38DE4B1545E117"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4A38DE4B1545E117"
+					type: "checkmark"
+				}
+				{
+					id: "1A6C611D3791A562"
+					item: "gtceu:iridium_metal_residue_dust"
+					type: "item"
+				}
+			]
 			title: "铱金属渣"
 			x: -4.0d
 			y: 38.0d
@@ -2512,11 +3517,19 @@
 			]
 			icon: "gtceu:rarest_metal_mixture_dust"
 			id: "4BFA46CE22CB5C2F"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "12FCD0F5BB8D30FE"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "12FCD0F5BB8D30FE"
+					type: "checkmark"
+				}
+				{
+					id: "77F5552A9732179A"
+					item: "gtceu:rarest_metal_mixture_dust"
+					type: "item"
+				}
+			]
 			title: "稀有金属混合物"
 			x: -5.5d
 			y: 39.5d
@@ -2525,11 +3538,19 @@
 			dependencies: ["41F7E1DB342F1F91"]
 			icon: "gtceu:rhodium_sulfate_gas_bucket"
 			id: "3A228D247B917E2B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5AB0EE605E2DAC90"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5AB0EE605E2DAC90"
+					type: "checkmark"
+				}
+				{
+					id: "6A4509464C3A6A5B"
+					item: "gtceu:rhodium_sulfate_gas_bucket"
+					type: "item"
+				}
+			]
 			title: "硫酸铑"
 			x: -2.5d
 			y: 41.5d
@@ -2541,11 +3562,19 @@
 			]
 			icon: "gtceu:inert_metal_mixture_dust"
 			id: "097F3D0085B2C62A"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1FFE99507AA598F9"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1FFE99507AA598F9"
+					type: "checkmark"
+				}
+				{
+					id: "2756F152E71D49C7"
+					item: "gtceu:inert_metal_mixture_dust"
+					type: "item"
+				}
+			]
 			title: "惰性金属混合物"
 			x: -2.5d
 			y: 39.5d
@@ -2554,13 +3583,21 @@
 			dependencies: ["7DFA83CEAEA6635B"]
 			icon: "gtceu:rhodium_dust"
 			id: "774860BCF6E506B0"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "4A1BFF55F93A08EE"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4A1BFF55F93A08EE"
+					type: "checkmark"
+				}
+				{
+					id: "162CE30A85A02645"
+					item: "gtceu:rhodium_dust"
+					type: "item"
+				}
+			]
 			title: "铑粉"
 			x: 11.0d
 			y: 41.5d
@@ -2569,11 +3606,19 @@
 			dependencies: ["64B3420C43CE33A8"]
 			icon: "gtceu:reprecipitated_rhodium_dust"
 			id: "7DFA83CEAEA6635B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "656DE585A11BF0BF"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "656DE585A11BF0BF"
+					type: "checkmark"
+				}
+				{
+					id: "7EEB7D520A08C71A"
+					item: "gtceu:reprecipitated_rhodium_dust"
+					type: "item"
+				}
+			]
 			title: "再沉淀铑粉"
 			x: 9.5d
 			y: 41.5d
@@ -2582,11 +3627,19 @@
 			dependencies: ["3E712D80238E7D4B"]
 			icon: "gtceu:roughly_rhodium_metal_dust"
 			id: "4A19FAEB3AF730D2"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "366FFB0C68A110E2"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "366FFB0C68A110E2"
+					type: "checkmark"
+				}
+				{
+					id: "6C25A383E08ECAC4"
+					item: "gtceu:roughly_rhodium_metal_dust"
+					type: "item"
+				}
+			]
 			title: "粗制铑金属粉"
 			x: 0.5d
 			y: 41.5d
@@ -2598,11 +3651,19 @@
 			]
 			icon: "gtceu:iridium_metal_residue_dust"
 			id: "30EDB1144BA22580"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3C7ACD12470FA94F"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3C7ACD12470FA94F"
+					type: "checkmark"
+				}
+				{
+					id: "2683237113FCE147"
+					item: "gtceu:iridium_metal_residue_dust"
+					type: "item"
+				}
+			]
 			title: "铱金属渣"
 			x: -5.5d
 			y: 38.0d
@@ -2611,11 +3672,19 @@
 			dependencies: ["00463A43A3ED58C6"]
 			icon: "gtceu:osmium_tetroxide_bucket"
 			id: "2A5040164BAACD4B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "658BBD49308EAD54"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "658BBD49308EAD54"
+					type: "checkmark"
+				}
+				{
+					id: "493747D56BC6BD20"
+					item: "gtceu:osmium_tetroxide_bucket"
+					type: "item"
+				}
+			]
 			title: "液态四氧化锇"
 			x: -4.0d
 			y: 36.5d
@@ -2624,13 +3693,21 @@
 			dependencies: ["2A5040164BAACD4B"]
 			icon: "gtceu:osmium_dust"
 			id: "4C73647820F25314"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "6A7D0CCBCFFECB94"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6A7D0CCBCFFECB94"
+					type: "checkmark"
+				}
+				{
+					id: "7F3783607E0E5A4B"
+					item: "gtceu:osmium_dust"
+					type: "item"
+				}
+			]
 			title: "锇粉"
 			x: -2.5d
 			y: 36.5d
@@ -2639,13 +3716,21 @@
 			dependencies: ["205B7A06B908100E"]
 			icon: "gtceu:iridium_dust"
 			id: "646C384DBBD92A62"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "2E41D0FA6A98FA7E"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2E41D0FA6A98FA7E"
+					type: "checkmark"
+				}
+				{
+					id: "18E1AE508B1B95F3"
+					item: "gtceu:iridium_dust"
+					type: "item"
+				}
+			]
 			title: "铱粉"
 			x: 2.0d
 			y: 38.0d
@@ -2653,11 +3738,19 @@
 		{
 			icon: "gtceu:saltpeter_dust"
 			id: "0C74C5C16B65682B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7E5F939F722F585C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7E5F939F722F585C"
+					type: "checkmark"
+				}
+				{
+					id: "37E32B763CD36C38"
+					item: "gtceu:saltpeter_dust"
+					type: "item"
+				}
+			]
 			title: "硝石粉"
 			x: 20.5d
 			y: 3.0d
@@ -2665,11 +3758,19 @@
 		{
 			icon: "mekanism:brine_bucket"
 			id: "3AF07BE4D43FF473"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "11B0AA0668F400E0"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "11B0AA0668F400E0"
+					type: "checkmark"
+				}
+				{
+					id: "0659D49465207B59"
+					item: "mekanism:brine_bucket"
+					type: "item"
+				}
+			]
 			title: "盐水"
 			x: 20.5d
 			y: 5.0d
@@ -2681,11 +3782,19 @@
 			]
 			icon: "gtceu:iodized_brine_bucket"
 			id: "46FCB750CB24798E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3EDFC6C5A9E9EAC8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3EDFC6C5A9E9EAC8"
+					type: "checkmark"
+				}
+				{
+					id: "0C047CAA925043CE"
+					item: "gtceu:iodized_brine_bucket"
+					type: "item"
+				}
+			]
 			title: "含碘盐水"
 			x: 22.0d
 			y: 4.0d
@@ -2694,11 +3803,19 @@
 			dependencies: ["46FCB750CB24798E"]
 			icon: "gtceu:iodine_brine_mixture_bucket"
 			id: "0D7F2A3BA1358F4D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "65D77EFA7642A8D5"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "65D77EFA7642A8D5"
+					type: "checkmark"
+				}
+				{
+					id: "2C173B2E01321AB2"
+					item: "gtceu:iodine_brine_mixture_bucket"
+					type: "item"
+				}
+			]
 			title: "浓缩碘盐水混合物"
 			x: 23.5d
 			y: 4.0d
@@ -2707,11 +3824,19 @@
 			dependencies: ["0D7F2A3BA1358F4D"]
 			icon: "gtceu:iodine_slurry_bucket"
 			id: "048D9E30499CFA36"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1C08EAA49A202531"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1C08EAA49A202531"
+					type: "checkmark"
+				}
+				{
+					id: "31C213725976BEFE"
+					item: "gtceu:iodine_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "碘浆液"
 			x: 25.0d
 			y: 4.0d
@@ -2720,25 +3845,42 @@
 			dependencies: ["048D9E30499CFA36"]
 			icon: "gtceu:iodine_dust"
 			id: "03671657B41E96CC"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "762131275FE9D7FD"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "762131275FE9D7FD"
+					type: "checkmark"
+				}
+				{
+					id: "31E611DE3596E93F"
+					item: "gtceu:iodine_dust"
+					type: "item"
+				}
+			]
 			title: "碘粉"
 			x: 26.5d
 			y: 4.0d
 		}
 		{
+			description: ["使用煮解池启动独居石处理（需EV电压）；产线中碘蒸汽、硝酸铵与部分稀土副产物可循环利用，铕需待LuV聚变解锁后才能继续推进"]
 			icon: "gtceu:crushed_monazite_ore"
 			id: "732254F5ACED89A6"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "40A719C7AA5A6C3A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "40A719C7AA5A6C3A"
+					type: "checkmark"
+				}
+				{
+					id: "58E3A58A1E45898F"
+					item: "gtceu:crushed_monazite_ore"
+					type: "item"
+				}
+			]
 			title: "粉碎独居石矿石"
 			x: 22.0d
 			y: 9.5d
@@ -2747,11 +3889,19 @@
 			dependencies: ["732254F5ACED89A6"]
 			icon: "gtceu:monazite_rare_earth_turbid_slurry_bucket"
 			id: "1A9E7C1C75BB3408"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "05F69DE6456BE808"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "05F69DE6456BE808"
+					type: "checkmark"
+				}
+				{
+					id: "7211F12DAC16E35F"
+					item: "gtceu:monazite_rare_earth_turbid_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "独居石稀土浊浑液"
 			x: 23.5d
 			y: 9.5d
@@ -2763,11 +3913,19 @@
 			]
 			icon: "gtceu:red_zircon_dust"
 			id: "431C94D8AAB9D9C8"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6242EB6CB3181B87"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6242EB6CB3181B87"
+					type: "checkmark"
+				}
+				{
+					id: "1344F400E364BCD6"
+					item: "gtceu:red_zircon_dust"
+					type: "item"
+				}
+			]
 			title: "红锆石粉"
 			x: 24.0d
 			y: 14.5d
@@ -2776,11 +3934,19 @@
 			dependencies: ["1A9E7C1C75BB3408"]
 			icon: "gtceu:monazite_dust"
 			id: "6B56B7F1EDF06FE2"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "45D6A5FFDC23F851"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "45D6A5FFDC23F851"
+					type: "checkmark"
+				}
+				{
+					id: "46261914FC8167F2"
+					item: "gtceu:monazite_dust"
+					type: "item"
+				}
+			]
 			title: "独居石粉"
 			x: 25.0d
 			y: 6.5d
@@ -2789,11 +3955,19 @@
 			dependencies: ["1A9E7C1C75BB3408"]
 			icon: "gtceu:thorite_dust"
 			id: "2D75CDA39CAC58DC"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "031858F18A85E008"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "031858F18A85E008"
+					type: "checkmark"
+				}
+				{
+					id: "52E9AEA691EDF13B"
+					item: "gtceu:thorite_dust"
+					type: "item"
+				}
+			]
 			title: "方钍石粉"
 			x: 25.0d
 			y: 7.5d
@@ -2802,11 +3976,19 @@
 			dependencies: ["1A9E7C1C75BB3408"]
 			icon: "gtceu:hafnium_zirconium_oxide_mixture_dust"
 			id: "2A867EE179347D7B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7B0F2E32CD435D6D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7B0F2E32CD435D6D"
+					type: "checkmark"
+				}
+				{
+					id: "6860BF88111D369B"
+					item: "gtceu:hafnium_zirconium_oxide_mixture_dust"
+					type: "item"
+				}
+			]
 			title: "氧化铪-氧化锆混合物粉"
 			x: 25.0d
 			y: 11.5d
@@ -2815,11 +3997,19 @@
 			dependencies: ["6B56B7F1EDF06FE2"]
 			icon: "gtceu:rare_earth_dust"
 			id: "677E66F6BCD9CB65"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "05B4DDBDDA0F5A81"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "05B4DDBDDA0F5A81"
+					type: "checkmark"
+				}
+				{
+					id: "72672F1C270C8F18"
+					item: "gtceu:rare_earth_dust"
+					type: "item"
+				}
+			]
 			title: "稀土"
 			x: 26.5d
 			y: 6.5d
@@ -2831,13 +4021,21 @@
 			]
 			icon: "gtceu:thorium_dust"
 			id: "0B84AA76EF5966A5"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "28A80D2100ECCA95"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "28A80D2100ECCA95"
+					type: "checkmark"
+				}
+				{
+					id: "08499A29A5CA4C57"
+					item: "gtceu:thorium_dust"
+					type: "item"
+				}
+			]
 			title: "钍粉"
 			x: 34.0d
 			y: 7.5d
@@ -2846,11 +4044,19 @@
 			dependencies: ["1A9E7C1C75BB3408"]
 			icon: "gtceu:diluted_monazite_rare_earth_mud_slurry_bucket"
 			id: "506C91FD1A4BD88B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "10F5EFDE65F8D86C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "10F5EFDE65F8D86C"
+					type: "checkmark"
+				}
+				{
+					id: "1490C165FDC34F60"
+					item: "gtceu:diluted_monazite_rare_earth_mud_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "稀释独居石稀土泥浆"
 			x: 25.0d
 			y: 8.5d
@@ -2859,11 +4065,19 @@
 			dependencies: ["506C91FD1A4BD88B"]
 			icon: "gtceu:monazite_sulfate_dust"
 			id: "23C0A772729072C9"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1B8AB9A5FF822B5E"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1B8AB9A5FF822B5E"
+					type: "checkmark"
+				}
+				{
+					id: "4E3F42E4AA9BA2A4"
+					item: "gtceu:monazite_sulfate_dust"
+					type: "item"
+				}
+			]
 			title: "硫酸独居石粉"
 			x: 26.5d
 			y: 8.5d
@@ -2872,11 +4086,19 @@
 			dependencies: ["431C94D8AAB9D9C8"]
 			icon: "gtceu:zirconium_dust"
 			id: "737FDDE75B2EDD84"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0E5DF66CCAF0FB8F"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0E5DF66CCAF0FB8F"
+					type: "checkmark"
+				}
+				{
+					id: "4DC33AD3421A9F20"
+					item: "gtceu:zirconium_dust"
+					type: "item"
+				}
+			]
 			title: "锆粉"
 			x: 28.0d
 			y: 14.5d
@@ -2885,11 +4107,19 @@
 			dependencies: ["4E91B0C16CCDFA0B"]
 			icon: "gtceu:hafnium_tetrachloride_solution_bucket"
 			id: "30492D7448BE54FF"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2592DDEF61A6F31B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2592DDEF61A6F31B"
+					type: "checkmark"
+				}
+				{
+					id: "2117E416E9797164"
+					item: "gtceu:hafnium_tetrachloride_solution_bucket"
+					type: "item"
+				}
+			]
 			title: "四氯化铪溶液"
 			x: 29.5d
 			y: 13.0d
@@ -2898,11 +4128,19 @@
 			dependencies: ["16D9106D8521BDDE"]
 			icon: "gtceu:hafnium_tetrachloride_dust"
 			id: "4E91B0C16CCDFA0B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "16101FF006AE9FD5"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "16101FF006AE9FD5"
+					type: "checkmark"
+				}
+				{
+					id: "30C80E158C362871"
+					item: "gtceu:hafnium_tetrachloride_dust"
+					type: "item"
+				}
+			]
 			title: "四氯化铪粉"
 			x: 28.0d
 			y: 13.0d
@@ -2911,11 +4149,19 @@
 			dependencies: ["33DBF35F9435C51A"]
 			icon: "gtceu:zirconium_tetrachloride_dust"
 			id: "1928687D5D34F67E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1A92311B7B9A9F1A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1A92311B7B9A9F1A"
+					type: "checkmark"
+				}
+				{
+					id: "255C340A5E47DF73"
+					item: "gtceu:zirconium_tetrachloride_dust"
+					type: "item"
+				}
+			]
 			title: "四氯化锆粉"
 			x: 28.0d
 			y: 11.5d
@@ -2924,11 +4170,19 @@
 			dependencies: ["2A867EE179347D7B"]
 			icon: "gtceu:zirconium_oxide_dust"
 			id: "33DBF35F9435C51A"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "495EEE15BD627770"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "495EEE15BD627770"
+					type: "checkmark"
+				}
+				{
+					id: "4C9A5C96D906941C"
+					item: "gtceu:zirconium_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "氧化锆粉"
 			x: 26.5d
 			y: 11.5d
@@ -2937,11 +4191,19 @@
 			dependencies: ["7D692427A87A0C27"]
 			icon: "gtceu:acidic_monazite_dust"
 			id: "198E9AEAA1AF889F"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "748D80B2E818C1F9"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "748D80B2E818C1F9"
+					type: "checkmark"
+				}
+				{
+					id: "792506114B321897"
+					item: "gtceu:acidic_monazite_dust"
+					type: "item"
+				}
+			]
 			title: "酸性独居石粉"
 			x: 29.5d
 			y: 8.5d
@@ -2950,11 +4212,19 @@
 			dependencies: ["23C0A772729072C9"]
 			icon: "gtceu:diluted_sulfuric_monazite_solution_bucket"
 			id: "7D692427A87A0C27"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7FD5B1552EF12A0D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7FD5B1552EF12A0D"
+					type: "checkmark"
+				}
+				{
+					id: "03C268B75BBEB20D"
+					item: "gtceu:diluted_sulfuric_monazite_solution_bucket"
+					type: "item"
+				}
+			]
 			title: "稀释硫酸独居石溶液"
 			x: 28.0d
 			y: 8.5d
@@ -2963,11 +4233,19 @@
 			dependencies: ["198E9AEAA1AF889F"]
 			icon: "gtceu:thorium_phosphate_filter_cake_dust"
 			id: "5220834FE66C1589"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "53B35881CCB8B52A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "53B35881CCB8B52A"
+					type: "checkmark"
+				}
+				{
+					id: "3771B68093B48FD3"
+					item: "gtceu:thorium_phosphate_filter_cake_dust"
+					type: "item"
+				}
+			]
 			title: "磷酸钍滤饼粉"
 			x: 31.0d
 			y: 8.5d
@@ -2976,11 +4254,19 @@
 			dependencies: ["5220834FE66C1589"]
 			icon: "gtceu:thorium_phosphate_concentrate_dust"
 			id: "51F4AE2FA904B2F1"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "487B4554EB77CA92"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "487B4554EB77CA92"
+					type: "checkmark"
+				}
+				{
+					id: "22308370344512B8"
+					item: "gtceu:thorium_phosphate_concentrate_dust"
+					type: "item"
+				}
+			]
 			title: "磷酸钍精粉"
 			x: 32.5d
 			y: 8.5d
@@ -2989,11 +4275,19 @@
 			dependencies: ["198E9AEAA1AF889F"]
 			icon: "gtceu:monazite_rare_earth_residue_dust"
 			id: "4CF70196C1C2296A"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3BB213A21FE87D9D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3BB213A21FE87D9D"
+					type: "checkmark"
+				}
+				{
+					id: "2CEB43A140426B2B"
+					item: "gtceu:monazite_rare_earth_residue_dust"
+					type: "item"
+				}
+			]
 			title: "独居石稀土滤渣粉"
 			x: 31.0d
 			y: 9.5d
@@ -3002,11 +4296,19 @@
 			dependencies: ["4CF70196C1C2296A"]
 			icon: "gtceu:neutralized_monazite_rare_earth_residue_dust"
 			id: "46F97F6EA21BD91A"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2DB45F39A3DBAE1C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2DB45F39A3DBAE1C"
+					type: "checkmark"
+				}
+				{
+					id: "3E7A456CCDB47226"
+					item: "gtceu:neutralized_monazite_rare_earth_residue_dust"
+					type: "item"
+				}
+			]
 			title: "中和独居石稀土滤渣粉"
 			x: 32.5d
 			y: 9.5d
@@ -3015,11 +4317,19 @@
 			dependencies: ["2A867EE179347D7B"]
 			icon: "gtceu:hafnium_oxide_dust"
 			id: "16D9106D8521BDDE"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1C70BBB6A41EA920"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1C70BBB6A41EA920"
+					type: "checkmark"
+				}
+				{
+					id: "4F8D2B1D92205BF7"
+					item: "gtceu:hafnium_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "氧化铪粉"
 			x: 26.5d
 			y: 13.0d
@@ -3028,13 +4338,21 @@
 			dependencies: ["4527277DF5794E7E"]
 			icon: "gtceu:cerium_dust"
 			id: "4FE056A74890CC71"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "770255F9F6BF55B9"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "770255F9F6BF55B9"
+					type: "checkmark"
+				}
+				{
+					id: "5D50B9604871CD46"
+					item: "gtceu:cerium_dust"
+					type: "item"
+				}
+			]
 			title: "铈粉"
 			x: 46.0d
 			y: 12.0d
@@ -3047,13 +4365,21 @@
 			dependency_requirement: "one_completed"
 			icon: "gtceu:gadolinium_dust"
 			id: "6EB8E8C097056775"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "6025881EAE61410B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6025881EAE61410B"
+					type: "checkmark"
+				}
+				{
+					id: "4A6D3734D8870FDF"
+					item: "gtceu:gadolinium_dust"
+					type: "item"
+				}
+			]
 			title: "钆粉"
 			x: 49.0d
 			y: 9.0d
@@ -3062,13 +4388,21 @@
 			dependencies: ["26D62A68057FD0DE"]
 			icon: "gtceu:samarium_dust"
 			id: "54C8D8D3058246AB"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "6F6CE3662F0B4F1C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6F6CE3662F0B4F1C"
+					type: "checkmark"
+				}
+				{
+					id: "249B0D1866AA4E90"
+					item: "gtceu:samarium_dust"
+					type: "item"
+				}
+			]
 			title: "钐粉"
 			x: 49.0d
 			y: 7.0d
@@ -3077,11 +4411,19 @@
 			dependencies: ["244DA8095F064B1D"]
 			icon: "gtceu:low_purity_hafnium_dust"
 			id: "229C06459BC74034"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5B4BDC93D8CC9E06"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5B4BDC93D8CC9E06"
+					type: "checkmark"
+				}
+				{
+					id: "105535F2F587ADB2"
+					item: "gtceu:low_purity_hafnium_dust"
+					type: "item"
+				}
+			]
 			title: "低纯铪粉"
 			x: 31.0d
 			y: 11.5d
@@ -3093,13 +4435,21 @@
 			]
 			icon: "gtceu:zirconium_ingot"
 			id: "65AE36DC6D878744"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "54869425715630EF"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "54869425715630EF"
+					type: "checkmark"
+				}
+				{
+					id: "76D395D7F98481FB"
+					item: "gtceu:zirconium_ingot"
+					type: "item"
+				}
+			]
 			title: "锆锭"
 			x: 32.5d
 			y: 13.0d
@@ -3108,11 +4458,19 @@
 			dependencies: ["30492D7448BE54FF"]
 			icon: "gtceu:hot_zirconium_ingot"
 			id: "4ACF3BF35B38A214"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "25B1186BE9C5E38D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "25B1186BE9C5E38D"
+					type: "checkmark"
+				}
+				{
+					id: "4B492232D0ECE94A"
+					item: "gtceu:hot_zirconium_ingot"
+					type: "item"
+				}
+			]
 			title: "热锆锭"
 			x: 31.0d
 			y: 13.0d
@@ -3121,11 +4479,19 @@
 			dependencies: ["1928687D5D34F67E"]
 			icon: "gtceu:zirconium_tetrachloride_solution_bucket"
 			id: "244DA8095F064B1D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "06FFF0751C374E64"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "06FFF0751C374E64"
+					type: "checkmark"
+				}
+				{
+					id: "6E013C9BD511F579"
+					item: "gtceu:zirconium_tetrachloride_solution_bucket"
+					type: "item"
+				}
+			]
 			title: "四氯化锆溶液"
 			x: 29.5d
 			y: 11.5d
@@ -3134,11 +4500,19 @@
 			dependencies: ["4425250BB6CA4822"]
 			icon: "gtceu:cerium_dioxide_dust"
 			id: "4527277DF5794E7E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "18DFC56920B6BE58"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "18DFC56920B6BE58"
+					type: "checkmark"
+				}
+				{
+					id: "04F273222F5997F8"
+					item: "gtceu:cerium_dioxide_dust"
+					type: "item"
+				}
+			]
 			title: "氧化铈粉"
 			x: 44.5d
 			y: 12.0d
@@ -3151,11 +4525,19 @@
 			dependency_requirement: "one_completed"
 			icon: "gtceu:cerium_chloride_dust"
 			id: "57D357A8C38DCCCD"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6913BE3774B39184"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6913BE3774B39184"
+					type: "checkmark"
+				}
+				{
+					id: "13C71A050B1D74C4"
+					item: "gtceu:cerium_chloride_dust"
+					type: "item"
+				}
+			]
 			title: "氯化铈粉"
 			x: 41.5d
 			y: 12.0d
@@ -3164,11 +4546,19 @@
 			dependencies: ["57D357A8C38DCCCD"]
 			icon: "gtceu:cerium_oxalate_dust"
 			id: "4425250BB6CA4822"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "76148E8F7584F2B7"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "76148E8F7584F2B7"
+					type: "checkmark"
+				}
+				{
+					id: "2CF9856733C83F22"
+					item: "gtceu:cerium_oxalate_dust"
+					type: "item"
+				}
+			]
 			title: "草酸铈粉"
 			x: 43.0d
 			y: 12.0d
@@ -3177,11 +4567,19 @@
 			dependencies: ["2857370B6F3D4DFC"]
 			icon: "gtceu:dried_concentrated_monazite_rare_earth_dust"
 			id: "44DB618AB11D471F"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "30CB9172FD4201A8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "30CB9172FD4201A8"
+					type: "checkmark"
+				}
+				{
+					id: "1429FC31171BFBEF"
+					item: "gtceu:dried_concentrated_monazite_rare_earth_dust"
+					type: "item"
+				}
+			]
 			title: "干燥浓缩独居石稀土粉"
 			x: 35.5d
 			y: 9.0d
@@ -3190,11 +4588,19 @@
 			dependencies: ["46F97F6EA21BD91A"]
 			icon: "gtceu:concentrated_monazite_hydroxide_dust"
 			id: "2857370B6F3D4DFC"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "38AD4937482B322C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "38AD4937482B322C"
+					type: "checkmark"
+				}
+				{
+					id: "040BEFC41B2C25AA"
+					item: "gtceu:concentrated_monazite_hydroxide_dust"
+					type: "item"
+				}
+			]
 			title: "浓缩独居石氢氧化物粉"
 			x: 34.0d
 			y: 9.0d
@@ -3203,12 +4609,20 @@
 			dependencies: ["46F97F6EA21BD91A"]
 			icon: "gtceu:uranium_residue_dust"
 			id: "5F1A217A2437B86E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "04EA132D929565FE"
-				type: "checkmark"
-			}]
-			title: "这是编写时使用的任务，如果在编辑模式下看见麻烦忽略一下，正式版发布后会移除"
+			tasks: [
+				{
+					id: "04EA132D929565FE"
+					type: "checkmark"
+				}
+				{
+					id: "705BF16B348F3984"
+					item: "gtceu:uranium_residue_dust"
+					type: "item"
+				}
+			]
+			title: "铀滤渣粉"
 			x: 34.0d
 			y: 10.0d
 		}
@@ -3216,11 +4630,19 @@
 			dependencies: ["5F1A217A2437B86E"]
 			icon: "gtceu:neutralized_uranium_residue_dust"
 			id: "4D8829CDC18F56A6"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "56791B5F816E257C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "56791B5F816E257C"
+					type: "checkmark"
+				}
+				{
+					id: "1E114D20E126652A"
+					item: "gtceu:neutralized_uranium_residue_dust"
+					type: "item"
+				}
+			]
 			title: "中和铀滤渣粉"
 			x: 35.5d
 			y: 10.0d
@@ -3229,11 +4651,19 @@
 			dependencies: ["7387AD8C4302E808"]
 			icon: "gtceu:concentrated_nitric_monazite_leach_solution_bucket"
 			id: "569000F1B7A2D0D8"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4DB00DDE3B068FEB"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4DB00DDE3B068FEB"
+					type: "checkmark"
+				}
+				{
+					id: "5710DFBBAFC41330"
+					item: "gtceu:concentrated_nitric_monazite_leach_solution_bucket"
+					type: "item"
+				}
+			]
 			title: "浓缩硝酸独居石浸出溶液"
 			x: 40.0d
 			y: 9.0d
@@ -3242,11 +4672,19 @@
 			dependencies: ["6E189E02F2ED76C9"]
 			icon: "gtceu:europium_oxide_iii_dust"
 			id: "754161F73E6C36E9"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "50903785593AF976"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "50903785593AF976"
+					type: "checkmark"
+				}
+				{
+					id: "60F0C2666557194A"
+					item: "gtceu:europium_oxide_iii_dust"
+					type: "item"
+				}
+			]
 			title: "氧化铕(III)粉"
 			x: 43.0d
 			y: 9.0d
@@ -3255,13 +4693,21 @@
 			dependencies: ["4D8829CDC18F56A6"]
 			icon: "gtceu:uranium_235_dust"
 			id: "17DBBED301E0B2A9"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "4D24A2D59B002A39"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4D24A2D59B002A39"
+					type: "checkmark"
+				}
+				{
+					id: "3D98CCB4A683E87D"
+					item: "gtceu:uranium_235_dust"
+					type: "item"
+				}
+			]
 			title: "铀-235粉"
 			x: 38.0d
 			y: 11.5d
@@ -3270,11 +4716,19 @@
 			dependencies: ["44DB618AB11D471F"]
 			icon: "gtceu:concentrated_nitrated_monazite_rare_earth_solution_bucket"
 			id: "7C875F35EC9CB47F"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3FD0A1EB0F263ADC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3FD0A1EB0F263ADC"
+					type: "checkmark"
+				}
+				{
+					id: "5BF85820D604EF0C"
+					item: "gtceu:concentrated_nitrated_monazite_rare_earth_solution_bucket"
+					type: "item"
+				}
+			]
 			title: "浓缩氮化独居石稀土溶液"
 			x: 37.0d
 			y: 9.0d
@@ -3286,27 +4740,43 @@
 			]
 			icon: "gtceu:cerium_dioxide_dust"
 			id: "61AC65E83AB7AE55"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1B1C4F7D29E039E8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1B1C4F7D29E039E8"
+					type: "checkmark"
+				}
+				{
+					id: "3DE0DECDF507916C"
+					item: "gtceu:cerium_dioxide_dust"
+					type: "item"
+				}
+			]
 			title: "二氧化铈粉"
 			x: 40.0d
 			y: 12.0d
 		}
 		{
 			dependencies: ["748ED348CB3A5D45"]
-			description: ["然而，你需要在LuV通过聚变得到液态铕之后才能通过独居石得到铕！"]
+			description: ["注意：你需要在LuV通过聚变得到液态铕之后，才能在独居石产线中制取铕！"]
 			icon: "gtceu:europium_dust"
 			id: "22DE1A1A9A356278"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "672724ABF006A77B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "672724ABF006A77B"
+					type: "checkmark"
+				}
+				{
+					id: "0DA56133C028E8DF"
+					item: "gtceu:europium_dust"
+					type: "item"
+				}
+			]
 			title: "铕粉"
 			x: 46.5d
 			y: 9.5d
@@ -3318,11 +4788,19 @@
 			]
 			icon: "gtceu:samarium_precipitate_dust"
 			id: "26D62A68057FD0DE"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "24B1DD6570D4AF34"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "24B1DD6570D4AF34"
+					type: "checkmark"
+				}
+				{
+					id: "3314FC6153203E34"
+					item: "gtceu:samarium_precipitate_dust"
+					type: "item"
+				}
+			]
 			title: "钐沉淀粉"
 			x: 47.5d
 			y: 8.0d
@@ -3331,11 +4809,19 @@
 			dependencies: ["7E5E58E21477FE7E"]
 			icon: "gtceu:heterogeneous_monazite_rare_earth_halide_mixture_dust"
 			id: "124FA38EA19F2D3A"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "710A487C88ACC0D3"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "710A487C88ACC0D3"
+					type: "checkmark"
+				}
+				{
+					id: "4249D3FD81C322B9"
+					item: "gtceu:heterogeneous_monazite_rare_earth_halide_mixture_dust"
+					type: "item"
+				}
+			]
 			title: "异质卤化独居石稀土混合物粉"
 			x: 44.5d
 			y: 8.0d
@@ -3344,11 +4830,19 @@
 			dependencies: ["124FA38EA19F2D3A"]
 			icon: "gtceu:saturated_monazite_rare_earth_dust"
 			id: "367116EB224FA9C2"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1D34ECD7C9BF255F"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1D34ECD7C9BF255F"
+					type: "checkmark"
+				}
+				{
+					id: "3257F02B8C5D8438"
+					item: "gtceu:saturated_monazite_rare_earth_dust"
+					type: "item"
+				}
+			]
 			title: "饱和独居石稀土粉"
 			x: 46.0d
 			y: 8.0d
@@ -3357,11 +4851,19 @@
 			dependencies: ["754161F73E6C36E9"]
 			icon: "gtceu:europium_oxide_dust"
 			id: "748ED348CB3A5D45"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0ACBC18F9D1F4760"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0ACBC18F9D1F4760"
+					type: "checkmark"
+				}
+				{
+					id: "5FEFF5CE5EE84410"
+					item: "gtceu:europium_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "氧化铕粉"
 			x: 44.5d
 			y: 9.0d
@@ -3370,11 +4872,19 @@
 			dependencies: ["569000F1B7A2D0D8"]
 			icon: "gtceu:cooled_concentrated_nitric_monazite_leach_dust"
 			id: "6E189E02F2ED76C9"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6562DC21BADE0CC0"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6562DC21BADE0CC0"
+					type: "checkmark"
+				}
+				{
+					id: "58B3FB9E1F0322F0"
+					item: "gtceu:cooled_concentrated_nitric_monazite_leach_dust"
+					type: "item"
+				}
+			]
 			title: "冷却浓缩硝酸独居石浸出粉"
 			x: 41.5d
 			y: 9.0d
@@ -3387,11 +4897,19 @@
 			dependency_requirement: "one_completed"
 			icon: "gtceu:nitric_monazite_leaching_mixture_bucket"
 			id: "7387AD8C4302E808"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7348DE278CC2166A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7348DE278CC2166A"
+					type: "checkmark"
+				}
+				{
+					id: "37AFFAA314B44B5F"
+					item: "gtceu:nitric_monazite_leaching_mixture_bucket"
+					type: "item"
+				}
+			]
 			title: "硝酸独居石浸出混合物"
 			x: 38.5d
 			y: 9.0d
@@ -3400,13 +4918,21 @@
 			dependencies: ["4D8829CDC18F56A6"]
 			icon: "gtceu:uranium_dust"
 			id: "4CA5E241CCFDDE76"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "352E599FB21174D5"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "352E599FB21174D5"
+					type: "checkmark"
+				}
+				{
+					id: "0300E30E9271B5FA"
+					item: "gtceu:uranium_dust"
+					type: "item"
+				}
+			]
 			title: "铀粉"
 			x: 37.0d
 			y: 13.0d
@@ -3415,11 +4941,19 @@
 			dependencies: ["6E189E02F2ED76C9"]
 			icon: "gtceu:monazite_rare_earth_precipitate_dust"
 			id: "7E5E58E21477FE7E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "717DC7C2EECB21E3"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "717DC7C2EECB21E3"
+					type: "checkmark"
+				}
+				{
+					id: "7F3EEE73844B66A1"
+					item: "gtceu:monazite_rare_earth_precipitate_dust"
+					type: "item"
+				}
+			]
 			title: "独居石罕土沉淀粉"
 			x: 43.0d
 			y: 8.0d
@@ -3428,11 +4962,19 @@
 			dependencies: ["229C06459BC74034"]
 			icon: "gtceu:hafnium_iodide_dust"
 			id: "40205327859E6CE5"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "76AA97E4FB0CEDEC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "76AA97E4FB0CEDEC"
+					type: "checkmark"
+				}
+				{
+					id: "7F7CD8D0BFCBD1D9"
+					item: "gtceu:hafnium_iodide_dust"
+					type: "item"
+				}
+			]
 			title: "碘化铪粉"
 			x: 32.5d
 			y: 11.5d
@@ -3441,25 +4983,42 @@
 			dependencies: ["40205327859E6CE5"]
 			icon: "gtceu:hafnium_ingot"
 			id: "7E20A92555FE961C"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "1BBE2464188C028E"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1BBE2464188C028E"
+					type: "checkmark"
+				}
+				{
+					id: "0184919371C81631"
+					item: "gtceu:hafnium_ingot"
+					type: "item"
+				}
+			]
 			title: "铪锭"
 			x: 34.0d
 			y: 11.5d
 		}
 		{
+			description: ["使用煮解池启动氟碳镧铈处理（需EV电压）；注意保留稀土处理中的流体过滤卡（不消耗）与稀丙酮蒸馏回收链路"]
 			icon: "gtceu:crushed_bastnasite_ore"
 			id: "11FD32047D1619C9"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "283F8ACA684050C2"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "283F8ACA684050C2"
+					type: "checkmark"
+				}
+				{
+					id: "5E8168B939A1603B"
+					item: "gtceu:crushed_bastnasite_ore"
+					type: "item"
+				}
+			]
 			title: "粉碎氟碳镧铈矿矿石"
 			x: 22.0d
 			y: 16.5d
@@ -3468,11 +5027,19 @@
 			dependencies: ["11FD32047D1619C9"]
 			icon: "gtceu:fluorocarbon_lanthanum_cerium_rare_earth_turbid_slurry_bucket"
 			id: "777CCF3E7D913743"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4A1A070B44EE5F1D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4A1A070B44EE5F1D"
+					type: "checkmark"
+				}
+				{
+					id: "1417D27D81C174F1"
+					item: "gtceu:fluorocarbon_lanthanum_cerium_rare_earth_turbid_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "氟碳镧铈稀土浊浑液"
 			x: 23.5d
 			y: 16.5d
@@ -3481,11 +5048,19 @@
 			dependencies: ["777CCF3E7D913743"]
 			icon: "gtceu:steam_cracked_fluorocarbon_lanthanum_cerium_slurry_bucket"
 			id: "4F43F7BB6038FB09"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7421E33D4FAC3874"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7421E33D4FAC3874"
+					type: "checkmark"
+				}
+				{
+					id: "5F36CDEC0480FAD2"
+					item: "gtceu:steam_cracked_fluorocarbon_lanthanum_cerium_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "蒸汽裂化氟碳镧铈泥浆"
 			x: 25.0d
 			y: 16.5d
@@ -3494,11 +5069,19 @@
 			dependencies: ["4F43F7BB6038FB09"]
 			icon: "gtceu:prepared_fluorocarbon_lanthanum_cerium_slurry_bucket"
 			id: "32962D31AF41BA36"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6A7D1662EDD825CD"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6A7D1662EDD825CD"
+					type: "checkmark"
+				}
+				{
+					id: "16AC30F877014994"
+					item: "gtceu:prepared_fluorocarbon_lanthanum_cerium_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "调制氟碳镧铈泥浆"
 			x: 26.5d
 			y: 16.5d
@@ -3507,11 +5090,19 @@
 			dependencies: ["32962D31AF41BA36"]
 			icon: "gtceu:diluted_fluorocarbon_lanthanum_cerium_slurry_bucket"
 			id: "3CAA516B74C6BC27"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7EF3C43486845EC8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7EF3C43486845EC8"
+					type: "checkmark"
+				}
+				{
+					id: "0DB2BD18CE5FDC1A"
+					item: "gtceu:diluted_fluorocarbon_lanthanum_cerium_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "稀释氟碳镧铈泥浆"
 			x: 28.0d
 			y: 16.5d
@@ -3523,11 +5114,19 @@
 			]
 			icon: "gtceu:rare_earth_ii_dust"
 			id: "60E699A88106B8D1"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3F1E7709EFBCC80D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3F1E7709EFBCC80D"
+					type: "checkmark"
+				}
+				{
+					id: "239249E3C03B1720"
+					item: "gtceu:rare_earth_ii_dust"
+					type: "item"
+				}
+			]
 			title: "稀土(II)粉"
 			x: 25.0d
 			y: 21.0d
@@ -3539,11 +5138,19 @@
 			]
 			icon: "gtceu:rare_earth_i_dust"
 			id: "3E49AE5FDFA461F8"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "59E5B2A5DB33D483"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "59E5B2A5DB33D483"
+					type: "checkmark"
+				}
+				{
+					id: "4F558AD99DEBCE78"
+					item: "gtceu:rare_earth_i_dust"
+					type: "item"
+				}
+			]
 			title: "稀土(I)粉"
 			x: 25.0d
 			y: 19.0d
@@ -3552,11 +5159,19 @@
 			dependencies: ["6ED16517314BA848"]
 			icon: "gtceu:wet_rare_earth_oxide_dust"
 			id: "20326BF5A3813D0D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1F2E38866DFE2189"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1F2E38866DFE2189"
+					type: "checkmark"
+				}
+				{
+					id: "6FD344A340724A4B"
+					item: "gtceu:wet_rare_earth_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "湿稀土氧化物粉"
 			x: 35.5d
 			y: 16.5d
@@ -3565,11 +5180,19 @@
 			dependencies: ["6673F7D8C9B2CF91"]
 			icon: "gtceu:acid_leached_fluorocarbon_lanthanum_cerium_rare_earth_oxide_dust"
 			id: "361C63CD37D6EC62"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1003D925F2492F9D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1003D925F2492F9D"
+					type: "checkmark"
+				}
+				{
+					id: "792F7DFD8B3730CB"
+					item: "gtceu:acid_leached_fluorocarbon_lanthanum_cerium_rare_earth_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "酸浸氟碳镧铈稀土氧化物粉"
 			x: 32.5d
 			y: 16.5d
@@ -3577,11 +5200,19 @@
 		{
 			icon: "gtceu:hydrochloric_acid_bucket"
 			id: "0FBAA1F6A9208AB6"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3DE37D0FAA1BFB8C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3DE37D0FAA1BFB8C"
+					type: "checkmark"
+				}
+				{
+					id: "6811D9EEFD14B708"
+					item: "gtceu:hydrochloric_acid_bucket"
+					type: "item"
+				}
+			]
 			title: "盐酸"
 			x: 23.5d
 			y: 19.0d
@@ -3589,11 +5220,19 @@
 		{
 			icon: "gtceu:sulfuric_acid_bucket"
 			id: "28505415325F06C0"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5F3CEB609432A817"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5F3CEB609432A817"
+					type: "checkmark"
+				}
+				{
+					id: "4BB8612895AE324A"
+					item: "gtceu:sulfuric_acid_bucket"
+					type: "item"
+				}
+			]
 			title: "硫酸"
 			x: 23.5d
 			y: 21.0d
@@ -3605,11 +5244,19 @@
 			]
 			icon: "gtceu:rare_earth_iii_dust"
 			id: "51563C11A243AA29"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "794C8769D0086330"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "794C8769D0086330"
+					type: "checkmark"
+				}
+				{
+					id: "4218B4E96DDEF3CC"
+					item: "gtceu:rare_earth_iii_dust"
+					type: "item"
+				}
+			]
 			title: "稀土(III)粉"
 			x: 25.0d
 			y: 24.5d
@@ -3621,11 +5268,19 @@
 			]
 			icon: "gtceu:lanthanite_dust"
 			id: "3A71FC5D65F1A89B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4AC5A18CEF973AC4"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4AC5A18CEF973AC4"
+					type: "checkmark"
+				}
+				{
+					id: "115233E4C1EF544F"
+					item: "gtceu:lanthanite_dust"
+					type: "item"
+				}
+			]
 			title: "镧石粉"
 			x: 26.5d
 			y: 18.0d
@@ -3633,11 +5288,19 @@
 		{
 			icon: "gtceu:hydrofluoric_acid_bucket"
 			id: "5A3F334D08C1EA6F"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "010DD7232F5F2C96"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "010DD7232F5F2C96"
+					type: "checkmark"
+				}
+				{
+					id: "1133C77BE8121259"
+					item: "gtceu:hydrofluoric_acid_bucket"
+					type: "item"
+				}
+			]
 			title: "氢氟酸"
 			x: 23.5d
 			y: 24.5d
@@ -3646,11 +5309,19 @@
 			dependencies: ["3CAA516B74C6BC27"]
 			icon: "gtceu:filtered_fluorocarbon_lanthanum_cerium_slurry_bucket"
 			id: "4714273BD96C77D3"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "127E55F6BA132B83"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "127E55F6BA132B83"
+					type: "checkmark"
+				}
+				{
+					id: "25AC21D66A7D048F"
+					item: "gtceu:filtered_fluorocarbon_lanthanum_cerium_slurry_bucket"
+					type: "item"
+				}
+			]
 			title: "过滤氟碳镧铈泥浆"
 			x: 29.5d
 			y: 16.5d
@@ -3659,11 +5330,19 @@
 			dependencies: ["361C63CD37D6EC62"]
 			icon: "gtceu:roasted_rare_earth_oxide_dust"
 			id: "6ED16517314BA848"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6FC6FEAE1E1A2047"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6FC6FEAE1E1A2047"
+					type: "checkmark"
+				}
+				{
+					id: "0C753749770EAE87"
+					item: "gtceu:roasted_rare_earth_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "焙烧稀土氧化物粉"
 			x: 34.0d
 			y: 16.5d
@@ -3673,14 +5352,22 @@
 				"3A71FC5D65F1A89B"
 				"4697A7A3B13999B6"
 			]
-			description: ["不过，如果你想要用富铈混合物直接得到氯化铈的话，需要到LuV能源仓才可以"]
+			description: ["如果想用富铈混合物直接制取氯化铈，需要双LuV能源仓升压至ZPM电压才能运行"]
 			icon: "gtceu:cerium_rich_mixture_dust"
 			id: "3BA0DE2A046BF8CB"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1E25DB08571B1420"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1E25DB08571B1420"
+					type: "checkmark"
+				}
+				{
+					id: "7FA1E4A6EC09C78A"
+					item: "gtceu:cerium_rich_mixture_dust"
+					type: "item"
+				}
+			]
 			title: "富铈混合物粉"
 			x: 29.0d
 			y: 18.0d
@@ -3695,13 +5382,21 @@
 			]
 			icon: "gtceu:yttrium_dust"
 			id: "591CCCF1033C3765"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "7CA810CF5DAD69A4"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7CA810CF5DAD69A4"
+					type: "checkmark"
+				}
+				{
+					id: "0FD14856EBB94F41"
+					item: "gtceu:yttrium_dust"
+					type: "item"
+				}
+			]
 			title: "钇粉"
 			x: 31.5d
 			y: 20.0d
@@ -3713,11 +5408,19 @@
 			]
 			icon: "gtceu:yttrium_thorium_silicate_dust"
 			id: "6E2468776601A491"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "57512B252DF2A7D3"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "57512B252DF2A7D3"
+					type: "checkmark"
+				}
+				{
+					id: "4BCD3D7F7A35AF29"
+					item: "gtceu:yttrium_thorium_silicate_dust"
+					type: "item"
+				}
+			]
 			title: "硅钍钇矿粉"
 			x: 26.5d
 			y: 20.0d
@@ -3726,13 +5429,21 @@
 			dependencies: ["60E699A88106B8D1"]
 			icon: "gtceu:sculk_dust"
 			id: "1CB45CFBC0BBF78B"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "6C5EBE4D109E8AF4"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6C5EBE4D109E8AF4"
+					type: "checkmark"
+				}
+				{
+					id: "01F9536081CA0DE2"
+					item: "gtceu:sculk_dust"
+					type: "item"
+				}
+			]
 			title: "幽匿粉"
 			x: 26.5d
 			y: 22.0d
@@ -3741,13 +5452,21 @@
 			dependencies: ["60E699A88106B8D1"]
 			icon: "gtceu:black_matter_dust"
 			id: "273FAF69886B6468"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "0BFB87E7F450D087"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0BFB87E7F450D087"
+					type: "checkmark"
+				}
+				{
+					id: "142CB59962DBBE4C"
+					item: "gtceu:black_matter_dust"
+					type: "item"
+				}
+			]
 			title: "黑物质粉"
 			x: 28.0d
 			y: 21.0d
@@ -3756,11 +5475,19 @@
 			dependencies: ["51563C11A243AA29"]
 			icon: "gtceu:yttrium_niobium_ore_dust"
 			id: "1887A5E624F4DD07"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3298D96929F70D67"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3298D96929F70D67"
+					type: "checkmark"
+				}
+				{
+					id: "5B314AA2E8838A12"
+					item: "gtceu:yttrium_niobium_ore_dust"
+					type: "item"
+				}
+			]
 			title: "铌钇矿粉"
 			x: 26.5d
 			y: 23.5d
@@ -3772,11 +5499,19 @@
 			]
 			icon: "gtceu:strontium_oxide_dust"
 			id: "49233D1007E69448"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "55E4FA27F75151A2"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "55E4FA27F75151A2"
+					type: "checkmark"
+				}
+				{
+					id: "2091D4BB0C2FB2C5"
+					item: "gtceu:strontium_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "氧化锶粉"
 			x: 26.5d
 			y: 26.5d
@@ -3785,27 +5520,43 @@
 			dependencies: ["51563C11A243AA29"]
 			icon: "gtceu:erbium_dust"
 			id: "633DA005A4CC1CC8"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "2931A9CDA0AE9A00"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2931A9CDA0AE9A00"
+					type: "checkmark"
+				}
+				{
+					id: "304DCC7F997C0F9E"
+					item: "gtceu:erbium_dust"
+					type: "item"
+				}
+			]
 			title: "铒粉"
 			x: 31.5d
 			y: 24.5d
 		}
 		{
 			dependencies: ["51563C11A243AA29"]
-			description: ["不过，当你有了LuV能源仓之后，才可以处理莱普生石粉"]
+			description: ["注意：需要双LuV能源仓升压至ZPM电压后，才能处理莱普生石粉"]
 			icon: "gtceu:lepersonite_dust"
 			id: "07A836C4F7952E0F"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7CFAFA0B26756313"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7CFAFA0B26756313"
+					type: "checkmark"
+				}
+				{
+					id: "610BFBAE157F325A"
+					item: "gtceu:lepersonite_dust"
+					type: "item"
+				}
+			]
 			title: "莱普生石粉"
 			x: 26.5d
 			y: 25.5d
@@ -3814,11 +5565,19 @@
 			dependencies: ["4714273BD96C77D3"]
 			icon: "gtceu:fluorocarbon_lanthanum_cerium_rare_earth_oxide_dust"
 			id: "6673F7D8C9B2CF91"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0E66B0410B091E4B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "0E66B0410B091E4B"
+					type: "checkmark"
+				}
+				{
+					id: "25420BFEDC012C2A"
+					item: "gtceu:fluorocarbon_lanthanum_cerium_rare_earth_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "氟碳镧铈稀土氧化物粉"
 			x: 31.0d
 			y: 16.5d
@@ -3827,11 +5586,19 @@
 			dependencies: ["20326BF5A3813D0D"]
 			icon: "gtceu:cerium_rich_rare_earth_oxide_dust"
 			id: "56002A1789FB1FDF"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "03DE66964CF8159B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "03DE66964CF8159B"
+					type: "checkmark"
+				}
+				{
+					id: "76A6E0E7771E244F"
+					item: "gtceu:cerium_rich_rare_earth_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "氧化铈稀土氧化物粉"
 			x: 37.0d
 			y: 16.5d
@@ -3840,11 +5607,19 @@
 			dependencies: ["56002A1789FB1FDF"]
 			icon: "gtceu:fluorocarbon_lanthanum_cerium_residual_rare_earth_oxide_dust"
 			id: "0FE9665CA18764A0"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4BDF4AB45270DC94"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4BDF4AB45270DC94"
+					type: "checkmark"
+				}
+				{
+					id: "017039C447DD41C5"
+					item: "gtceu:fluorocarbon_lanthanum_cerium_residual_rare_earth_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "氟碳镧铈罕土氧化物粉"
 			x: 38.5d
 			y: 16.5d
@@ -3853,13 +5628,21 @@
 			dependencies: ["49233D1007E69448"]
 			icon: "gtceu:strontium_bucket"
 			id: "40528E627A47D7E2"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "1DD161EA1E3980EA"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1DD161EA1E3980EA"
+					type: "checkmark"
+				}
+				{
+					id: "6CCF2CAB10450F2B"
+					item: "gtceu:strontium_bucket"
+					type: "item"
+				}
+			]
 			title: "液态锶"
 			x: 28.0d
 			y: 26.5d
@@ -3868,11 +5651,19 @@
 			dependencies: ["0FE9665CA18764A0"]
 			icon: "gtceu:nitrated_fluorocarbon_lanthanum_cerium_residual_rare_earth_oxide_bucket"
 			id: "03EC31DD416C93F5"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "63FB36CC3678DE98"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "63FB36CC3678DE98"
+					type: "checkmark"
+				}
+				{
+					id: "0DFAE3D084284914"
+					item: "gtceu:nitrated_fluorocarbon_lanthanum_cerium_residual_rare_earth_oxide_bucket"
+					type: "item"
+				}
+			]
 			title: "氮化氟碳镧铈罕土氧化物"
 			x: 40.0d
 			y: 16.5d
@@ -3881,11 +5672,19 @@
 			dependencies: ["1C35C6FF8ED63ED1"]
 			icon: "gtceu:neodymium_rare_earth_concentrate_dust"
 			id: "34DBAAF3B0B8D78D"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1BED9CFE9F3B1EFD"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1BED9CFE9F3B1EFD"
+					type: "checkmark"
+				}
+				{
+					id: "67AC17ABC74C6D5D"
+					item: "gtceu:neodymium_rare_earth_concentrate_dust"
+					type: "item"
+				}
+			]
 			title: "钕稀土精粉"
 			x: 43.0d
 			y: 17.5d
@@ -3894,11 +5693,19 @@
 			dependencies: ["03EC31DD416C93F5"]
 			icon: "gtceu:fluorocarbon_lanthanum_cerium_residual_rare_earth_oxide_suspension_bucket"
 			id: "1C35C6FF8ED63ED1"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6EC804E7C66F7EDC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6EC804E7C66F7EDC"
+					type: "checkmark"
+				}
+				{
+					id: "1A8DC4CCAEB0A69C"
+					item: "gtceu:fluorocarbon_lanthanum_cerium_residual_rare_earth_oxide_suspension_bucket"
+					type: "item"
+				}
+			]
 			title: "氟碳镧铈罕土氧化物悬浊液"
 			x: 41.5d
 			y: 16.5d
@@ -3907,11 +5714,19 @@
 			dependencies: ["1C35C6FF8ED63ED1"]
 			icon: "gtceu:samarium_rare_earth_concentrate_dust"
 			id: "637620BA3F110355"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6E15E286F58AE271"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6E15E286F58AE271"
+					type: "checkmark"
+				}
+				{
+					id: "6EC2F177C588CC2E"
+					item: "gtceu:samarium_rare_earth_concentrate_dust"
+					type: "item"
+				}
+			]
 			title: "钐稀土精粉"
 			x: 43.0d
 			y: 15.5d
@@ -3920,13 +5735,21 @@
 			dependencies: ["1E20C2F6A04FD4FA"]
 			icon: "gtceu:holmium_dust"
 			id: "5FDC9793CCC28444"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "6D3C5ED18E80BE6B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6D3C5ED18E80BE6B"
+					type: "checkmark"
+				}
+				{
+					id: "3126B9C2EB09CC4A"
+					item: "gtceu:holmium_dust"
+					type: "item"
+				}
+			]
 			title: "钬粉"
 			x: 47.5d
 			y: 15.5d
@@ -3935,11 +5758,19 @@
 			dependencies: ["34DBAAF3B0B8D78D"]
 			icon: "gtceu:lanthanum_chloride_dust"
 			id: "0C5F8997163F910C"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "698CAB16214078FC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "698CAB16214078FC"
+					type: "checkmark"
+				}
+				{
+					id: "4DB65CFA8BC96789"
+					item: "gtceu:lanthanum_chloride_dust"
+					type: "item"
+				}
+			]
 			title: "氯化镧粉"
 			x: 44.5d
 			y: 17.5d
@@ -3948,11 +5779,19 @@
 			dependencies: ["7ADA4C717E935B11"]
 			icon: "gtceu:nitrated_samarium_terbium_mixture_dust"
 			id: "43F5B101220ECD38"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3F34FA60C2D6E186"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3F34FA60C2D6E186"
+					type: "checkmark"
+				}
+				{
+					id: "1BE39653D74D1C4C"
+					item: "gtceu:nitrated_samarium_terbium_mixture_dust"
+					type: "item"
+				}
+			]
 			title: "氮化钐-铽混合物粉"
 			x: 47.5d
 			y: 14.0d
@@ -3961,13 +5800,21 @@
 			dependencies: ["6134EE030A8DFC51"]
 			icon: "gtceu:terbium_dust"
 			id: "3B0DAC6D0DB6DF90"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "048E17D55BACAE4B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "048E17D55BACAE4B"
+					type: "checkmark"
+				}
+				{
+					id: "5D7ED618E3BD98DB"
+					item: "gtceu:terbium_dust"
+					type: "item"
+				}
+			]
 			title: "铽粉"
 			x: 50.5d
 			y: 14.0d
@@ -3976,13 +5823,21 @@
 			dependencies: ["0C5F8997163F910C"]
 			icon: "gtceu:lanthanum_dust"
 			id: "1149163A0856363E"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "79A3C95821A79F6B"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "79A3C95821A79F6B"
+					type: "checkmark"
+				}
+				{
+					id: "7D9F9E3D94AC2C66"
+					item: "gtceu:lanthanum_dust"
+					type: "item"
+				}
+			]
 			title: "镧粉"
 			x: 46.0d
 			y: 17.5d
@@ -3991,11 +5846,19 @@
 			dependencies: ["1E20C2F6A04FD4FA"]
 			icon: "gtceu:samarium_terbium_mixture_dust"
 			id: "7ADA4C717E935B11"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "41C3AC2B0E479592"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "41C3AC2B0E479592"
+					type: "checkmark"
+				}
+				{
+					id: "025D81E10EEA3567"
+					item: "gtceu:samarium_terbium_mixture_dust"
+					type: "item"
+				}
+			]
 			title: "钐-铽混合物粉"
 			x: 46.0d
 			y: 14.0d
@@ -4004,11 +5867,19 @@
 			dependencies: ["637620BA3F110355"]
 			icon: "gtceu:samarium_fluoride_concentrate_dust"
 			id: "1E20C2F6A04FD4FA"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "708AB6E66C7F524D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "708AB6E66C7F524D"
+					type: "checkmark"
+				}
+				{
+					id: "14DC3457B9C54B90"
+					item: "gtceu:samarium_fluoride_concentrate_dust"
+					type: "item"
+				}
+			]
 			title: "氟化钐精粉"
 			x: 44.5d
 			y: 15.5d
@@ -4017,11 +5888,19 @@
 			dependencies: ["34DBAAF3B0B8D78D"]
 			icon: "gtceu:neodymium_oxide_dust"
 			id: "438ADB362EBE50DF"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "66575F3714857110"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "66575F3714857110"
+					type: "checkmark"
+				}
+				{
+					id: "3BA69BC8500806CB"
+					item: "gtceu:neodymium_oxide_dust"
+					type: "item"
+				}
+			]
 			title: "氧化钕粉"
 			x: 44.5d
 			y: 19.0d
@@ -4030,11 +5909,19 @@
 			dependencies: ["43F5B101220ECD38"]
 			icon: "gtceu:terbium_nitrate_dust"
 			id: "6134EE030A8DFC51"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4FD120A5ACCF9AFD"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4FD120A5ACCF9AFD"
+					type: "checkmark"
+				}
+				{
+					id: "17239628FD9CE65B"
+					item: "gtceu:terbium_nitrate_dust"
+					type: "item"
+				}
+			]
 			title: "硝酸铽粉"
 			x: 49.0d
 			y: 14.0d
@@ -4043,11 +5930,19 @@
 			dependencies: ["51563C11A243AA29"]
 			icon: "gtceu:fluorocarbon_cerium_ore_dust"
 			id: "4697A7A3B13999B6"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6FF028A922AEF870"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6FF028A922AEF870"
+					type: "checkmark"
+				}
+				{
+					id: "75981F3597F17D0B"
+					item: "gtceu:fluorocarbon_cerium_ore_dust"
+					type: "item"
+				}
+			]
 			title: "氟碳铈矿粉"
 			x: 26.5d
 			y: 28.5d
@@ -4056,13 +5951,21 @@
 			dependencies: ["438ADB362EBE50DF"]
 			icon: "gtceu:neodymium_dust"
 			id: "1605D98C2E16B8CF"
+			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "4E9445FF27AC03AD"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4E9445FF27AC03AD"
+					type: "checkmark"
+				}
+				{
+					id: "184E32F896BE4C5C"
+					item: "gtceu:neodymium_dust"
+					type: "item"
+				}
+			]
 			title: "钕粉"
 			x: 47.5d
 			y: 19.0d

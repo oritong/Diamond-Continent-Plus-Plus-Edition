@@ -40,7 +40,7 @@
 			y: 2.0d
 		}
 		{
-			description: ["你可以直接用左键挖掘熔炉，同理，铁砧也可以这么样"]
+			description: ["你可以直接用左键挖掘熔炉，同理，铁砧也可以这样"]
 			icon: {
 				Count: 1
 				id: "gtceu:neutronium_wrench"
@@ -81,6 +81,8 @@
 				"按照配方的数值修改"
 				"{image:quest_enhance:textures/ftb/clipboard_1788010103655.png width:199 height:81 align:center fit:true}"
 				"{image:quest_enhance:textures/ftb/clipboard_1788010140376.png width:199 height:90 align:center fit:true}"
+				"{@pagebreak}"
+				"另外，本整合包当你使用ae发配样板里带有编程电路时，会替换机器内部的虚拟电路"
 			]
 			icon: {
 				Count: 1
@@ -100,7 +102,10 @@
 			y: 1.0d
 		}
 		{
-			description: ["本整合包无限频道，尽情享用吧"]
+			description: [
+				"本整合包无限频道，尽情享用吧"
+				"ME接口上限被设为了int，你可以在config中关掉此设定"
+			]
 			icon: "ae2:me_p2p_tunnel"
 			id: "7A0F11B7EBD8D744"
 			quest_enhance_disable_scroll_paging: false
@@ -108,7 +113,7 @@
 				id: "77D4222F5D4F884F"
 				type: "checkmark"
 			}]
-			title: "关于频道"
+			title: "关于AE"
 			x: -2.5d
 			y: 2.0d
 		}
@@ -164,7 +169,7 @@
 			y: 1.0d
 		}
 		{
-			description: ["在本整合包中，植物魔法的mana与新生魔艺的魔力以1:1相互转化，并且可以基本上能够相通存储罐"]
+			description: ["在本整合包中，植物魔法的mana与新生魔艺的魔力以1:1相互转化，且两者的存储罐基本可以互通"]
 			icon: {
 				Count: 1
 				id: "ftbquests:custom_icon"
@@ -183,7 +188,10 @@
 			y: 0.0d
 		}
 		{
-			description: ["在这个整合包中，软锤拥有余烬铁匠锤的所有功能"]
+			description: [
+				"在这个整合包中，软锤拥有余烬铁匠锤的所有功能"
+				"此外其功能也有修改：直接敲击机器会使其立即停止运行，潜行敲击则会等待此轮配方完成后再停机"
+			]
 			id: "321B3B7F8494D10E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -204,7 +212,8 @@
 		}
 		{
 			description: [
-				"无限水不再存在了"
+				"原版世界规则的无限水已被禁用（1×3或2×2均不会生成新水源）"
+				"前期请使用原始水泵获取水，到MV后即可制作无限水覆盖板"
 				"{image:quest_enhance:textures/ftb/clipboard_1788524765400.png width:199 height:77 align:center fit:true}"
 			]
 			icon: {
@@ -295,6 +304,10 @@
 			y: 5.0d
 		}
 		{
+			description: [
+				"可以使用线缆伪装板或伪装方块来美化并隐藏工厂中的管道与线缆"
+				"手持结构探测仪对着空气潜行右键，还可以一键切换线缆伪装板的显示/隐藏状态"
+			]
 			icon: "create_connected:copycat_block"
 			id: "25500CD807038B35"
 			optional: true
@@ -314,6 +327,18 @@
 			title: "伪装你的工厂"
 			x: 2.5d
 			y: 5.0d
+		}
+		{
+			description: ["通过手持匠魂的流体储罐、格雷的单元和储罐并潜行+滚轮，你可以打开桶模式，在这个模式下，可以装填导出世界中的流体"]
+			icon: "tconstruct:seared_ingot_gauge"
+			id: "7E0BDFF2C8C60F07"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "371C6EDBE626BE8F"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 6.0d
 		}
 	]
 	title: "小贴士"

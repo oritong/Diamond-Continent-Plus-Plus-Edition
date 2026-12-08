@@ -1,11 +1,11 @@
 {
   "itemDecorator": {
     "tankContent": {
-      "renderContentAtCorner": false,
+      "renderContentAtCorner": true,
       "renderContentAtCornerMaxType": 1,
       "renderContentAtCornerOnTopOfItem": true,
       "renderContentDurabilityBar": true,
-      "renderContentDurabilityBarAtEmpty": false,
+      "renderContentDurabilityBarAtEmpty": true,
       "renderContentDurabilityBarAtFull": true,
       "renderContentDurabilityBarMultiTankStrategy": "COUNT_TOTAL",
       "tankContainers": [

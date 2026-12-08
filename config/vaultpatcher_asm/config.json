@@ -1,0 +1,17 @@
+{
+    "modules":  [
+                    "gtextras_hardcoded",
+                    "gtextras_dynamic"
+                ],
+    "default_language":  "zh_cn",
+    "class_patch":  true,
+    "load_all_modules":  false,
+    "debug_mode":  {
+                       "is_enable":  false,
+                       "output_mode":  0,
+                       "output_node_debug":  false,
+                       "pairs_hide_limit":  7,
+                       "export_class":  false,
+                       "use_cache":  true
+                   }
+}

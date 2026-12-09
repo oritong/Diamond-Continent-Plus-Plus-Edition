@@ -171,6 +171,23 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.assembler().itemInputs('16x kubejs:machine_core_4', '4x gtceu:dense_rhodium_plated_palladium_plate', '8x #gtceu:circuits/luv', '3x gtceu:large_chemical_reactor', '3x gtceu:large_chemical_bath', '2x gtceu:large_circuit_assembler', '12x gtceu:iv_robot_arm', '8x gtceu:iv_electric_pump', '8x gtceu:hsss_rotor').inputFluids(Fluid.of('gtceu:ethyl_cyanoacrylate', 1000)).itemOutputs('gtceu:pcb_factory').duration(8 * 20).EUt(GTValues.VA[GTValues.EV] * 0.8)
     e.recipes.gtceu.assembler().itemInputs('4x kubejs:machine_core_4', '2x kubejs:cold_ice_casing', '2x gtceu:black_matter_frame', '4x gtceu:vacuum_freezer', '8x gtceu:zeron_100_gear', '12x #gtceu:circuits/luv', '8x gtceu:iv_field_generator', '8x gtceu:iv_electric_pump', '4x gtceu:iv_electric_piston').inputFluids(Fluid.of('gtceu:sodium_potassium', 2000)).itemOutputs('gtceu:cold_ice_freezer').duration(45 * 20).EUt(GTValues.VA[GTValues.IV]).cleanroom(CleanroomType.CLEANROOM)
     e.recipes.gtceu.assembler().itemInputs('4x kubejs:machine_core_4', '2x kubejs:blaze_casing', '2x gtceu:tungsten_steel_frame', '4x gtceu:electric_blast_furnace', '8x gtceu:molybdenum_disilicide_spring', '12x #gtceu:circuits/luv', '8x gtceu:iv_field_generator', '8x gtceu:iv_electric_pump', '4x gtceu:iv_electric_piston').inputFluids(Fluid.of('gtceu:sodium_potassium', 2000)).itemOutputs('gtceu:blaze_blast_furnace').duration(45 * 20).EUt(GTValues.VA[GTValues.IV])
+    e.recipes.gtceu.assembler('kubejs:planetary_orbital_collector')
+        .itemInputs(
+            'gtceu:large_gas_collector',
+            '2x gtceu:ev_glimmer_collector',
+            '4x kubejs:machine_core_4',
+            '4x gtnn:iridium_casing',
+            '4x gtceu:refined_radiance_frame',
+            '2x superflatcore:inconel_reinforced_casing',
+            '4x gtceu:ev_field_generator',
+            '4x superflatcore:elite_air_intake_cover',
+            '8x #gtceu:circuits/luv'
+        )
+        .inputFluids(Fluid.of('gtceu:ethyl_cyanoacrylate', 2000))
+        .itemOutputs('superflatcore:planetary_orbital_collector')
+        .EUt(GTValues.VA[GTValues.IV])
+        .duration(45 * 20)
+        .cleanroom(CleanroomType.CLEANROOM)
     e.recipes.gtceu.assembler().itemInputs('gtceu:ev_input_bus', 'ae2:drive', '4x #gtceu:circuits/iv', '4x ae2:cell_component_16k', '8x gtceu:hafnium_plate', '4x gtceu:zirconium_gear', '16x gtceu:vanadium_gallium_spring').inputFluids(Fluid.of('gtceu:ethyl_cyanoacrylate', 1000)).itemOutputs('gtceu:data_access_hatch').duration(45 * 20).EUt(GTValues.VA[GTValues.IV] * 0.43).cleanroom(CleanroomType.CLEANROOM)
     e.recipes.gtceu.assembler().itemInputs('gtceu:wood_drum', '5x gtceu:wrought_iron_plate').itemOutputs('flopper:flopper').EUt(2).duration(40 * 20)
     e.recipes.gtceu.assembler().itemInputs('minecraft:cauldron', '2x gtceu:mv_electric_pump', '#gtceu:circuits/mv').inputFluids(Fluid.of('water', 2000)).itemOutputs('gtceu:infinite_water_cover').duration(8 * 20).EUt(GTValues.VA[GTValues.MV])

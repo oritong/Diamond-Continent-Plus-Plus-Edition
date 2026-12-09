@@ -181,6 +181,7 @@ let material_gt_key_zh_cn = [
     ['colemanite', '硬硼钙石'],
     ['szaibelyite', '硼镁矿'],
     ['ulexite', '钠硼解石'],
+    ['columbite', '铌铁矿'],
     ['hastelloy_n_75', '哈斯特洛伊合金-N75'],
     ['inconel_792', '镍铬基合金-792'],
     ['inconel_625', '镍铬基合金-625'],

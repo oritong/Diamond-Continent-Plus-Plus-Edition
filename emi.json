@@ -1,10 +1,198 @@
 {
   "favorites": [],
   "lookup_history": [
+    "item:expatternprovider:ex_pattern_access_part",
+    "item:ae2:pattern_access_terminal",
+    "item:advanced_ae:quantum_crafter_terminal",
+    "item:ae2:blank_pattern",
+    "item:advanced_ae:strength_card",
+    "item:superflatcore:planetary_orbital_collector",
+    "item:minecraft:lapis_block",
+    "item:gtceu:samarium_iron_arsenic_oxide_dust",
+    "item:gtceu:hot_samarium_iron_arsenic_oxide_ingot",
+    {
+      "type": "item",
+      "id": "gtceu:samarium_iron_arsenic_oxide_ingot",
+      "amount": 2
+    },
+    "item:gtceu:samarium_iron_arsenic_oxide_quadruple_wire",
+    {
+      "type": "item",
+      "id": "gtceu:iv_field_generator",
+      "amount": 4
+    },
+    "item:gtceu:quantum_star",
+    {
+      "type": "item",
+      "id": "superflatcore:elite_air_intake_cover",
+      "amount": 4
+    },
+    "item:gtceu:large_gas_collector",
+    "item:gtceu:nano_processor_mainframe",
+    {
+      "type": "tag",
+      "registry": "minecraft:item",
+      "id": "gtceu:circuits/luv",
+      "amount": 8
+    },
+    {
+      "type": "fluid",
+      "id": "gtceu:enriched_glowstone",
+      "amount": 80
+    },
+    "item:minecraft:glowstone_dust",
+    "item:kubejs:enriched_glowstone",
+    "item:create:refined_radiance",
+    {
+      "type": "item",
+      "id": "gtceu:refined_radiance_rod",
+      "amount": 4
+    },
+    "item:gtceu:refined_radiance_frame",
+    "item:gtceu:potin_gear",
+    "item:gtceu:hv_machine_hull",
+    "item:gtceu:hv_electric_motor",
+    "item:superflatcore:mechanical_mixing_tank",
+    "item:gtceu:ev_scanner",
+    "item:gtceu:ev_emitter",
+    "item:gtceu:quantum_eye",
+    {
+      "type": "fluid",
+      "id": "gtceu:radon",
+      "amount": 0
+    },
+    {
+      "type": "fluid",
+      "id": "gtceu:excited_space_fluid",
+      "amount": 325
+    },
+    {
+      "type": "item",
+      "id": "gtceu:deactivated_meteor_precipitate_dust",
+      "amount": 15
+    },
+    {
+      "type": "item",
+      "id": "gtceu:quartzite_dust",
+      "amount": 4
+    },
+    "item:gtceu:biotite_dust",
+    "item:gtceu:deepslate_dust",
+    {
+      "type": "fluid",
+      "id": "gtceu:sapphire_slurry",
+      "amount": 10
+    },
+    "item:gtceu:directional_void_miner",
+    "item:tconstruct:silky_cloth",
+    "item:angelring:angel_ring",
+    "item:botania:tornado_rod",
+    "item:gtceu:borosilicate_glass_block",
+    "item:mekanismgenerators:reactor_glass",
+    "item:gtceu:superconducting_coil",
+    "item:gtceu:luv_fusion_reactor",
+    "item:gtceu:raw_columbite",
+    "item:gtceu:molybdenum_dust",
+    "item:gtceu:molybdenum_disilicide_dust",
+    "item:gtceu:hot_molybdenum_disilicide_ingot",
+    "item:gtceu:molybdenum_disilicide_ingot",
+    {
+      "type": "item",
+      "id": "gtceu:molybdenum_disilicide_plate",
+      "amount": 2
+    },
+    "item:kubejs:machine_core_3",
+    "item:gtceu:columbite_dust",
+    {
+      "type": "item",
+      "id": "gtceu:crushed_sapphire_ore",
+      "amount": 2
+    },
+    "item:gtceu:sodium_hydroxide_dust",
+    {
+      "type": "item",
+      "id": "gtceu:tantalum_carbide_dust",
+      "amount": 2
+    },
+    "item:gtceu:tantalum_dust",
+    {
+      "type": "item",
+      "id": "gtceu:tantalum_ingot",
+      "amount": 9
+    },
+    "item:gtceu:tantalum_block",
+    {
+      "type": "fluid",
+      "id": "gtceu:tantalum",
+      "amount": 144
+    },
+    "item:gtceu:tantalum_plate",
+    "item:gtceu:tantalite_dust",
+    "item:gtceu:raw_tantalite",
+    "item:gtceu:raw_pyrochlore",
+    "item:gtceu:plutonium_ingot",
+    {
+      "type": "item",
+      "id": "gtceu:plutonium_dust",
+      "amount": 8
+    },
+    {
+      "type": "fluid",
+      "id": "gtceu:ender_air",
+      "amount": 4000
+    },
+    {
+      "type": "fluid",
+      "id": "gtceu:liquid_ender_air",
+      "amount": 200000
+    },
+    "item:gtceu:uranium_235_dust",
+    "item:gtceu:uranium_dust",
+    "item:gtceu:raw_uraninite",
+    "item:occultism:iesnium_ingot",
+    {
+      "type": "item",
+      "id": "occultism:raw_iesnium",
+      "chance": 0.2
+    },
+    "item:gtceu:raw_plutonium",
+    "item:gtceu:raw_wulfenite",
+    "item:gtceu:raw_molybdenite",
+    "item:gtceu:raw_molybdenum",
+    "item:gtceu:raw_powellite",
+    {
+      "type": "fluid",
+      "id": "gtceu:air",
+      "amount": 16000
+    },
+    {
+      "type": "item",
+      "id": "kubejs:overworld_data",
+      "chance": 0.0
+    },
+    "item:gtceu:raw_beryllium",
+    "item:gtceu:potassium_hydroxide_dust",
+    "fluid:gtceu:hydrogen",
+    "item:gtceu:saltpeter_dust",
+    "fluid:gtceu:hydrogen_sulfide",
+    "item:minecraft:gunpowder",
+    "fluid:gtceu:sulfur_dioxide",
+    "item:gtceu:carbon_dust",
+    "fluid:gtceu:carbon_monoxide",
+    "fluid:gtceu:nether_air",
+    "fluid:gtceu:liquid_nether_air",
+    "item:minecraft:netherrack",
+    "item:create:cinder_flour",
+    "item:kubejs:originium_shard",
+    "item:kubejs:originium",
+    {
+      "type": "item",
+      "id": "gtceu:platinum_dust",
+      "amount": 3
+    },
     "item:gtceu:pink_dye_spray_can",
     "item:gtceu:empty_spray_can",
     "item:gtceu:solvent_spray_can",
-    "item:superflatcore:mechanical_mixing_tank",
     "item:gtceu:mv_mixer",
     "item:gtceu:platinum_ingot",
     "item:tgears:whisk_cast_with_whisk",
@@ -12,18 +200,7 @@
     "item:create:brass_hand",
     "item:tgears:hand_cast_with_brass_hand",
     "item:create:mechanical_mixer",
-    "item:superflatcore:planetary_orbital_collector",
     "item:gtceu:lv_glimmer_collector",
-    "fluid:gtceu:nether_air",
-    {
-      "type": "fluid",
-      "id": "gtceu:ender_air",
-      "amount": 0
-    },
-    "fluid:gtceu:liquid_nether_air",
-    "item:minecraft:netherrack",
-    "item:create:cinder_flour",
-    "item:gtceu:raw_beryllium",
     [
       "item:gtceu:beryllium_ore",
       "item:gtceu:beryllium_ore",
@@ -37,24 +214,9 @@
     "item:gtceu:hot_beryllium_copper_ingot",
     "item:gtceu:beryllium_copper_ingot",
     "item:botania:tiny_planet",
-    "item:minecraft:glowstone_dust",
-    "item:kubejs:enriched_glowstone",
-    {
-      "type": "fluid",
-      "id": "gtceu:enriched_glowstone",
-      "amount": 80
-    },
-    "item:create:refined_radiance",
-    {
-      "type": "item",
-      "id": "gtceu:refined_radiance_rod",
-      "amount": 4
-    },
-    "item:gtceu:refined_radiance_frame",
     "item:occultism:gold_dust",
     "item:ae2:quartz_slab",
     "item:gtceu:double_refined_radiance_plate",
-    "item:gtceu:superconducting_coil",
     "item:embers:ember_grit",
     {
       "type": "fluid",
@@ -110,7 +272,6 @@
     "fluid:gtceu:tetraethoxysilane",
     "item:gtceu:ammonium_selenite_dust",
     "item:gtceu:acylgermanium_photoinitiator_dust",
-    "fluid:gtceu:hydrogen_sulfide",
     "fluid:gtceu:chloroethanol",
     "fluid:gtceu:ethylene_oxide",
     "fluid:gtceu:ethylenediamine",
@@ -123,7 +284,6 @@
     "item:kubejs:precision_photosensitive_core",
     "fluid:gtceu:hypochlorous_acid",
     "fluid:gtceu:chloropropanol",
-    "item:gtceu:sodium_hydroxide_dust",
     "fluid:gtceu:propylene_oxide",
     "fluid:gtceu:propylene_glycol_ethyl_ether",
     "fluid:gtceu:crude_pgeea",
@@ -236,7 +396,6 @@
     "item:gtceu:lead_dust",
     "item:gtceu:zinc_dust",
     "item:gtceu:nickel_dust",
-    "item:gtceu:quartzite_dust",
     "item:gtceu:stone_dust",
     {
       "type": "item",
@@ -275,7 +434,6 @@
     "item:ae2:cell_component_256k",
     "item:gtceu:iv_electric_piston",
     "item:superflatcore:extreme_air_intake_hatch",
-    "item:superflatcore:elite_air_intake_cover",
     "item:superflatcore:inconel_reinforced_casing",
     "item:superflatcore:turbodyne_casing",
     "item:gtceu:hv_laser_engraver",
@@ -340,11 +498,6 @@
       "id": "gtceu:aqua_regia",
       "amount": 3000
     },
-    {
-      "type": "fluid",
-      "id": "gtceu:sapphire_slurry",
-      "amount": 0
-    },
     "item:embers:dwarven_oil_bucket",
     "item:gtceu:stable_machine_casing",
     {
@@ -396,11 +549,6 @@
       "amount": 1000
     },
     "item:embers:dwarven_gas_bucket",
-    {
-      "type": "item",
-      "id": "gtceu:crushed_sapphire_ore",
-      "amount": 2
-    },
     {
       "type": "fluid",
       "id": "gtceu:rp_1_mixed_fuel",
@@ -468,11 +616,6 @@
     "item:gtceu:glass_lens",
     "item:gtceu:orange_glass_lens",
     {
-      "type": "item",
-      "id": "gtceu:deactivated_meteor_precipitate_dust",
-      "amount": 8
-    },
-    {
       "type": "fluid",
       "id": "gtceu:excited_meteor_slurry",
       "amount": 800
@@ -504,11 +647,7 @@
     "item:gtceu:crushed_sulfur_ore",
     "item:gtceu:purified_sulfur_ore",
     "item:gtceu:sulfur_dust",
-    "item:gtceu:carbon_dust",
-    "item:minecraft:gunpowder",
     "fluid:gtceu:coal_gas",
-    "fluid:gtceu:sulfur_dioxide",
-    "fluid:gtceu:carbon_monoxide",
     "item:minecraft:blaze_powder",
     "item:minecraft:blaze_rod",
     "fluid:gtceu:blaze",
@@ -516,7 +655,6 @@
     "item:kubejs:nether_data",
     "item:gtceu:cracker",
     "item:gtnn:homemade_bedrock_ore_machine",
-    "item:gtceu:directional_void_miner",
     "item:gtceu:distillation_tower",
     "item:gtceu:clay_dust",
     "item:gtceu:raw_colemanite",
@@ -532,7 +670,6 @@
     "item:ae2:wireless_receiver",
     "item:me_beam_former:beam_former_block",
     "item:me_beam_former:omni_beam_former_block",
-    "item:gtceu:deepslate_dust",
     "item:gtceu:mv_dual_output_hatch",
     "item:gtceu:hv_dual_output_hatch",
     "item:gtceu:hv_dual_input_hatch",
@@ -646,11 +783,6 @@
       "amount": 13
     },
     "item:minecraft:smooth_stone",
-    {
-      "type": "fluid",
-      "id": "gtceu:excited_space_fluid",
-      "amount": 144
-    },
     "item:gtceu:damascus_steel_dust",
     "item:gtceu:large_rock_breaker",
     "item:gtceu:energy_detector_cover",
@@ -682,7 +814,9 @@
   ],
   "craft_history": [],
   "recipe_defaults": {
-    "added": [],
+    "added": [
+      "gtceu:electrolyzer/diamond_electrolysis"
+    ],
     "tags": {},
     "resolutions": {},
     "disabled": []

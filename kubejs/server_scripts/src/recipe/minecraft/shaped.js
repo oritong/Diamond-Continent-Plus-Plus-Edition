@@ -2782,4 +2782,15 @@ ServerEvents.recipes(e => {
         D: 'gtceu:ulv_input_bus',
         E: 'gtceu:bronze_crate'
     })
+    e.shaped('superflatcore:mechanical_mixing_tank', [
+        'ABA',
+        'CDC',
+        'EBE'
+    ], {
+        A: 'gtceu:potin_gear',
+        B: 'gtceu:hv_electric_motor',
+        C: '#gtceu:circuits/mv',
+        D: 'gtceu:hv_machine_hull',
+        E: 'gtceu:gold_single_cable'
+    })
 })

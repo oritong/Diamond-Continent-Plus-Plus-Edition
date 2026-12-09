@@ -105,7 +105,17 @@ ServerEvents.recipes(e => {
             "2x gtceu:raw_szaibelyite"], "22"],
 
         [["5x gtceu:raw_beryllium",
-            "6x gtceu:raw_emerald"], "23"]]
+            "6x gtceu:raw_emerald",
+            "3x gtceu:raw_columbite"], "23"],
+
+        [["8x gtceu:raw_wulfenite",
+            "5x gtceu:raw_molybdenite",
+            "3x gtceu:raw_molybdenum",
+            "3x gtceu:raw_powellite"], "24"],
+
+        [["3x gtceu:raw_pitchblende",
+            "2x gtceu:raw_uraninite",
+            "2x gtceu:raw_plutonium"], "25"]]
 
     overworld_raw_ores.forEach((overworld_ore) => {
         let recipe = e.recipes.gtceu.directional_void_miner("overworld_void_ore_" + overworld_ore[1])
@@ -145,11 +155,6 @@ ServerEvents.recipes(e => {
             "2x gtceu:raw_pyrolusite",
             "1x gtceu:raw_tantalite",
             'minecraft:ancient_debris'], "6"],
-
-        [["8x gtceu:raw_wulfenite",
-            "5x gtceu:raw_molybdenite",
-            "3x gtceu:raw_molybdenum",
-            "3x gtceu:raw_powellite"], "7"],
 
         [["5x gtceu:raw_goethite",
             "3x gtceu:raw_yellow_limonite",

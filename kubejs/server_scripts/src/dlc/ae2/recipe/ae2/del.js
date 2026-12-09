@@ -57,5 +57,6 @@ let banae2lists = [
     'advanced_ae:reactionchamber',
     'ae2:materials/annihilationcore',
     'ae2:materials/formationcore',
-    'expatternprovider:circuit_cutter'
+    'expatternprovider:circuit_cutter',
+    'ae2wtlib:pattern_access/wireless_pattern_access_terminal'
 ]

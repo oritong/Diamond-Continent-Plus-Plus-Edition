@@ -190,4 +190,16 @@ ServerEvents.recipes(e => {
     })
     e.recipes.gtceu.ae_assembler().itemInputs('ae2:molecular_assembler', 'gtceu:tungsten_steel_frame', '12x gtceu:purple_alloy_rod', '4x gtceu:titanium_plate', '2x gtceu:ev_robot_arm').itemOutputs('expatternprovider:ex_molecular_assembler').EUt(60).duration(6 * 20)
     e.recipes.gtceu.ae_assembler().itemInputs('2x ae2:pattern_provider', '2x ae2:capacity_card', 'gtceu:hv_field_generator', '4x #gtceu:circuits/hv').itemOutputs('expatternprovider:ex_pattern_provider').EUt(60).duration(6 * 20)
+
+    e.replaceInput({ id: 'advanced_ae:quantum_crafter_terminal' }, 'ae2:pattern_access_terminal', 'expatternprovider:ex_pattern_access_part')
+    e.shaped('ae2wtlib:wireless_pattern_access_terminal', [
+        ' A ',
+        'BCB',
+        ' D '
+    ], {
+        A: 'ae2:wireless_receiver',
+        B: 'ae2:blank_pattern',
+        C: 'ae2:terminal',
+        D: 'ae2:dense_energy_cell'
+    })
 })

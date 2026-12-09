@@ -133,8 +133,8 @@
     "jade_wireless": true
   },
   "superflatcore": {
-    "tiab_info": true,
-    "running_duration": true
+    "machine_soul_activity": true,
+    "tiab_info": true
   },
   "functionalstorage": {
     "armory": true

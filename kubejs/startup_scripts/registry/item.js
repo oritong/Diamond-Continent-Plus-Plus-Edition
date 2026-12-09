@@ -196,6 +196,7 @@ GTCEuStartupEvents.registry('gtceu:material', e => {
     e.create('colemanite').dust().ore(4, 1).addOreByproducts(GTMaterials.Boron, GTMaterials.Calcium).color(0xe0c56e).secondaryColor(0xa88738).components("2x calcium", "6x boron", "10x hydrogen", "16x oxygen")
     e.create('szaibelyite').dust().ore(4, 1).addOreByproducts(GTMaterials.Boron, GTMaterials.Magnesium).color(0x9fb7a0).secondaryColor(0x5e7a62).components("1x magnesium", "1x boron", "1x hydrogen", "3x oxygen")
     e.create('ulexite').dust().ore(4, 1).addOreByproducts(GTMaterials.Boron, GTMaterials.Sodium, GTMaterials.Calcium).color(0x9fd8e8).secondaryColor(0x5d9fb5).components("1x sodium", "1x calcium", "5x boron", "16x hydrogen", "17x oxygen")
+    e.create('columbite').dust().ore(2, 1).addOreByproducts(GTMaterials.Iron, GTMaterials.Tantalum, GTMaterials.Niobium).color(0x3b2d2b).secondaryColor(0x1f1918).iconSet(GTMaterialIconSet.METALLIC).components("1x iron", "2x niobium", "6x oxygen")
     e.create('wet_sieved_zeolite_powder').dust().color(0x000000)
     e.create('sieved_zeolite_powder').dust().color(0x800080)
     e.create('silica_alumina_gel_powder').dust().color(0x00ffff)

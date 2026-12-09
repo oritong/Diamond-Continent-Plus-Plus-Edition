@@ -1,12 +1,14 @@
 {
   "favorites": [],
   "lookup_history": [
+    "item:ae2:item_cell_housing",
+    "item:superflatcore:planetary_orbital_collector",
+    "item:gtceu:large_gas_collector",
     "item:expatternprovider:ex_pattern_access_part",
     "item:ae2:pattern_access_terminal",
     "item:advanced_ae:quantum_crafter_terminal",
     "item:ae2:blank_pattern",
     "item:advanced_ae:strength_card",
-    "item:superflatcore:planetary_orbital_collector",
     "item:minecraft:lapis_block",
     "item:gtceu:samarium_iron_arsenic_oxide_dust",
     "item:gtceu:hot_samarium_iron_arsenic_oxide_ingot",
@@ -27,7 +29,6 @@
       "id": "superflatcore:elite_air_intake_cover",
       "amount": 4
     },
-    "item:gtceu:large_gas_collector",
     "item:gtceu:nano_processor_mainframe",
     {
       "type": "tag",

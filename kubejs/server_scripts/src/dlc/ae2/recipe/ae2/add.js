@@ -63,8 +63,8 @@ ServerEvents.recipes(e => {
     e.recipes.gtceu.mixer().itemInputs('8x minecraft:redstone', '6x gtceu:aluminium_dust', '4x ae2:certus_quartz_dust').itemOutputs('24x ae2:fluix_dust').EUt(60).duration(6 * 20).circuit(2)
 
     e.recipes.gtceu.ae_assembler().itemInputs('8x gtceu:double_stainless_steel_plate', '16x gtceu:aluminium_foil', '2x gtceu:nand_memory_chip', '2x gtceu:nor_memory_chip', '4x #gtceu:circuits/mv').itemOutputs('16x ae2:blank_pattern').inputFluids(Fluid.of('gtceu:polyethylene', 1296)).EUt(32).duration(8 * 20)
-    e.recipes.gtceu.ae_assembler().itemInputs('8x gtceu:double_titanium_plate', '16x gtceu:stainless_steel_foil', '4x gtceu:nand_memory_chip', '4x gtceu:nor_memory_chip', '4x #gtceu:circuits/ev').itemOutputs('64x ae2:blank_pattern').inputFluids(Fluid.of('gtceu:polytetrafluoroethylene', 1296)).EUt(32).duration(4 * 20).cleanroom(CleanroomType.CLEANROOM)
-    e.recipes.gtceu.ae_assembler().itemInputs('8x gtceu:double_rhodium_plated_palladium_plate', '16x gtceu:platinum_foil', '8x gtceu:nand_memory_chip', '8x gtceu:nor_memory_chip', '4x #gtceu:circuits/iv').itemOutputs('256x ae2:blank_pattern').inputFluids(Fluid.of('gtceu:polybenzimidazole', 1296)).EUt(32).duration(2 * 20).cleanroom(CleanroomType.CLEANROOM)
+    e.recipes.gtceu.ae_assembler().itemInputs('8x gtceu:double_titanium_plate', '16x gtceu:stainless_steel_foil', '4x gtceu:nand_memory_chip', '4x gtceu:nor_memory_chip', '4x #gtceu:circuits/ev').itemOutputs('64x ae2:blank_pattern').inputFluids(Fluid.of('gtceu:polytetrafluoroethylene', 1296)).EUt(32).duration(4 * 20)
+    e.recipes.gtceu.ae_assembler().itemInputs('8x gtceu:double_rhodium_plated_palladium_plate', '16x gtceu:platinum_foil', '8x gtceu:nand_memory_chip', '8x gtceu:nor_memory_chip', '4x #gtceu:circuits/iv').itemOutputs('256x ae2:blank_pattern').inputFluids(Fluid.of('gtceu:polybenzimidazole', 1296)).EUt(32).duration(2 * 20)
     e.shaped('2x ae2:semi_dark_monitor', [
         ' AB',
         ' AB',
@@ -127,8 +127,8 @@ ServerEvents.recipes(e => {
         C: 'gtceu:steel_frame'
     })
     e.recipes.gtceu.ae_assembler().itemInputs('ae2:fluid_cell_housing', '4x gtceu:mv_field_generator', 'superflatcore:super_infinite_water_cover', '8x gtceu:infinite_water_cover').circuit(1).inputFluids(Fluid.of('gtceu:polyethylene', 288)).itemOutputs(Item.of('expatternprovider:infinity_cell', '{record:{"#c":"ae2:f",id:"minecraft:water"}}')).EUt(32).duration(45 * 20)
-    e.recipes.gtceu.ae_assembler().itemInputs('2x gtceu:double_damascus_steel_plate', 'gtceu:tempered_glass', 'gtceu:mv_field_generator', '8x gtceu:fine_electrum_wire').inputFluids(Fluid.of('gtceu:polyethylene', 576)).itemOutputs('ae2:item_cell_housing').EUt(32).duration(8.5 * 20).cleanroom(CleanroomType.CLEANROOM)
-    e.recipes.gtceu.ae_assembler().itemInputs('2x gtceu:double_red_steel_plate', 'gtceu:tempered_glass', 'gtceu:mv_field_generator', '8x gtceu:fine_electrum_wire').inputFluids(Fluid.of('gtceu:polyethylene', 576)).itemOutputs('ae2:fluid_cell_housing').EUt(32).duration(8.5 * 20).cleanroom(CleanroomType.CLEANROOM)
+    e.recipes.gtceu.ae_assembler().itemInputs('2x gtceu:double_damascus_steel_plate', 'gtceu:tempered_glass', 'gtceu:mv_field_generator', '8x gtceu:fine_electrum_wire').inputFluids(Fluid.of('gtceu:polyethylene', 576)).itemOutputs('ae2:item_cell_housing').EUt(32).duration(8.5 * 20)
+    e.recipes.gtceu.ae_assembler().itemInputs('2x gtceu:double_red_steel_plate', 'gtceu:tempered_glass', 'gtceu:mv_field_generator', '8x gtceu:fine_electrum_wire').inputFluids(Fluid.of('gtceu:polyethylene', 576)).itemOutputs('ae2:fluid_cell_housing').EUt(32).duration(8.5 * 20)
     e.shaped('ae2:crystal_resonance_generator', [
         'ABA',
         'CDC',
